@@ -60948,5 +60948,102 @@
         "name": "claude-mods",
         "branch": "main",
         "enabled": true
+    },
+    "hussi9/skill-router": {
+        "owner": "hussi9",
+        "name": "skill-router",
+        "branch": "main",
+        "enabled": true
+    },
+    "OpenReceive/openreceive": {
+        "owner": "OpenReceive",
+        "name": "openreceive",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kirkchinese/harness-forge": {
+        "owner": "kirkchinese",
+        "name": "harness-forge",
+        "branch": "main",
+        "enabled": true
+    },
+    "mirac221/frame-judge": {
+        "owner": "mirac221",
+        "name": "frame-judge",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "a1-gallery/a1-mcp": {
+        "owner": "a1-gallery",
+        "name": "a1-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "suiren0219/ui-skills": {
+        "owner": "suiren0219",
+        "name": "ui-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "yangyannick/paper-deep-reader": {
+        "owner": "yangyannick",
+        "name": "paper-deep-reader",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "GemachDAO/degen-harness": {
+        "owner": "GemachDAO",
+        "name": "degen-harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "claykrs/multi-clawd": {
+        "owner": "claykrs",
+        "name": "multi-clawd",
+        "branch": "main",
+        "enabled": true
+    },
+    "f0rgent/claude-skills-catalog": {
+        "owner": "f0rgent",
+        "name": "claude-skills-catalog",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jsconu/pmo-skills": {
+        "owner": "jsconu",
+        "name": "pmo-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "seedcaseio/crypto-self-custody-skill": {
+        "owner": "seedcaseio",
+        "name": "crypto-self-custody-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Magithar/modboard": {
+        "owner": "Magithar",
+        "name": "modboard",
+        "branch": "main",
+        "enabled": true
+    },
+    "TheBeckeros/CAD4Ai": {
+        "owner": "TheBeckeros",
+        "name": "CAD4Ai",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pg013c/pg-toolkit": {
+        "owner": "pg013c",
+        "name": "pg-toolkit",
+        "branch": "main",
+        "enabled": true
     }
 }

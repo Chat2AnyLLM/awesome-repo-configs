@@ -7940,5 +7940,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "mirac221/frame-judge": {
+    "owner": "mirac221",
+    "name": "frame-judge",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "a1-gallery/a1-mcp": {
+    "owner": "a1-gallery",
+    "name": "a1-mcp",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

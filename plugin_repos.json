@@ -53309,5 +53309,131 @@
     "repoOwner": "ReesMehorst",
     "repoName": "claude-mods",
     "repoBranch": "main"
+  },
+  "hussi9/skill-router": {
+    "name": "hussi9/skill-router",
+    "description": "Claude Code plugin that picks the right installed skill for each prompt before any tool fires \u2014 usage-aware ranking, quiet outside-skill suggestions, and an eval that runs on every PR.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hussi9",
+    "repoName": "skill-router",
+    "repoBranch": "main"
+  },
+  "OpenReceive/openreceive": {
+    "name": "OpenReceive/openreceive",
+    "description": "Accept Bitcoin and stablecoin payments in your app: Node, Django, Flask, FastAPI, PHP, Laravel, Rails, WooCommerce and more. Self-hosted, open source, receive-only.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "OpenReceive",
+    "repoName": "openreceive",
+    "repoBranch": "master"
+  },
+  "kirkchinese/harness-forge": {
+    "name": "kirkchinese/harness-forge",
+    "description": "Use your Claude Code, Codex and OpenCode plugins and settings in DeepSeek Harness (DSH). \u5728 DeepSeek Harness \u91cc\u4f7f\u7528\u4f60\u7684 Claude Code\u3001Codex \u548c OpenCode \u63d2\u4ef6\u4e0e\u8bbe\u7f6e\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kirkchinese",
+    "repoName": "harness-forge",
+    "repoBranch": "main"
+  },
+  "mirac221/frame-judge": {
+    "name": "mirac221/frame-judge",
+    "description": "A code-blind critic checks every ask in your request against the rendered frames of your AI's UI, animation or video. Claude Code, Cursor, Codex, ChatGPT, Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mirac221",
+    "repoName": "frame-judge",
+    "repoBranch": "main"
+  },
+  "d2a8k3u/claude-marketplace": {
+    "name": "d2a8k3u/claude-marketplace",
+    "description": "Claude Code plugin marketplace: cross-project memory and a Slack board that drafts your replies",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "d2a8k3u",
+    "repoName": "claude-marketplace",
+    "repoBranch": "main"
+  },
+  "a1-gallery/a1-mcp": {
+    "name": "a1-gallery/a1-mcp",
+    "description": "A1 Gallery MCP server \u2014 curated real website designs, sections, pages, fonts and measured design tokens for AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "a1-gallery",
+    "repoName": "a1-mcp",
+    "repoBranch": "main"
+  },
+  "claykrs/multi-clawd": {
+    "name": "claykrs/multi-clawd",
+    "description": "Multi-Claude for Claude Code: type /multi-clawd in any chat and it leads a crew of Claude agents working in parallel, each in its own git worktree, on your other Claude accounts. Plus separate Claude accounts side by...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "claykrs",
+    "repoName": "multi-clawd",
+    "repoBranch": "main"
+  },
+  "f0rgent/claude-skills-catalog": {
+    "name": "f0rgent/claude-skills-catalog",
+    "description": "Open-source Claude skills sorted by niche: dev, design, SEO, marketing, copywriting, SMM, UGC, video. Links to originals + an X reach skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "f0rgent",
+    "repoName": "claude-skills-catalog",
+    "repoBranch": "main"
+  },
+  "jsconu/pmo-skills": {
+    "name": "jsconu/pmo-skills",
+    "description": "25 free AI skills for project managers and PMO leaders: meeting debriefs, status checks, impact tracing, portfolio reports and steering decisions. Download for Claude or install in Claude Code. By Justin Scoville, PMP...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jsconu",
+    "repoName": "pmo-skills",
+    "repoBranch": "main"
+  },
+  "seedcaseio/crypto-self-custody-skill": {
+    "name": "seedcaseio/crypto-self-custody-skill",
+    "description": "Neutral AI skill to help you back up, protect and pass on your crypto seed phrase.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "seedcaseio",
+    "repoName": "crypto-self-custody-skill",
+    "repoBranch": "main"
+  },
+  "M1nu0x0/claude-utf8-guard": {
+    "name": "M1nu0x0/claude-utf8-guard",
+    "description": "Keeps Korean, Japanese and Chinese in Claude Code tool calls as UTF-8 instead of \\uXXXX escapes that turn into wrong characters. Workaround for anthropics/claude-code#83033. KR/EN/JP README",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "M1nu0x0",
+    "repoName": "claude-utf8-guard",
+    "repoBranch": "main"
+  },
+  "ctrivedi-ai/t-minus-claude-theme": {
+    "name": "ctrivedi-ai/t-minus-claude-theme",
+    "description": "A launch-themed look for the Claude desktop app: a rocket backdrop that lifts off while Claude works, a T-minus status line and a flight-stage tracker.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ctrivedi-ai",
+    "repoName": "t-minus-claude-theme",
+    "repoBranch": "main"
+  },
+  "TheBeckeros/CAD4Ai": {
+    "name": "TheBeckeros/CAD4Ai",
+    "description": "Interactive 3D CAD workbench for Claude Code: exact B-rep STEP viewer, measuring, sections, parameter sliders, versions, motion, local collision/FEM checks and notes that send the exact geometry back to Claude.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TheBeckeros",
+    "repoName": "CAD4Ai",
+    "repoBranch": "main"
+  },
+  "pg013c/pg-toolkit": {
+    "name": "pg013c/pg-toolkit",
+    "description": "My Claude Code toolkit: spec-first, test-first workflow as a plugin (skills, reviewer agent, hooks).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pg013c",
+    "repoName": "pg-toolkit",
+    "repoBranch": "main"
   }
 }
