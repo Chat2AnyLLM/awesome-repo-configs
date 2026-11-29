@@ -1,4 +1,13 @@
 {
+  "tanudai/astrodai-mcp": {
+    "name": "astrodai",
+    "description": "Claude Code plugin marketplace with the astrodai plugin: Vedic astrology from real calculations (Swiss Ephemeris, checked against JHora) through a free no-auth remote MCP server, covering birth chart, dasha life chapters, life areas, birth-time sensitivity and panchang, plus a skill that answers from your own Astrodai chart file. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tanudai",
+    "repoName": "astrodai-mcp",
+    "repoBranch": "main"
+  },
   "mlgxiii/skills": {
     "name": "lastware",
     "description": "Agent skills my co-founder Saf and I build on agentests. Start with agentests-audit: it reads your AGENTS.md, turns 5 to 7 rules into checks and replays your last 50 merged PRs, then lists every PR that broke a rule, the exact line, and who wrote it. Read-only, no API key. Also bref-ui and lastware-work plugins. MIT.",
