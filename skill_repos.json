@@ -61045,5 +61045,12 @@
         "name": "pg-toolkit",
         "branch": "main",
         "enabled": true
+    },
+    "Xeno-CI/box-cli": {
+        "owner": "Xeno-CI",
+        "name": "box-cli",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
