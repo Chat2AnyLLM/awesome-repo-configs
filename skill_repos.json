@@ -1,4 +1,10 @@
 {
+    "ChaitanyaKis/freelancer-ops-free": {
+        "owner": "ChaitanyaKis",
+        "name": "freelancer-ops-free",
+        "branch": "main",
+        "enabled": true
+    },
     "weird94/datalens-scrape-skill": {
         "owner": "weird94",
         "name": "datalens-scrape-skill",
