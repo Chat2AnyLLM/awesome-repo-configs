@@ -61245,5 +61245,108 @@
         "name": "humanize-ai",
         "branch": "main",
         "enabled": true
+    },
+    "shifulegend/claude-ready": {
+        "owner": "shifulegend",
+        "name": "claude-ready",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dmdhrumilmistry/indra": {
+        "owner": "dmdhrumilmistry",
+        "name": "indra",
+        "branch": "main",
+        "enabled": true
+    },
+    "SenjuWoo/Ultimate-AI-Starter-Bundle": {
+        "owner": "SenjuWoo",
+        "name": "Ultimate-AI-Starter-Bundle",
+        "branch": "main",
+        "enabled": true
+    },
+    "PatternVoid/unknot": {
+        "owner": "PatternVoid",
+        "name": "unknot",
+        "branch": "main",
+        "enabled": true
+    },
+    "socialcrawl/skills": {
+        "owner": "socialcrawl",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ydmitry/explain-skills": {
+        "owner": "ydmitry",
+        "name": "explain-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "angelscript-tools/angelscript-agent-kit": {
+        "owner": "angelscript-tools",
+        "name": "angelscript-agent-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "amessage-org/skills": {
+        "owner": "amessage-org",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "alberttao-feizao/boss-auto-greet": {
+        "owner": "alberttao-feizao",
+        "name": "boss-auto-greet",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "nclsndr/tack": {
+        "owner": "nclsndr",
+        "name": "tack",
+        "branch": "main",
+        "enabled": true
+    },
+    "leonardo-moraes360/pixel-artist-skill": {
+        "owner": "leonardo-moraes360",
+        "name": "pixel-artist-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "apppage-net/aso-skills": {
+        "owner": "apppage-net",
+        "name": "aso-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "acenntodigitalco/acento-web-orchestrator": {
+        "owner": "acenntodigitalco",
+        "name": "acento-web-orchestrator",
+        "branch": "main",
+        "enabled": true
+    },
+    "Paradiddle131/loadout": {
+        "owner": "Paradiddle131",
+        "name": "loadout",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ciro-maciel/ccm-stack": {
+        "owner": "ciro-maciel",
+        "name": "ccm-stack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "alchristleo/lean-sdd": {
+        "owner": "alchristleo",
+        "name": "lean-sdd",
+        "branch": "main",
+        "enabled": true
     }
 }

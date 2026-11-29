@@ -7975,5 +7975,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Paradiddle131/loadout": {
+    "owner": "Paradiddle131",
+    "name": "loadout",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "alchristleo/lean-sdd": {
+    "owner": "alchristleo",
+    "name": "lean-sdd",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

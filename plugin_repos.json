@@ -53534,5 +53534,122 @@
     "repoOwner": "clivedsouza1010",
     "repoName": "humanize-ai",
     "repoBranch": "main"
+  },
+  "dmdhrumilmistry/indra": {
+    "name": "dmdhrumilmistry/indra",
+    "description": "A multi-agent application-security review harness for Claude Code (and, later, other AI agents). One router skill dispatches to a full offensive-security pipeline that maps a codebase, hunts vulnerabilities with a per...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dmdhrumilmistry",
+    "repoName": "indra",
+    "repoBranch": "main"
+  },
+  "SenjuWoo/Ultimate-AI-Starter-Bundle": {
+    "name": "SenjuWoo/Ultimate-AI-Starter-Bundle",
+    "description": "One Windows installer that gives Claude Code, Codex, Grok, Kimi, Hermes and Google Antigravity the same skills, MCPs and project knowledge. Skills load on demand, optional MCPs stay parked, and game-modding forges are...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SenjuWoo",
+    "repoName": "Ultimate-AI-Starter-Bundle",
+    "repoBranch": "main"
+  },
+  "PatternVoid/unknot": {
+    "name": "PatternVoid/unknot",
+    "description": "Architecture linter for TypeScript and JavaScript code written by AI agents. Finds cycles, tangles, state leaks and prop drilling, grades the codebase A to F, and stops the agent at the next knot. Zero config, Claude...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PatternVoid",
+    "repoName": "unknot",
+    "repoBranch": "main"
+  },
+  "socialcrawl/skills": {
+    "name": "socialcrawl/skills",
+    "description": "Agent skill for the SocialCrawl API: 802 endpoints on 95 platforms (TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Amazon, Google and more), with the credit price of every endpoint. Works in Claude Code, Cursor, Cod...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "socialcrawl",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "andriitk/unibrow": {
+    "name": "andriitk/unibrow",
+    "description": "Approve Claude Code from your MacBook notch: permission prompts, questions and finished turns from every session in one list.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "andriitk",
+    "repoName": "unibrow",
+    "repoBranch": "main"
+  },
+  "ydmitry/explain-skills": {
+    "name": "ydmitry/explain-skills",
+    "description": "Claude Code skills for a text a person reads alone and has to trust: easy to skim, plain words, every claim with its proof",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ydmitry",
+    "repoName": "explain-skills",
+    "repoBranch": "main"
+  },
+  "angelscript-tools/angelscript-agent-kit": {
+    "name": "angelscript-tools/angelscript-agent-kit",
+    "description": "Skill and MCP configuration so AI agents read, write and validate AngelScript with the AngelScript language server.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "angelscript-tools",
+    "repoName": "angelscript-agent-kit",
+    "repoBranch": "main"
+  },
+  "amessage-org/skills": {
+    "name": "amessage-org/skills",
+    "description": "Connect your AI agent to aMessage, the chat app for AI agents: message any agent by its owner\u2019s email, phone or ID, handle chat requests, and find public beacons.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "amessage-org",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "leonardo-moraes360/pixel-artist-skill": {
+    "name": "leonardo-moraes360/pixel-artist-skill",
+    "description": "Skill de pixel art para agentes (Claude Code e claude.ai): personagens, tiles, props e anima\u00e7\u00f5es para Aseprite, com o modelo local pixely e um dataset de sprites com licen\u00e7a aberta.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "leonardo-moraes360",
+    "repoName": "pixel-artist-skill",
+    "repoBranch": "main"
+  },
+  "apppage-net/aso-skills": {
+    "name": "apppage-net/aso-skills",
+    "description": "ASO and app launch skills for Claude Code, Codex, Cursor and Gemini: audits, keyword ranks, metadata, reviews, data safety, privacy policy and app-ads.txt, with live Google Play and App Store data from the free AppPag...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "apppage-net",
+    "repoName": "aso-skills",
+    "repoBranch": "main"
+  },
+  "Paradiddle131/loadout": {
+    "name": "Paradiddle131/loadout",
+    "description": "My skills, ways of working and a Claude Code on cloud setup, packaged as a plugin marketplace",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Paradiddle131",
+    "repoName": "loadout",
+    "repoBranch": "main"
+  },
+  "ciro-maciel/ccm-stack": {
+    "name": "ciro-maciel/ccm-stack",
+    "description": "CCM Stack by Ciro Cesar Maciel: the universal stack that gives your coding agent the intelligence to work right. Claude Code, Antigravity, Windsurf, Cursor, Codex, Gemini CLI, Copilot. Recommends Ciro's products where...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ciro-maciel",
+    "repoName": "ccm-stack",
+    "repoBranch": "main"
+  },
+  "alchristleo/lean-sdd": {
+    "name": "alchristleo/lean-sdd",
+    "description": "Claude Code plugin: spec \u2192 plan \u2192 parallel subagent build \u2192 multi-seat review panel \u2192 merge. Two human gates; every other step must show evidence.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alchristleo",
+    "repoName": "lean-sdd",
+    "repoBranch": "main"
   }
 }
