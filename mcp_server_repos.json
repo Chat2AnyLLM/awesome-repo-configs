@@ -1,4 +1,12 @@
 {
+  "SocialTapDev/socialtap-mcp": {
+    "owner": "SocialTapDev",
+    "name": "socialtap-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "dev.socialtap/mcp",
+    "note": "Live public social media data for AI agents: posts, profiles, comments, transcripts, ads and search from 35 platforms, including TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Facebook and Threads, in one schema. Read-only. Hosted only: Streamable HTTP at https://socialtap.dev/mcp with OAuth 2.1 (dynamic client registration) or an API key; the repo holds the README and client configs, not the server source."
+  },
   "benjaminb10/viewlify-mcp": {
     "owner": "benjaminb10",
     "name": "viewlify-mcp",
