@@ -7954,5 +7954,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "luomufanye-cloud/draftseal": {
+    "owner": "luomufanye-cloud",
+    "name": "draftseal",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Sassy-Dog/skills": {
+    "owner": "Sassy-Dog",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "SomeClown/the-foundry": {
+    "owner": "SomeClown",
+    "name": "the-foundry",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

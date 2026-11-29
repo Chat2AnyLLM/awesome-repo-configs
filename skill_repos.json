@@ -61122,5 +61122,122 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "kurbaitaev/ghost-editor": {
+        "owner": "kurbaitaev",
+        "name": "ghost-editor",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "dryforge-ai/dryforge-plugin": {
+        "owner": "dryforge-ai",
+        "name": "dryforge-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "oil-oil/oil-slide": {
+        "owner": "oil-oil",
+        "name": "oil-slide",
+        "branch": "main",
+        "enabled": true
+    },
+    "eliorpom-cmd/antipode": {
+        "owner": "eliorpom-cmd",
+        "name": "antipode",
+        "branch": "main",
+        "enabled": true
+    },
+    "luomufanye-cloud/draftseal": {
+        "owner": "luomufanye-cloud",
+        "name": "draftseal",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "smrafiz/readback": {
+        "owner": "smrafiz",
+        "name": "readback",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Bugb-Technologies/bravos-plugins": {
+        "owner": "Bugb-Technologies",
+        "name": "bravos-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "Wangtielong/cad-to-3d": {
+        "owner": "Wangtielong",
+        "name": "cad-to-3d",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "S1eeeeeep/zh-thesis-anti-aigc": {
+        "owner": "S1eeeeeep",
+        "name": "zh-thesis-anti-aigc",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wrg32786/aeo-seo-geo-marketing": {
+        "owner": "wrg32786",
+        "name": "aeo-seo-geo-marketing",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "dnote/agent-skills": {
+        "owner": "dnote",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "weijingji/Enterprise-Coding-Agents": {
+        "owner": "weijingji",
+        "name": "Enterprise-Coding-Agents",
+        "branch": "main",
+        "enabled": true
+    },
+    "workingBen/host-headroom": {
+        "owner": "workingBen",
+        "name": "host-headroom",
+        "branch": "main",
+        "enabled": true
+    },
+    "PS-Honda/egoless-chamber": {
+        "owner": "PS-Honda",
+        "name": "egoless-chamber",
+        "branch": "main",
+        "enabled": true
+    },
+    "Sassy-Dog/skills": {
+        "owner": "Sassy-Dog",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SomeClown/the-foundry": {
+        "owner": "SomeClown",
+        "name": "the-foundry",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "razzaqinspires/claude-ai-connector-skill": {
+        "owner": "razzaqinspires",
+        "name": "claude-ai-connector-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "clivedsouza1010/humanize-ai": {
+        "owner": "clivedsouza1010",
+        "name": "humanize-ai",
+        "branch": "main",
+        "enabled": true
     }
 }

@@ -53444,5 +53444,95 @@
     "repoOwner": "Xeno-CI",
     "repoName": "box-cli",
     "repoBranch": "main"
+  },
+  "dryforge-ai/dryforge-plugin": {
+    "name": "dryforge-ai/dryforge-plugin",
+    "description": "Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dryforge-ai",
+    "repoName": "dryforge-plugin",
+    "repoBranch": "main"
+  },
+  "eliorpom-cmd/antipode": {
+    "name": "eliorpom-cmd/antipode",
+    "description": "Share your unused Claude Code limits: your agent works on someone's public project before your weekly limit resets.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eliorpom-cmd",
+    "repoName": "antipode",
+    "repoBranch": "main"
+  },
+  "smrafiz/readback": {
+    "name": "smrafiz/readback",
+    "description": "Review loop for AI-written code: gates first, then a fresh read-only reviewer with capped rounds. Claude Code plugin; plain markdown for any agent.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "smrafiz",
+    "repoName": "readback",
+    "repoBranch": "main"
+  },
+  "Bugb-Technologies/bravos-plugins": {
+    "name": "Bugb-Technologies/bravos-plugins",
+    "description": "Bravos plugins for Claude Code, Codex, Copilot, VS Code, Cursor, Gemini CLI and Antigravity",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Bugb-Technologies",
+    "repoName": "bravos-plugins",
+    "repoBranch": "main"
+  },
+  "dnote/agent-skills": {
+    "name": "dnote/agent-skills",
+    "description": "Dnote skills for AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dnote",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
+  },
+  "workingBen/host-headroom": {
+    "name": "workingBen/host-headroom",
+    "description": "Is there room for another AI agent on this machine? Read-only checks for macOS, Linux and containers.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "workingBen",
+    "repoName": "host-headroom",
+    "repoBranch": "main"
+  },
+  "PS-Honda/egoless-chamber": {
+    "name": "PS-Honda/egoless-chamber",
+    "description": "Lean, harness-agnostic AI coding workflow framework inspired by Egoless Programming \u2014 8 core skills (/ego:*), 4 zero-token deterministic Bun hooks, external context ledger, blind review, and 4-harness plugin bundle (C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PS-Honda",
+    "repoName": "egoless-chamber",
+    "repoBranch": "main"
+  },
+  "Sassy-Dog/skills": {
+    "name": "Sassy-Dog/skills",
+    "description": "Reusable AI agent skills and review agents for Claude Code, Gemini CLI, and other AI coding tools",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sassy-Dog",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "SomeClown/the-foundry": {
+    "name": "SomeClown/the-foundry",
+    "description": "A portable software-development agent team for Claude Code: nine specialized subagents with enforced permissions, tiered models, and a documented pipeline.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SomeClown",
+    "repoName": "the-foundry",
+    "repoBranch": "main"
+  },
+  "clivedsouza1010/humanize-ai": {
+    "name": "clivedsouza1010/humanize-ai",
+    "description": "Checks whether writing reads as AI-written, shows why, and rewrites it in rounds until local detectors read it as human and the facts still match.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "clivedsouza1010",
+    "repoName": "humanize-ai",
+    "repoBranch": "main"
   }
 }
