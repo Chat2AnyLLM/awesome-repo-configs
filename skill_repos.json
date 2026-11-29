@@ -61052,5 +61052,75 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "bmacbuilds/app-cloning-skill": {
+        "owner": "bmacbuilds",
+        "name": "app-cloning-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/funder-skill": {
+        "owner": "bmacbuilds",
+        "name": "funder-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/founder-skill": {
+        "owner": "bmacbuilds",
+        "name": "founder-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/instagram-skill": {
+        "owner": "bmacbuilds",
+        "name": "instagram-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/youtube-skill": {
+        "owner": "bmacbuilds",
+        "name": "youtube-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/linkedin-skill": {
+        "owner": "bmacbuilds",
+        "name": "linkedin-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/reel-editor-skill": {
+        "owner": "bmacbuilds",
+        "name": "reel-editor-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/builder-skill": {
+        "owner": "bmacbuilds",
+        "name": "builder-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/closer-skill": {
+        "owner": "bmacbuilds",
+        "name": "closer-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bmacbuilds/owner-skill": {
+        "owner": "bmacbuilds",
+        "name": "owner-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
