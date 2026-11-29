@@ -53435,5 +53435,14 @@
     "repoOwner": "pg013c",
     "repoName": "pg-toolkit",
     "repoBranch": "main"
+  },
+  "Xeno-CI/box-cli": {
+    "name": "box",
+    "description": "iOS builds and tests for your coding agent: Xcode on a real Mac, run from Linux, WSL or macOS, with compile errors, test results and Simulator screenshots back to the agent. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Xeno-CI",
+    "repoName": "box-cli",
+    "repoBranch": "main"
   }
 }
