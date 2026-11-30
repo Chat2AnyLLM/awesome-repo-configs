@@ -1,4 +1,11 @@
 {
+    "bishrulhaq/placeforge-landmark": {
+        "owner": "bishrulhaq",
+        "name": "placeforge-landmark",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
     "worklittle/jobs-mcp": {
         "owner": "worklittle",
         "name": "jobs-mcp",
