@@ -1,4 +1,12 @@
 {
+  "worklittle/jobs-mcp": {
+    "owner": "worklittle",
+    "name": "jobs-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.worklittle/jobs",
+    "note": "Free job search and apply MCP. Search 7.5M+ open jobs from company career pages, refreshed hourly, with links straight to the employer posting. Hosted only: Streamable HTTP at https://mcp.worklittle.com/. Search, job details, companies and market stats need no account. Resumes, cover letters and applying use OAuth or an API key from the person's Worklittle account. The repo holds the README, client configs and skills, not the server source."
+  },
   "kitedotnew/kite-agent-plugins": {
     "owner": "kitedotnew",
     "name": "kite-agent-plugins",

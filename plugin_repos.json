@@ -1,4 +1,13 @@
 {
+  "worklittle/jobs-mcp": {
+    "name": "worklittle-jobs",
+    "description": "Free job search and apply plugin for Claude Code: the Worklittle remote MCP server plus job-search skills. Search 7.5M+ open jobs from company career pages and apply for the person from their connected account. MIT.",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "worklittle",
+    "repoName": "jobs-mcp",
+    "repoBranch": "main"
+  },
   "tanudai/astrodai-mcp": {
     "name": "astrodai",
     "description": "Claude Code plugin marketplace with the astrodai plugin: Vedic astrology from real calculations (Swiss Ephemeris, checked against JHora) through a free no-auth remote MCP server, covering birth chart, dasha life chapters, life areas, birth-time sensitivity and panchang, plus a skill that answers from your own Astrodai chart file. MIT.",
