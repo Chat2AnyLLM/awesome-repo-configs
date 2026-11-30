@@ -1,4 +1,11 @@
 {
+    "worklittle/jobs-mcp": {
+        "owner": "worklittle",
+        "name": "jobs-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "kitedotnew/kite-agent-plugins": {
         "owner": "kitedotnew",
         "name": "kite-agent-plugins",
