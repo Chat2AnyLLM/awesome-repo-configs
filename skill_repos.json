@@ -1,4 +1,11 @@
 {
+    "tekliner/improvado-agentic-frameworks-and-skills": {
+        "owner": "tekliner",
+        "name": "improvado-agentic-frameworks-and-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "SocialTapDev/skills": {
         "owner": "SocialTapDev",
         "name": "skills",
