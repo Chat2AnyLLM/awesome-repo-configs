@@ -1,4 +1,11 @@
 {
+    "kitedotnew/kite-agent-plugins": {
+        "owner": "kitedotnew",
+        "name": "kite-agent-plugins",
+        "branch": "main",
+        "skillsPath": "plugins/kite/skills",
+        "enabled": true
+    },
     "tekliner/improvado-agentic-frameworks-and-skills": {
         "owner": "tekliner",
         "name": "improvado-agentic-frameworks-and-skills",

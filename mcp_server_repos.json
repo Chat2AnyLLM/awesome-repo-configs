@@ -1,4 +1,13 @@
 {
+  "kitedotnew/kite-agent-plugins": {
+    "owner": "kitedotnew",
+    "name": "kite-agent-plugins",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "new.kite/kite",
+    "subPath": "plugins/kite",
+    "note": "Kite (kite.new), an agent-first design tool: agents create and edit real, editable layers (frames, text, components, auto layout) in a design file the team edits live. Hosted only: Streamable HTTP at https://kite.new/api/mcp with OAuth; the repo holds the plugin, MCP client config and Kite skill, not the server source. MIT."
+  },
   "SocialTapDev/socialtap-mcp": {
     "owner": "SocialTapDev",
     "name": "socialtap-mcp",
