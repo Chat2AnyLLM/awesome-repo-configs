@@ -61369,5 +61369,147 @@
         "name": "lean-sdd",
         "branch": "main",
         "enabled": true
+    },
+    "fal3/swift-apple-skills": {
+        "owner": "fal3",
+        "name": "swift-apple-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "EvolutionUnleashed/skill-sentinel": {
+        "owner": "EvolutionUnleashed",
+        "name": "skill-sentinel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "muchuanhung/make-demo-video": {
+        "owner": "muchuanhung",
+        "name": "make-demo-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vzubcu/dotnet-48-master-architect-skill": {
+        "owner": "vzubcu",
+        "name": "dotnet-48-master-architect-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "methylo/paper-practice": {
+        "owner": "methylo",
+        "name": "paper-practice",
+        "branch": "main",
+        "enabled": true
+    },
+    "JuneYaooo/fixslop": {
+        "owner": "JuneYaooo",
+        "name": "fixslop",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "traderai-official/skills": {
+        "owner": "traderai-official",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "GFXER/sfx-library": {
+        "owner": "GFXER",
+        "name": "sfx-library",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "methylo/write-column-faculty": {
+        "owner": "methylo",
+        "name": "write-column-faculty",
+        "branch": "main",
+        "enabled": true
+    },
+    "4u-jimmy/4u-antigravity-setup": {
+        "owner": "4u-jimmy",
+        "name": "4u-antigravity-setup",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "romene-dev/echo": {
+        "owner": "romene-dev",
+        "name": "echo",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Gerges327/ai-godfather": {
+        "owner": "Gerges327",
+        "name": "ai-godfather",
+        "branch": "main",
+        "enabled": true
+    },
+    "arifinson/ui-icon": {
+        "owner": "arifinson",
+        "name": "ui-icon",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "why20261/tiktok-research": {
+        "owner": "why20261",
+        "name": "tiktok-research",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "lucas-saldanha-werneck/save-clear": {
+        "owner": "lucas-saldanha-werneck",
+        "name": "save-clear",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pavankumarbattineni/Abyss": {
+        "owner": "pavankumarbattineni",
+        "name": "Abyss",
+        "branch": "development",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "minhdaohuu/quayflow": {
+        "owner": "minhdaohuu",
+        "name": "quayflow",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "xiaomomini/fanqie-rank-scout": {
+        "owner": "xiaomomini",
+        "name": "fanqie-rank-scout",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "hz07s/unslop": {
+        "owner": "hz07s",
+        "name": "unslop",
+        "branch": "main",
+        "enabled": true
+    },
+    "why20261/kuaishou-social-media-search": {
+        "owner": "why20261",
+        "name": "kuaishou-social-media-search",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "lucas-saldanha-werneck/tab-queue": {
+        "owner": "lucas-saldanha-werneck",
+        "name": "tab-queue",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

@@ -53660,5 +53660,77 @@
     "repoOwner": "alchristleo",
     "repoName": "lean-sdd",
     "repoBranch": "main"
+  },
+  "fal3/swift-apple-skills": {
+    "name": "fal3/swift-apple-skills",
+    "description": "Reusable Swift and Apple platform skills for coding agents, with portable installation, tested examples, and design guidance.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fal3",
+    "repoName": "swift-apple-skills",
+    "repoBranch": "main"
+  },
+  "muchuanhung/make-demo-video": {
+    "name": "muchuanhung/make-demo-video",
+    "description": "Claude Code skill + mod that turns a repo, URL, PDF or text into a demo video (MP4 + GIF) in minutes. Make source into demo video\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "muchuanhung",
+    "repoName": "make-demo-video",
+    "repoBranch": "main"
+  },
+  "traderai-official/skills": {
+    "name": "traderai-official/skills",
+    "description": "Official Trader.AI agent skills and plugin: build, backtest and research trading strategies from your AI assistant.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "traderai-official",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "romene-dev/echo": {
+    "name": "romene-dev/echo",
+    "description": "Put the best minds to work on yours. Evidence-grounded echoes of great engineers, designers, athletes and founders review your code and designs, plan strategy, and export their principles for your AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "romene-dev",
+    "repoName": "echo",
+    "repoBranch": "main"
+  },
+  "Gerges327/ai-godfather": {
+    "name": "Gerges327/ai-godfather",
+    "description": "Your personal AI coach for Claude. Tell it what you want done; it picks everything for you and stays with you until it's finished.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Gerges327",
+    "repoName": "ai-godfather",
+    "repoBranch": "main"
+  },
+  "lucas-saldanha-werneck/save-clear": {
+    "name": "lucas-saldanha-werneck/save-clear",
+    "description": "Say \"save and clear\": Claude saves decisions, clears its own context and resumes from the summary. Also runs alone when context gets big.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lucas-saldanha-werneck",
+    "repoName": "save-clear",
+    "repoBranch": "main"
+  },
+  "minhdaohuu/quayflow": {
+    "name": "minhdaohuu/quayflow",
+    "description": "Run Claude Code across your own Claude accounts. In Automatic mode, a session or claude -p job that hits a usage limit switches to an account with room and retries once, in place. Output and exit code stay Claude's ow...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "minhdaohuu",
+    "repoName": "quayflow",
+    "repoBranch": "main"
+  },
+  "lucas-saldanha-werneck/tab-queue": {
+    "name": "lucas-saldanha-werneck/tab-queue",
+    "description": "One Chrome window on your Mac becomes a queue on your phone. Done closes the tab on the Mac.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lucas-saldanha-werneck",
+    "repoName": "tab-queue",
+    "repoBranch": "main"
   }
 }
