@@ -1,4 +1,11 @@
 {
+    "paperandbeyond23-gif/restosignals-mcp": {
+        "owner": "paperandbeyond23-gif",
+        "name": "restosignals-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "heygen-com/hyperframes": {
         "owner": "heygen-com",
         "name": "hyperframes",
