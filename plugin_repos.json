@@ -1,4 +1,13 @@
 {
+  "paperandbeyond23-gif/restosignals-mcp": {
+    "name": "restosignals",
+    "description": "RestoSignals plugin for Claude Code: a hosted MCP server and skill that find US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, plus liquor-license lookup.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "paperandbeyond23-gif",
+    "repoName": "restosignals-mcp",
+    "repoBranch": "main"
+  },
   "heygen-com/hyperframes": {
     "name": "heygen-com/hyperframes",
     "description": "HeyGen's open-source AI video editor as a Claude Code plugin: create and edit videos as HTML, CSS and GSAP and render them to MP4, with skills for captions, voiceover, motion graphics and porting Remotion projects.",
