@@ -1,4 +1,13 @@
 {
+  "heygen-com/hyperframes": {
+    "name": "heygen-com/hyperframes",
+    "description": "HeyGen's open-source AI video editor as a Claude Code plugin: create and edit videos as HTML, CSS and GSAP and render them to MP4, with skills for captions, voiceover, motion graphics and porting Remotion projects.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "heygen-com",
+    "repoName": "hyperframes",
+    "repoBranch": "main"
+  },
   "worklittle/jobs-mcp": {
     "name": "worklittle-jobs",
     "description": "Free job search and apply plugin for Claude Code: the Worklittle remote MCP server plus job-search skills. Search 7.5M+ open jobs from company career pages and apply for the person from their connected account. MIT.",

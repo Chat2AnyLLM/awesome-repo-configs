@@ -1,4 +1,11 @@
 {
+    "heygen-com/hyperframes": {
+        "owner": "heygen-com",
+        "name": "hyperframes",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "bishrulhaq/placeforge-landmark": {
         "owner": "bishrulhaq",
         "name": "placeforge-landmark",
