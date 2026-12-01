@@ -1,4 +1,11 @@
 {
+    "roamseo/roamseo-plugins": {
+        "owner": "roamseo",
+        "name": "roamseo-plugins",
+        "branch": "main",
+        "skillsPath": "plugins/roamseo/skills",
+        "enabled": true
+    },
     "deepthix/bridger": {
         "owner": "deepthix",
         "name": "bridger",
