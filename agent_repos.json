@@ -8003,5 +8003,26 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "kiduki77/human-rights": {
+    "owner": "kiduki77",
+    "name": "human-rights",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "vladimiracunadev-create/operational-ai-agents": {
+    "owner": "vladimiracunadev-create",
+    "name": "operational-ai-agents",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "siifii/sauces": {
+    "owner": "siifii",
+    "name": "sauces",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

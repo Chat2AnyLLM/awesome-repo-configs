@@ -53741,5 +53741,122 @@
     "repoOwner": "lucas-saldanha-werneck",
     "repoName": "tab-queue",
     "repoBranch": "main"
+  },
+  "timoncool/givememod": {
+    "name": "timoncool/givememod",
+    "description": "Claude Code mods on demand \u2014 a skill that reads your conversation and builds the mod that fits: plan progress bar, files pane, context gauge, risky-command guard, test watcher. 11 tested templates, 29 building blocks,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "timoncool",
+    "repoName": "givememod",
+    "repoBranch": "main"
+  },
+  "duolahypercho/z-stack": {
+    "name": "duolahypercho/z-stack",
+    "description": "Proof-first Claude Code workflows. /z-stack:evidence shows before and after screenshots of a change.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "duolahypercho",
+    "repoName": "z-stack",
+    "repoBranch": "main"
+  },
+  "kiduki77/human-rights": {
+    "name": "kiduki77/human-rights",
+    "description": "AI writes the code, humans own the decisions. A human-gated workflow plugin for Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kiduki77",
+    "repoName": "human-rights",
+    "repoBranch": "main"
+  },
+  "cmdai-hq/humans-md-plugins": {
+    "name": "cmdai-hq/humans-md-plugins",
+    "description": "HUMANS.md for Claude Code, Codex, Cursor and Copilot: load your own HUMANS.md at the start of each session.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cmdai-hq",
+    "repoName": "humans-md-plugins",
+    "repoBranch": "main"
+  },
+  "100bee/claude-code-mods": {
+    "name": "100bee/claude-code-mods",
+    "description": "Claude Code\ub97c \ub0b4 \uc190\uc5d0 \ub9de\uac8c \ubc14\uafb8\ub294 mod \ubaa8\uc74c: \uc0ac\uc774\ub4dc\ubc14, \ucc44\ud305 \ud14c\ub9c8, \uc791\uc5c5 \uc911 \uc624\ub9ac",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "100bee",
+    "repoName": "claude-code-mods",
+    "repoBranch": "main"
+  },
+  "timoncool/angry-switcher": {
+    "name": "timoncool/angry-switcher",
+    "description": "Swear at Claude Code all you like. It reads the clean version: typos, translit, wrong keyboard layout, swearing and caps cleaned before Claude reads your prompt.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "timoncool",
+    "repoName": "angry-switcher",
+    "repoBranch": "main"
+  },
+  "Lumiwealth/lumibot-trading-skills": {
+    "name": "Lumiwealth/lumibot-trading-skills",
+    "description": "Trading strategy skills for Claude Code, Codex and Cursor, built on LumiBot. Backtest and trade stocks, options, crypto and futures with AI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Lumiwealth",
+    "repoName": "lumibot-trading-skills",
+    "repoBranch": "main"
+  },
+  "timoncool/slapbox": {
+    "name": "timoncool/slapbox",
+    "description": "\ud83c\udf51 Spank Claude when it messes up \u2014 a stress-relief mod for Claude Code: cartoon butt, 8 slappers, 9 butts, marks, combos, sounds. Claude gets the tally with your next message. English and Russian.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "timoncool",
+    "repoName": "slapbox",
+    "repoBranch": "main"
+  },
+  "siifii/sauces": {
+    "name": "siifii/sauces",
+    "description": "Claude Code plugin: turn Figma, screenshots, PDFs and SVGs into mobile UI that fits your project (Flutter, Compose, SwiftUI, CMP, React Native).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "siifii",
+    "repoName": "sauces",
+    "repoBranch": "main"
+  },
+  "zamminhduy123/clean-charts": {
+    "name": "zamminhduy123/clean-charts",
+    "description": "Agent Skill for Claude Code & co.: clean, publication-ready benchmark charts (bar, pass@k, cost-vs-quality, scatter, pie, radar, slides) in the AI model-launch style. Python + matplotlib.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zamminhduy123",
+    "repoName": "clean-charts",
+    "repoBranch": "main"
+  },
+  "ghaldring9294/bindle": {
+    "name": "ghaldring9294/bindle",
+    "description": "Git-portable, domain-scoped Claude Code context.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ghaldring9294",
+    "repoName": "bindle",
+    "repoBranch": "main"
+  },
+  "SuresoftTechnologies/covera-plugin": {
+    "name": "SuresoftTechnologies/covera-plugin",
+    "description": "COVERA agent skills for COVER code coverage workflows: coverage build setup, build verification, embedded coverage collection, and C/C++ analysis diagnosis.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SuresoftTechnologies",
+    "repoName": "covera-plugin",
+    "repoBranch": "main"
+  },
+  "wilso5192/claude-skills": {
+    "name": "wilso5192/claude-skills",
+    "description": "Install 32 modular Agent Skills for Claude in six packs, each doing one job, showing evidence, and working standalone or via plugin marketplace.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wilso5192",
+    "repoName": "claude-skills",
+    "repoBranch": "main"
   }
 }

@@ -61525,5 +61525,104 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "timoncool/givememod": {
+        "owner": "timoncool",
+        "name": "givememod",
+        "branch": "main",
+        "enabled": true
+    },
+    "duolahypercho/z-stack": {
+        "owner": "duolahypercho",
+        "name": "z-stack",
+        "branch": "main",
+        "enabled": true
+    },
+    "timoncool/dream-skill": {
+        "owner": "timoncool",
+        "name": "dream-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "kiduki77/human-rights": {
+        "owner": "kiduki77",
+        "name": "human-rights",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cmdai-hq/humans-md-plugins": {
+        "owner": "cmdai-hq",
+        "name": "humans-md-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "Lumiwealth/lumibot-trading-skills": {
+        "owner": "Lumiwealth",
+        "name": "lumibot-trading-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SceneSpine/ai-agent-skills": {
+        "owner": "SceneSpine",
+        "name": "ai-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "siifii/sauces": {
+        "owner": "siifii",
+        "name": "sauces",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Wush1dao/hukuk-kurulu": {
+        "owner": "Wush1dao",
+        "name": "hukuk-kurulu",
+        "branch": "main",
+        "enabled": true
+    },
+    "gloriaowowo/esoteric-tarot-3d": {
+        "owner": "gloriaowowo",
+        "name": "esoteric-tarot-3d",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "zamminhduy123/clean-charts": {
+        "owner": "zamminhduy123",
+        "name": "clean-charts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ghaldring9294/bindle": {
+        "owner": "ghaldring9294",
+        "name": "bindle",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SuresoftTechnologies/covera-plugin": {
+        "owner": "SuresoftTechnologies",
+        "name": "covera-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "why20261/douyin-comments-insight-analysis": {
+        "owner": "why20261",
+        "name": "douyin-comments-insight-analysis",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wilso5192/claude-skills": {
+        "owner": "wilso5192",
+        "name": "claude-skills",
+        "branch": "main",
+        "enabled": true
     }
 }
