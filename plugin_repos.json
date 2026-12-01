@@ -1,4 +1,13 @@
 {
+  "deepthix/bridger": {
+    "name": "bridger",
+    "description": "Bridger plugin for Claude Code: bridge up to 5 Claude Code (or Codex) sessions on different machines with a link, talk to all or @someone. End-to-end encrypted (AES-256-GCM, key only in the link fragment), erased when anyone cuts the bridge. No account, self-hostable relay. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "deepthix",
+    "repoName": "bridger",
+    "repoBranch": "main"
+  },
   "paperandbeyond23-gif/restosignals-mcp": {
     "name": "restosignals",
     "description": "RestoSignals plugin for Claude Code: a hosted MCP server and skill that find US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, plus liquor-license lookup.",
