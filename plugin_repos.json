@@ -6,8 +6,7 @@
     "type": "marketplace",
     "repoOwner": "deepthix",
     "repoName": "bridger",
-    "repoBranch": "main",
-    "pluginPath": "plugin"
+    "repoBranch": "main"
   },
   "paperandbeyond23-gif/restosignals-mcp": {
     "name": "restosignals",
