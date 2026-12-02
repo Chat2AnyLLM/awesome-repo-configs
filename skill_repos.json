@@ -61742,5 +61742,12 @@
         "name": "sysdesign",
         "branch": "master",
         "enabled": true
-    }
+    },
+  "moonlitnayeem/fairvalid-ai": {
+    "owner": "moonlitnayeem",
+    "name": "fairvalid-ai",
+    "branch": "main",
+    "enabled": true,
+    "skillsPath": "skills"
+  }
 }
