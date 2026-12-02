@@ -560,5 +560,13 @@
     "enabled": true,
     "serverName": "com.lotsofsounds/mcp",
     "note": "Search, inspect, and download CC0 royalty-free sound effects from Lots of Sounds. Hosted only: Streamable HTTP at https://api.lotsofsounds.com/mcp (browse_samples works without a key; search_sounds, get_sound, and download_sound require an x-api-key header). The repo holds client configs and setup guides. MIT."
+  },
+  "LogBrewCo/mcp": {
+    "owner": "LogBrewCo",
+    "name": "mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "co.logbrew/mcp",
+    "note": "Hosted only: Streamable HTTP at https://logbrew.co/mcp with OAuth sign-in. AI agents read errors, logs, traces, and product analytics from LogBrew and can triage issues. Apache-2.0."
   }
 }

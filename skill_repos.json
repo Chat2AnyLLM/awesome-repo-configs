@@ -61749,5 +61749,12 @@
     "branch": "main",
     "enabled": true,
     "skillsPath": "skills"
+  },
+  "LogBrewCo/skills": {
+    "owner": "LogBrewCo",
+    "name": "skills",
+    "branch": "main",
+    "enabled": true,
+    "skillsPath": "plugins/logbrew/skills"
   }
 }
