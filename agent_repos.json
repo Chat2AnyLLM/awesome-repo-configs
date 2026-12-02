@@ -8024,5 +8024,33 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "nirholas/three.ws": {
+    "owner": "nirholas",
+    "name": "three.ws",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kevin-2023-code/job-agent": {
+    "owner": "kevin-2023-code",
+    "name": "job-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "MacroTechTitan/MaximusAI": {
+    "owner": "MacroTechTitan",
+    "name": "MaximusAI",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "paulopanissa/harness-execution": {
+    "owner": "paulopanissa",
+    "name": "harness-execution",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

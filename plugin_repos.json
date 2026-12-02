@@ -53885,5 +53885,122 @@
     "repoOwner": "wilso5192",
     "repoName": "claude-skills",
     "repoBranch": "main"
+  },
+  "nirholas/three.ws": {
+    "name": "nirholas/three.ws",
+    "description": "Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nirholas",
+    "repoName": "three.ws",
+    "repoBranch": "main"
+  },
+  "kevin-2023-code/job-agent": {
+    "name": "kevin-2023-code/job-agent",
+    "description": "Open-source job-search skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: score roles, tailor your r\u00e9sum\u00e9, fill applications up to Submit, track and prep. Uses the TrueInterview MCP.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kevin-2023-code",
+    "repoName": "job-agent",
+    "repoBranch": "main"
+  },
+  "andreilungeanu/grok-delegate-mcp": {
+    "name": "andreilungeanu/grok-delegate-mcp",
+    "description": "Turn your coding agent into a council: bring Grok and Composer into the conversation for second opinions, then hand them plans and edits. MCP server and plugin for the Grok Build CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "andreilungeanu",
+    "repoName": "grok-delegate-mcp",
+    "repoBranch": "main"
+  },
+  "mohammad-k-shah/stickyAIusage": {
+    "name": "mohammad-k-shah/stickyAIusage",
+    "description": "Know before you hit the limit: your Claude Code limits in the Windows taskbar or the Mac menu bar, when you'll hit them at this pace, and which session needs you.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mohammad-k-shah",
+    "repoName": "stickyAIusage",
+    "repoBranch": "main"
+  },
+  "Pierry/harness": {
+    "name": "Pierry/harness",
+    "description": "Safety rails for Claude Code: block destructive commands and secrets, keep dependencies current with a cooldown, pinned security skills, Joern code graph.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Pierry",
+    "repoName": "harness",
+    "repoBranch": "main"
+  },
+  "and3r817/dot-claude-plugins": {
+    "name": "and3r817/dot-claude-plugins",
+    "description": "A small collection of plugins I use with Claude Code",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "and3r817",
+    "repoName": "dot-claude-plugins",
+    "repoBranch": "main"
+  },
+  "fulfillbot/sourcing-fulfillment-mcp": {
+    "name": "fulfillbot/sourcing-fulfillment-mcp",
+    "description": "Fulfillbot.com MCP server and AI agent skill for product sourcing, inventory and order fulfillment: check stock, place dropshipping orders, follow purchase orders and shipments from Claude, ChatGPT, Claude Code or Cur...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fulfillbot",
+    "repoName": "sourcing-fulfillment-mcp",
+    "repoBranch": "main"
+  },
+  "sports-data-hq/fighterapi-mcp": {
+    "name": "sports-data-hq/fighterapi-mcp",
+    "description": "FighterAPI: UFC fight data for AI agents. Remote MCP server, REST API and 4 Claude skills, plus 10 analytics skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sports-data-hq",
+    "repoName": "fighterapi-mcp",
+    "repoBranch": "main"
+  },
+  "sports-data-hq/acesapi-mcp": {
+    "name": "sports-data-hq/acesapi-mcp",
+    "description": "AcesAPI: ATP and WTA tennis data for AI agents. Remote MCP server, REST API and 4 Claude skills, plus 10 analytics skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sports-data-hq",
+    "repoName": "acesapi-mcp",
+    "repoBranch": "main"
+  },
+  "sports-data-hq/endzoneapi-mcp": {
+    "name": "sports-data-hq/endzoneapi-mcp",
+    "description": "EndzoneAPI: NFL and college football data for AI agents. Remote MCP server, REST API and 13 Claude skills, plus 10 analytics skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sports-data-hq",
+    "repoName": "endzoneapi-mcp",
+    "repoBranch": "main"
+  },
+  "deserteaglemj/jack": {
+    "name": "deserteaglemj/jack",
+    "description": "Claude Code plugin that takes one line to shipped, proven work. Ideas from BMAD, Superpowers, GSD, Spec Kit and more.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "deserteaglemj",
+    "repoName": "jack",
+    "repoBranch": "main"
+  },
+  "sa1dasari/sysdesign": {
+    "name": "sa1dasari/sysdesign",
+    "description": "Claude Code skill: turn any system design topic into an interactive page. Architecture walkthroughs, changes to try, live charts. For learners and interview prep",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sa1dasari",
+    "repoName": "sysdesign",
+    "repoBranch": "master"
+  },
+  "paulopanissa/harness-execution": {
+    "name": "paulopanissa/harness-execution",
+    "description": "HX \u2014 one lean agent harness for Claude Code + Codex CLI: fewer tokens, no throwaway spec .md files, stack-routed agents, diff-scoped quality gate.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "paulopanissa",
+    "repoName": "harness-execution",
+    "repoBranch": "main"
   }
 }

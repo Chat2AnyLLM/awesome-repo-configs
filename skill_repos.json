@@ -61652,5 +61652,95 @@
         "name": "claude-skills",
         "branch": "main",
         "enabled": true
+    },
+    "nirholas/three.ws": {
+        "owner": "nirholas",
+        "name": "three.ws",
+        "branch": "main",
+        "enabled": true
+    },
+    "kevin-2023-code/job-agent": {
+        "owner": "kevin-2023-code",
+        "name": "job-agent",
+        "branch": "main",
+        "enabled": true
+    },
+    "andreilungeanu/grok-delegate-mcp": {
+        "owner": "andreilungeanu",
+        "name": "grok-delegate-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "robfromboulder/mini-brain-toolkit": {
+        "owner": "robfromboulder",
+        "name": "mini-brain-toolkit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Pierry/harness": {
+        "owner": "Pierry",
+        "name": "harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "and3r817/dot-claude-plugins": {
+        "owner": "and3r817",
+        "name": "dot-claude-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "fulfillbot/sourcing-fulfillment-mcp": {
+        "owner": "fulfillbot",
+        "name": "sourcing-fulfillment-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sports-data-hq/fighterapi-mcp": {
+        "owner": "sports-data-hq",
+        "name": "fighterapi-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "sports-data-hq/acesapi-mcp": {
+        "owner": "sports-data-hq",
+        "name": "acesapi-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "sports-data-hq/endzoneapi-mcp": {
+        "owner": "sports-data-hq",
+        "name": "endzoneapi-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "ehwan/roundtable-agents": {
+        "owner": "ehwan",
+        "name": "roundtable-agents",
+        "branch": "main",
+        "enabled": true
+    },
+    "MacroTechTitan/MaximusAI": {
+        "owner": "MacroTechTitan",
+        "name": "MaximusAI",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "deserteaglemj/jack": {
+        "owner": "deserteaglemj",
+        "name": "jack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sa1dasari/sysdesign": {
+        "owner": "sa1dasari",
+        "name": "sysdesign",
+        "branch": "master",
+        "enabled": true
     }
 }
