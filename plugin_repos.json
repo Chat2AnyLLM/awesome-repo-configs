@@ -1,4 +1,94 @@
 {
+  "bmacbuilds/app-cloning-skill": {
+    "name": "appcloning",
+    "description": "Turn an app idea, URL, or screenshots into a working application. /appcloning plans, builds and tests it; each of its eleven stages is also its own command. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "app-cloning-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/builder-skill": {
+    "name": "builder",
+    "description": "Builds AI agents for a real business, as Claude skills: a business brain, approval gates, an agent card and a schedule, tested on the business's own example and ready to hand over. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "builder-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/reel-editor-skill": {
+    "name": "reeleditor",
+    "description": "Turns a talking-head phone video into a finished vertical reel, with captions, a hook, cards and camera moves on the words you say, and plans a reel before you film. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "reel-editor-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/youtube-skill": {
+    "name": "youtube",
+    "description": "Eleven commands that run your YouTube channel with you: scripts with a scored hook, the title and thumbnail as one pair, an edit list from your transcript, Shorts, descriptions, chapters and your comments. It writes; you upload. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "youtube-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/linkedin-skill": {
+    "name": "linkedin",
+    "description": "Eleven commands that run your LinkedIn with you: posts in your own voice, comments, replies, your profile scored out of 100, the week's plan, carousels, DMs and your inbox sorted. It writes; you post. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "linkedin-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/instagram-skill": {
+    "name": "instagram",
+    "description": "Thirteen commands that run your Instagram account with you: reels with a scored hook and a timed beat sheet, captions, carousels, stories, your profile, your week, comments, replies and DMs. It writes; you post. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "instagram-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/founder-skill": {
+    "name": "founder",
+    "description": "Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, simulated buyers, pricing, the offer, real margins, marketing, brand, operations, the launch and the business plan. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "founder-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/funder-skill": {
+    "name": "funder",
+    "description": "Eleven commands that take a startup from idea to a funded round: market size, a 36-month model, the business plan and pitch deck, investors ranked by fit from public sources, outreach drafted for your yes, term sheets in plain English and the data room. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "funder-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/closer-skill": {
+    "name": "closer",
+    "description": "Eleven commands that run a small sales team: leads from public listings, cold email drafted for your yes, follow-ups until a call is booked, a prospect brief, a call coach, the proposal and contract, one board for every deal, and the month forecast. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "closer-skill",
+    "repoBranch": "main"
+  },
+  "bmacbuilds/owner-skill": {
+    "name": "owner",
+    "description": "Forty-four commands that help run a small business: cash and payroll, bills, invoices, the month-end close, leads, the CRM, ads, content, reviews, proposals, contracts, the inbox, hiring and a Monday brief. Nothing is sent, posted or paid without the owner's yes. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "owner-skill",
+    "repoBranch": "main"
+  },
   "deepthix/bridger": {
     "name": "bridger",
     "description": "Bridger plugin for Claude Code: bridge up to 5 Claude Code (or Codex) sessions on different machines with a link, talk to all or @someone. End-to-end encrypted (AES-256-GCM, key only in the link fragment), erased when anyone cuts the bridge. No account, self-hostable relay. MIT.",
