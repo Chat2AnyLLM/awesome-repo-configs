@@ -54101,5 +54101,14 @@
     "repoOwner": "LogBrewCo",
     "repoName": "skills",
     "repoBranch": "main"
+  },
+  "tuantqse90/chordsi": {
+    "name": "tuantqse90/chordsi",
+    "description": "ChordSI by Chord: 34 crypto and market data skills in six plugins (trade, tokens, wallets, markets, defi, research). Swap, bridge and send skills prepare unsigned transactions the user's own wallet signs; others read token safety, holders, charts, smart money, wallet PnL, market calendar, prediction odds and DeFi yields.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tuantqse90",
+    "repoName": "chordsi",
+    "repoBranch": "main"
   }
 }
