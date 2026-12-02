@@ -61756,5 +61756,12 @@
     "branch": "main",
     "enabled": true,
     "skillsPath": "plugins/logbrew/skills"
+  },
+  "tuantqse90/chordsi": {
+    "owner": "tuantqse90",
+    "name": "chordsi",
+    "branch": "main",
+    "enabled": true,
+    "skillsPath": "skills"
   }
 }
