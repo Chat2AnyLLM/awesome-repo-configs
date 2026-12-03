@@ -54110,5 +54110,122 @@
     "repoOwner": "tuantqse90",
     "repoName": "chordsi",
     "repoBranch": "main"
+  },
+  "wednesday-solutions/alfred": {
+    "name": "wednesday-solutions/alfred",
+    "description": "Alfred: the free, open-source AI that makes Claude Code, Codex, Cursor and 60+ agents build, test and ship like a senior team. By Wednesday Solutions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wednesday-solutions",
+    "repoName": "alfred",
+    "repoBranch": "main"
+  },
+  "keli-wen/cospan": {
+    "name": "keli-wen/cospan",
+    "description": "Unified orchestration across coding agents \u2014 async delegation & programmable cross-harness workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok Build.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keli-wen",
+    "repoName": "cospan",
+    "repoBranch": "master"
+  },
+  "legba-app/skills": {
+    "name": "legba-app/skills",
+    "description": "Official Legba skill. Gets agents onto sites that block cloud traffic, escalating from plain fetch to hardened browsers only when needed. Flat pricing, no bandwidth meter.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "legba-app",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "Maciej86/stepkit": {
+    "name": "Maciej86/stepkit",
+    "description": "Plugin do Claude Code: zbuduj aplikacj\u0119 www z AI krok po kroku, bez programowania. Makieta, modu\u0142y, testy i publikacja.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Maciej86",
+    "repoName": "stepkit",
+    "repoBranch": "main"
+  },
+  "zagrosi-code/zagrosi-forge": {
+    "name": "zagrosi-code/zagrosi-forge",
+    "description": "Test-first planning, implementation and behavior-preserving cleanup for Claude Code and Codex, with optional cross-model review.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zagrosi-code",
+    "repoName": "zagrosi-forge",
+    "repoBranch": "main"
+  },
+  "Zune2004/diagramsmith": {
+    "name": "Zune2004/diagramsmith",
+    "description": "Diagrams from any AI agent, drawn locally: Mermaid, hand-drawn whiteboard style and interactive HTML explorers. Agent skill, Claude plugin, MCP server and CLI. No account, no API key.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Zune2004",
+    "repoName": "diagramsmith",
+    "repoBranch": "main"
+  },
+  "DataZooDE/anofox-decide": {
+    "name": "DataZooDE/anofox-decide",
+    "description": "DuckDB extension: evaluate natural-language predicates and answer sets with TypeSafe Jev or local open decision models (Julia-1, Laya)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DataZooDE",
+    "repoName": "anofox-decide",
+    "repoBranch": "main"
+  },
+  "boraeresici/security-audit-kit": {
+    "name": "boraeresici/security-audit-kit",
+    "description": "Local, pinned security scanning for any git repo: secrets, SAST, dependency CVEs, IaC and containers from git hooks, with no CI or account. Skills for Claude Code, Codex, Copilot and Cursor sort real findings from noi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "boraeresici",
+    "repoName": "security-audit-kit",
+    "repoBranch": "main"
+  },
+  "Asuskf/claude-skills": {
+    "name": "Asuskf/claude-skills",
+    "description": "Skills de Claude Code (AWS, Terraform, datos en Microsoft, GitHub, agentes) como marketplace de plugins: buenas practicas citadas, cuotas, antipatrones y checklist.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Asuskf",
+    "repoName": "claude-skills",
+    "repoBranch": "main"
+  },
+  "d31ruv/claude-ambient": {
+    "name": "d31ruv/claude-ambient",
+    "description": "Animated ambient backgrounds for the Claude Code terminal: matrix rain, sakura petals, snow, stars, embers, or describe your own vibe with /scene. A tiny official-API mod, no fork.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "d31ruv",
+    "repoName": "claude-ambient",
+    "repoBranch": "main"
+  },
+  "purewater2011/skillloom-skills": {
+    "name": "purewater2011/skillloom-skills",
+    "description": "33 free, MIT-licensed agent skills for Claude Code, Codex and Cursor \u2014 slide decks, web pages and motion clips, all rendered locally. No API key required.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "purewater2011",
+    "repoName": "skillloom-skills",
+    "repoBranch": "main"
+  },
+  "maifeeulasad/cterm": {
+    "name": "maifeeulasad/cterm",
+    "description": "cerm - A terminal integration / shim tool. cterm sits between a process and its shell so that command executions can be streamed, tracked, recorded, and driven by agents \u2014 without an agent ever needing to hold the cre...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "maifeeulasad",
+    "repoName": "cterm",
+    "repoBranch": "main"
+  },
+  "GomelHawk/VeroPlugins": {
+    "name": "GomelHawk/VeroPlugins",
+    "description": "VeroPlugins: one marketplace for every Vero plugin for Claude Code. VeroDiff shows what Claude changed on each turn, VeroDotto lets Claude read your office documents, VeroRunto turns suggested commands into buttons, V...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "GomelHawk",
+    "repoName": "VeroPlugins",
+    "repoBranch": "main"
   }
 }

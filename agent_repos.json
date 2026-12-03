@@ -8052,5 +8052,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "zagrosi-code/zagrosi-forge": {
+    "owner": "zagrosi-code",
+    "name": "zagrosi-forge",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

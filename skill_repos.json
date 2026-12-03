@@ -61743,25 +61743,130 @@
         "branch": "master",
         "enabled": true
     },
-  "moonlitnayeem/fairvalid-ai": {
-    "owner": "moonlitnayeem",
-    "name": "fairvalid-ai",
-    "branch": "main",
-    "enabled": true,
-    "skillsPath": "skills"
-  },
-  "LogBrewCo/skills": {
-    "owner": "LogBrewCo",
-    "name": "skills",
-    "branch": "main",
-    "enabled": true,
-    "skillsPath": "plugins/logbrew/skills"
-  },
-  "tuantqse90/chordsi": {
-    "owner": "tuantqse90",
-    "name": "chordsi",
-    "branch": "main",
-    "enabled": true,
-    "skillsPath": "skills"
-  }
+    "moonlitnayeem/fairvalid-ai": {
+        "owner": "moonlitnayeem",
+        "name": "fairvalid-ai",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "skills"
+    },
+    "LogBrewCo/skills": {
+        "owner": "LogBrewCo",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "plugins/logbrew/skills"
+    },
+    "tuantqse90/chordsi": {
+        "owner": "tuantqse90",
+        "name": "chordsi",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "skills"
+    },
+    "oil-oil/beautify-github-readme": {
+        "owner": "oil-oil",
+        "name": "beautify-github-readme",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "wednesday-solutions/alfred": {
+        "owner": "wednesday-solutions",
+        "name": "alfred",
+        "branch": "main",
+        "enabled": true
+    },
+    "openfate-ai/openfate-mcp": {
+        "owner": "openfate-ai",
+        "name": "openfate-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keli-wen/cospan": {
+        "owner": "keli-wen",
+        "name": "cospan",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "legba-app/skills": {
+        "owner": "legba-app",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Maciej86/stepkit": {
+        "owner": "Maciej86",
+        "name": "stepkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "zagrosi-code/zagrosi-forge": {
+        "owner": "zagrosi-code",
+        "name": "zagrosi-forge",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Zune2004/diagramsmith": {
+        "owner": "Zune2004",
+        "name": "diagramsmith",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DataZooDE/anofox-decide": {
+        "owner": "DataZooDE",
+        "name": "anofox-decide",
+        "branch": "main",
+        "enabled": true
+    },
+    "boraeresici/security-audit-kit": {
+        "owner": "boraeresici",
+        "name": "security-audit-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "Asuskf/claude-skills": {
+        "owner": "Asuskf",
+        "name": "claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "TobeMagic/aimagician-skills": {
+        "owner": "TobeMagic",
+        "name": "aimagician-skills",
+        "branch": "master",
+        "enabled": true
+    },
+    "LevyBytes/AI-SKILL-context-management-with-markdown": {
+        "owner": "LevyBytes",
+        "name": "AI-SKILL-context-management-with-markdown",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "purewater2011/skillloom-skills": {
+        "owner": "purewater2011",
+        "name": "skillloom-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "maifeeulasad/cterm": {
+        "owner": "maifeeulasad",
+        "name": "cterm",
+        "branch": "main",
+        "enabled": true
+    },
+    "GomelHawk/VeroPlugins": {
+        "owner": "GomelHawk",
+        "name": "VeroPlugins",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    }
 }
