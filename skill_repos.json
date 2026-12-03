@@ -61868,5 +61868,12 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "Panahifarah/cloud-ops-skills": {
+        "owner": "Panahifarah",
+        "name": "cloud-ops-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
