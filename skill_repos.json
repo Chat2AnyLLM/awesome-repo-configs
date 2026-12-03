@@ -61763,5 +61763,12 @@
     "branch": "main",
     "enabled": true,
     "skillsPath": "skills"
+  },
+  "yiios/llm-api-purity-check": {
+    "owner": "yiios",
+    "name": "llm-api-purity-check",
+    "branch": "main",
+    "enabled": true,
+    "skillsPath": "skills"
   }
 }
