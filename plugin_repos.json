@@ -54211,8 +54211,8 @@
     "repoBranch": "main"
   },
   "maifeeulasad/cterm": {
-    "name": "maifeeulasad/cterm",
-    "description": "cerm - A terminal integration / shim tool. cterm sits between a process and its shell so that command executions can be streamed, tracked, recorded, and driven by agents \u2014 without an agent ever needing to hold the cre...",
+    "name": "cterm",
+    "description": "Run and observe shell executions through the local cterm daemon so they are recorded, streamable, and replayable \u2014 without the agent holding SSH keys.",
     "enabled": true,
     "type": "marketplace",
     "repoOwner": "maifeeulasad",
