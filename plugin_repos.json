@@ -54227,5 +54227,122 @@
     "repoOwner": "GomelHawk",
     "repoName": "VeroPlugins",
     "repoBranch": "main"
+  },
+  "localixai/plugins": {
+    "name": "localixai/plugins",
+    "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "localixai",
+    "repoName": "plugins",
+    "repoBranch": "main"
+  },
+  "lufox-digital/claude-code-marketplace": {
+    "name": "lufox-digital/claude-code-marketplace",
+    "description": "Curated Agent Skills collection for AI-assisted development. Open standard \u2014 agentskills.io. Portable across Claude Code, Cursor, Copilot, Codex, Gemini CLI, and 30+ more agents. By Netresearch.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lufox-digital",
+    "repoName": "claude-code-marketplace",
+    "repoBranch": "main"
+  },
+  "maton-ai/api-gateway-skill": {
+    "name": "maton-ai/api-gateway-skill",
+    "description": "API gateway with managed auth. Connect your AI to Slack, HubSpot, Salesforce, Google Workspace, Shopify, and more with a single API key.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "maton-ai",
+    "repoName": "api-gateway-skill",
+    "repoBranch": "main"
+  },
+  "genclass-dev/GenClass": {
+    "name": "genclass-dev/GenClass",
+    "description": "GenClass Runtime: a 10 MB in-browser model that detects race conditions, stale responses and duplicate requests in web apps; opt-in guard mode can prevent some of them. npm i @genclass/runtime",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "genclass-dev",
+    "repoName": "GenClass",
+    "repoBranch": "main"
+  },
+  "alexnthnz/keel": {
+    "name": "alexnthnz/keel",
+    "description": "An engineering loop for Claude Code: the main session leads, ponytail builds, critic reviews. Adapted from pstack by Lauren Tan.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alexnthnz",
+    "repoName": "keel",
+    "repoBranch": "main"
+  },
+  "keepplain/keepplain-plugin": {
+    "name": "keepplain/keepplain-plugin",
+    "description": "Your coding agents' past sessions as memory: search them, open the turn, see where agents failed.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keepplain",
+    "repoName": "keepplain-plugin",
+    "repoBranch": "master"
+  },
+  "pipamann/offload-to-hetzner": {
+    "name": "pipamann/offload-to-hetzner",
+    "description": "Offload heavy builds, Docker, test suites and parallel AI-agent work from your Mac to short-lived Hetzner Cloud servers. Claude Code plugin + Agent Skill, a Hetzner alternative to Vercel's offload-to-sandbox.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pipamann",
+    "repoName": "offload-to-hetzner",
+    "repoBranch": "main"
+  },
+  "MrBruceKing/claude-black-hole-theme": {
+    "name": "MrBruceKing/claude-black-hole-theme",
+    "description": "A Claude Code plugin and live GPU shader theme for the Claude desktop app: an Interstellar-inspired black hole behind the Code tab that reacts to models, context, quota, and orbiting subagents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MrBruceKing",
+    "repoName": "claude-black-hole-theme",
+    "repoBranch": "main"
+  },
+  "AymaneARBAI/ux-that-sells": {
+    "name": "AymaneARBAI/ux-that-sells",
+    "description": "Agent skill: UI/UX rules for interfaces that feel effortless and sell better. By Reflet Origin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AymaneARBAI",
+    "repoName": "ux-that-sells",
+    "repoBranch": "main"
+  },
+  "Famulor-SI/Famulor-Skill": {
+    "name": "Famulor-SI/Famulor-Skill",
+    "description": "Agent skill for Famulor voice, WhatsApp and webchat AI assistants. Channel-specific prompting, complete MCP/API guidance, CLI and TypeScript workflows.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Famulor-SI",
+    "repoName": "Famulor-Skill",
+    "repoBranch": "main"
+  },
+  "saroj-shahi/ship-site": {
+    "name": "saroj-shahi/ship-site",
+    "description": "Release-readiness skill for marketing sites (Next.js, Astro, Nuxt, SvelteKit, Hugo and more): parallel audits, real-browser checks, a GO/NO-GO report and launch plan, gated releases and smoke tests. Works with Claude...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "saroj-shahi",
+    "repoName": "ship-site",
+    "repoBranch": "main"
+  },
+  "teamrig/teamrig": {
+    "name": "teamrig/teamrig",
+    "description": "Coordinate a team of parallel Agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "teamrig",
+    "repoName": "teamrig",
+    "repoBranch": "main"
+  },
+  "l3lackcurtains/jod": {
+    "name": "l3lackcurtains/jod",
+    "description": "\ud83e\udded Engineering workflow plugin for Claude Code that keeps AI-written changes on the road. Plan, build, test, review, ship: scope fence and drift alarm, existing-pattern discipline, calibrated review, evidence before do...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "l3lackcurtains",
+    "repoName": "jod",
+    "repoBranch": "main"
   }
 }

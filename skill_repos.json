@@ -61868,5 +61868,108 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "alchaincyf/huashu-skills": {
+        "owner": "alchaincyf",
+        "name": "huashu-skills",
+        "branch": "master",
+        "enabled": true
+    },
+    "taxueseek/argo": {
+        "owner": "taxueseek",
+        "name": "argo",
+        "branch": "main",
+        "enabled": true
+    },
+    "localixai/plugins": {
+        "owner": "localixai",
+        "name": "plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "maton-ai/api-gateway-skill": {
+        "owner": "maton-ai",
+        "name": "api-gateway-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "genclass-dev/GenClass": {
+        "owner": "genclass-dev",
+        "name": "GenClass",
+        "branch": "main",
+        "enabled": true
+    },
+    "alexnthnz/keel": {
+        "owner": "alexnthnz",
+        "name": "keel",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keepplain/keepplain-plugin": {
+        "owner": "keepplain",
+        "name": "keepplain-plugin",
+        "branch": "master",
+        "enabled": true
+    },
+    "pipamann/offload-to-hetzner": {
+        "owner": "pipamann",
+        "name": "offload-to-hetzner",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Hutchy147/AllForOne": {
+        "owner": "Hutchy147",
+        "name": "AllForOne",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AymaneARBAI/ux-that-sells": {
+        "owner": "AymaneARBAI",
+        "name": "ux-that-sells",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Famulor-SI/Famulor-Skill": {
+        "owner": "Famulor-SI",
+        "name": "Famulor-Skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Kaushal830/3d-interactive-website-skill": {
+        "owner": "Kaushal830",
+        "name": "3d-interactive-website-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "saroj-shahi/ship-site": {
+        "owner": "saroj-shahi",
+        "name": "ship-site",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "teamrig/teamrig": {
+        "owner": "teamrig",
+        "name": "teamrig",
+        "branch": "main",
+        "enabled": true
+    },
+    "dykuang/research-navigator": {
+        "owner": "dykuang",
+        "name": "research-navigator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "l3lackcurtains/jod": {
+        "owner": "l3lackcurtains",
+        "name": "jod",
+        "branch": "main",
+        "enabled": true
     }
 }

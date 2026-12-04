@@ -8059,5 +8059,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "alexnthnz/keel": {
+    "owner": "alexnthnz",
+    "name": "keel",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
