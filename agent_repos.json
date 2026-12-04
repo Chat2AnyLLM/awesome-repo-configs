@@ -8066,5 +8066,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "stavT/agentic-due-diligence": {
+    "owner": "stavT",
+    "name": "agentic-due-diligence",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zato-coach/zato-coach-plugin": {
+    "owner": "zato-coach",
+    "name": "zato-coach-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Fortitude-Group/OmnisSwarm": {
+    "owner": "Fortitude-Group",
+    "name": "OmnisSwarm",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

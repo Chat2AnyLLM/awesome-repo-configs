@@ -54344,5 +54344,122 @@
     "repoOwner": "l3lackcurtains",
     "repoName": "jod",
     "repoBranch": "main"
+  },
+  "athola/skrills": {
+    "name": "athola/skrills",
+    "description": "Coordinate skills between Codex, Copilot, and Claude Code. Validates, analyzes, and syncs skills, subagents, commands, and configuration between multiple CLIs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "athola",
+    "repoName": "skrills",
+    "repoBranch": "master"
+  },
+  "mchawa/eidos": {
+    "name": "mchawa/eidos",
+    "description": "Bridging architectural intent and autonomous coding agents through living specifications, SpecDeltas, and invariant-test traceability.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mchawa",
+    "repoName": "eidos",
+    "repoBranch": "main"
+  },
+  "Widal-Inc/aretuza": {
+    "name": "Widal-Inc/aretuza",
+    "description": "Shows what your AI coding agents spend, and helps to spend less. A plugin for Claude Code, an extension for the Claude app, and a command line tool.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Widal-Inc",
+    "repoName": "aretuza",
+    "repoBranch": "main"
+  },
+  "stavT/agentic-due-diligence": {
+    "name": "stavT/agentic-due-diligence",
+    "description": "Open-source agent skill for startup due diligence: ranked red flags and hire, invest or partner verdicts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "stavT",
+    "repoName": "agentic-due-diligence",
+    "repoBranch": "main"
+  },
+  "veqzo/claude-code-setup": {
+    "name": "veqzo/claude-code-setup",
+    "description": "\ud83d\udd04 One Claude Code setup for my desktop and MacBook, synced through git, with guardrails that keep secrets out.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "veqzo",
+    "repoName": "claude-code-setup",
+    "repoBranch": "main"
+  },
+  "pedromondek/better-claude-code-telegram": {
+    "name": "pedromondek/better-claude-code-telegram",
+    "description": "Telegram for Claude Code: AskUserQuestion buttons, a notice when Claude waits on you, voice transcription and one bot for every instance on the machine.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pedromondek",
+    "repoName": "better-claude-code-telegram",
+    "repoBranch": "main"
+  },
+  "LaXnZ/agents-wrapped": {
+    "name": "LaXnZ/agents-wrapped",
+    "description": "Claude Code Wrapped, Codex Wrapped, Cursor Wrapped, all in one. Your year with coding agents as a private, interactive story, a video and pictures.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LaXnZ",
+    "repoName": "agents-wrapped",
+    "repoBranch": "main"
+  },
+  "shironigun/marketplace": {
+    "name": "shironigun/marketplace",
+    "description": "Claude Code plugins for the work around shipping software: QA automation, bug filing, release notes, design review, feature explainers, how-to guides, and a LinkedIn revamp built from facts. Human-gated, no secrets in...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shironigun",
+    "repoName": "marketplace",
+    "repoBranch": "main"
+  },
+  "0xethanq/crypto-trading-skills": {
+    "name": "0xethanq/crypto-trading-skills",
+    "description": "TradeSkill | 95 bundled AI Agent skills & 156 official catalog entries across 15 crypto exchanges & DEXs (OKX, Binance, Kraken, Uniswap, Jupiter) for Claude Code, Cursor, Codex & Windsurf.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "0xethanq",
+    "repoName": "crypto-trading-skills",
+    "repoBranch": "main"
+  },
+  "kenmulford/milestone-suite": {
+    "name": "kenmulford/milestone-suite",
+    "description": "Five Claude Code plugins that take a feature from a brief to merged pull requests, test-first, then check the result fits the codebase.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kenmulford",
+    "repoName": "milestone-suite",
+    "repoBranch": "main"
+  },
+  "hon2be/webmcp-gate": {
+    "name": "hon2be/webmcp-gate",
+    "description": "Authenticated bridge from a logged-in web app tab to Claude Code, Codex and other MCP agents over a local WebSocket (no browser extension)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hon2be",
+    "repoName": "webmcp-gate",
+    "repoBranch": "main"
+  },
+  "zato-coach/zato-coach-plugin": {
+    "name": "zato-coach/zato-coach-plugin",
+    "description": "Zato: an AI health and training coach for Claude Code. Plans and reviews your training, connects to your training platforms, and keeps its memory in a Markdown workspace you own.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zato-coach",
+    "repoName": "zato-coach-plugin",
+    "repoBranch": "main"
+  },
+  "Fortitude-Group/OmnisSwarm": {
+    "name": "Fortitude-Group/OmnisSwarm",
+    "description": "Claude Code plugin for multi-agent work. Gives subagents a shared task board and memory, stops them clashing on files, gates 'done' on your build and tests, and draws the swarm live in a pane. Local only, no network c...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Fortitude-Group",
+    "repoName": "OmnisSwarm",
+    "repoBranch": "master"
   }
 }

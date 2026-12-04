@@ -61971,5 +61971,94 @@
         "name": "jod",
         "branch": "main",
         "enabled": true
+    },
+    "athola/skrills": {
+        "owner": "athola",
+        "name": "skrills",
+        "branch": "master",
+        "enabled": true
+    },
+    "mchawa/eidos": {
+        "owner": "mchawa",
+        "name": "eidos",
+        "branch": "main",
+        "enabled": true
+    },
+    "Widal-Inc/aretuza": {
+        "owner": "Widal-Inc",
+        "name": "aretuza",
+        "branch": "main",
+        "enabled": true
+    },
+    "jenny-gecglr/youtube-automation-competitor-analysis": {
+        "owner": "jenny-gecglr",
+        "name": "youtube-automation-competitor-analysis",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "stavT/agentic-due-diligence": {
+        "owner": "stavT",
+        "name": "agentic-due-diligence",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "veqzo/claude-code-setup": {
+        "owner": "veqzo",
+        "name": "claude-code-setup",
+        "branch": "main",
+        "enabled": true
+    },
+    "pedromondek/better-claude-code-telegram": {
+        "owner": "pedromondek",
+        "name": "better-claude-code-telegram",
+        "branch": "main",
+        "enabled": true
+    },
+    "asman-afk/grand-reformer-skill": {
+        "owner": "asman-afk",
+        "name": "grand-reformer-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "LaXnZ/agents-wrapped": {
+        "owner": "LaXnZ",
+        "name": "agents-wrapped",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zlsamwang/job-application-agent": {
+        "owner": "zlsamwang",
+        "name": "job-application-agent",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "shironigun/marketplace": {
+        "owner": "shironigun",
+        "name": "marketplace",
+        "branch": "main",
+        "enabled": true
+    },
+    "0xethanq/crypto-trading-skills": {
+        "owner": "0xethanq",
+        "name": "crypto-trading-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kenmulford/milestone-suite": {
+        "owner": "kenmulford",
+        "name": "milestone-suite",
+        "branch": "main",
+        "enabled": true
+    },
+    "zato-coach/zato-coach-plugin": {
+        "owner": "zato-coach",
+        "name": "zato-coach-plugin",
+        "branch": "main",
+        "enabled": true
     }
 }
