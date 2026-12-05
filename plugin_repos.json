@@ -54587,5 +54587,131 @@
     "repoOwner": "clockgrove",
     "repoName": "pendulum",
     "repoBranch": "main"
+  },
+  "blotato/contentskills": {
+    "name": "blotato/contentskills",
+    "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "blotato",
+    "repoName": "contentskills",
+    "repoBranch": "main"
+  },
+  "mestrecs/skills": {
+    "name": "mestrecs/skills",
+    "description": "Run parallel AI agents (many coding chats) on one repo without collisions: a git worktree per chat, a test queue, a PR each, cross-model review and a merge queue. Agent Skill for Claude Code, Codex and Gemini CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mestrecs",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "CedarLoom/cedarloom": {
+    "name": "CedarLoom/cedarloom",
+    "description": "CedarLoom: Claude Code plugins for planned, reviewed agent work",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "CedarLoom",
+    "repoName": "cedarloom",
+    "repoBranch": "main"
+  },
+  "m4bwav/pixelwright": {
+    "name": "m4bwav/pixelwright",
+    "description": "Pixel art for AI agents, made and animated in code and proved by gates: true-grid snap, palette lock, cleanup, tiles, masked animation, sheets; numpy+Pillow pxw.py CLI",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "m4bwav",
+    "repoName": "pixelwright",
+    "repoBranch": "main"
+  },
+  "ihudak/shipwright": {
+    "name": "ihudak/shipwright",
+    "description": "Shipwright \u2014 Claude Code workflows from idea to release",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ihudak",
+    "repoName": "shipwright",
+    "repoBranch": "main"
+  },
+  "Miaoutch/freeShop": {
+    "name": "Miaoutch/freeShop",
+    "description": "freeShop: free, community-made mods for Claude Code (themes, panes, commands, hooks). Add yours by pull request!",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Miaoutch",
+    "repoName": "freeShop",
+    "repoBranch": "main"
+  },
+  "shipafk/afk-build": {
+    "name": "shipafk/afk-build",
+    "description": "Claude Code plugin that turns an idea into tested, reviewed, committed code while you sleep: spec interview, one approved plan per milestone, then an unattended runner where fresh Claude sessions write failing tests,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shipafk",
+    "repoName": "afk-build",
+    "repoBranch": "main"
+  },
+  "zentesimal/faceless-youtube-video-creator-skill": {
+    "name": "zentesimal/faceless-youtube-video-creator-skill",
+    "description": "Claude Code skill that makes whole faceless YouTube videos locally: topic, script, AI voiceover, animated slides, subtitles, chapters and A/B thumbnails.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zentesimal",
+    "repoName": "faceless-youtube-video-creator-skill",
+    "repoBranch": "main"
+  },
+  "nudarofficial/humanize": {
+    "name": "nudarofficial/humanize",
+    "description": "Free Claude skill that rewrites AI-generated text so it reads naturally, keeps every fact, and flags AI phrasing. English, Arabic and Spanish. Based on Wikipedia's Signs of AI writing.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nudarofficial",
+    "repoName": "humanize",
+    "repoBranch": "main"
+  },
+  "bkocdur/lighthouse-md": {
+    "name": "bkocdur/lighthouse-md",
+    "description": "Free tool to fix PageSpeed Insights issues with AI. Claude Code skill + CLI that turns a Lighthouse audit into a fix plan for coding agents (Claude Code, Codex, Cursor, Copilot).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bkocdur",
+    "repoName": "lighthouse-md",
+    "repoBranch": "main"
+  },
+  "skillnest-dev/skill-doctor": {
+    "name": "skillnest-dev/skill-doctor",
+    "description": "Find out why your Claude Code skills don't load or don't trigger, and fix them. Scans installed skills, explains silent SKILL.md failures, rewrites weak descriptions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "skillnest-dev",
+    "repoName": "skill-doctor",
+    "repoBranch": "main"
+  },
+  "gosuda/claude-code-modpack": {
+    "name": "gosuda/claude-code-modpack",
+    "description": "Unofficial Claude Code modpack: one plugin, every feature a switch in /config.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gosuda",
+    "repoName": "claude-code-modpack",
+    "repoBranch": "main"
+  },
+  "sanchpet/armamentarium": {
+    "name": "sanchpet/armamentarium",
+    "description": "Claude Code plugin marketplace: reasoning and verification skills that work in any repository",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sanchpet",
+    "repoName": "armamentarium",
+    "repoBranch": "main"
+  },
+  "jamiemitchellconsultants/pencils-down": {
+    "name": "jamiemitchellconsultants/pencils-down",
+    "description": "Claude Code plugin for gated, human-reviewed feature delivery with AI coding agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jamiemitchellconsultants",
+    "repoName": "pencils-down",
+    "repoBranch": "main"
   }
 }

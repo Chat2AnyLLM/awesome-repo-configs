@@ -62159,5 +62159,120 @@
         "name": "pendulum",
         "branch": "main",
         "enabled": true
+    },
+    "blotato/contentskills": {
+        "owner": "blotato",
+        "name": "contentskills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mestrecs/skills": {
+        "owner": "mestrecs",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nospicyplease/amazon-ppc-advanced-skills": {
+        "owner": "nospicyplease",
+        "name": "amazon-ppc-advanced-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "CedarLoom/cedarloom": {
+        "owner": "CedarLoom",
+        "name": "cedarloom",
+        "branch": "main",
+        "enabled": true
+    },
+    "brandup-academy/cutkit-ai": {
+        "owner": "brandup-academy",
+        "name": "cutkit-ai",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "m4bwav/pixelwright": {
+        "owner": "m4bwav",
+        "name": "pixelwright",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ihudak/shipwright": {
+        "owner": "ihudak",
+        "name": "shipwright",
+        "branch": "main",
+        "enabled": true
+    },
+    "shipafk/afk-build": {
+        "owner": "shipafk",
+        "name": "afk-build",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Datapusatgrt1/reverse-engineer-marketing": {
+        "owner": "Datapusatgrt1",
+        "name": "reverse-engineer-marketing",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zentesimal/faceless-youtube-video-creator-skill": {
+        "owner": "zentesimal",
+        "name": "faceless-youtube-video-creator-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "montesemasping/listedbyagent": {
+        "owner": "montesemasping",
+        "name": "listedbyagent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nudarofficial/humanize": {
+        "owner": "nudarofficial",
+        "name": "humanize",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LoserLab/meshtastic-claude-skill": {
+        "owner": "LoserLab",
+        "name": "meshtastic-claude-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bkocdur/lighthouse-md": {
+        "owner": "bkocdur",
+        "name": "lighthouse-md",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "skillnest-dev/skill-doctor": {
+        "owner": "skillnest-dev",
+        "name": "skill-doctor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sanchpet/armamentarium": {
+        "owner": "sanchpet",
+        "name": "armamentarium",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jamiemitchellconsultants/pencils-down": {
+        "owner": "jamiemitchellconsultants",
+        "name": "pencils-down",
+        "branch": "main",
+        "enabled": true
     }
 }
