@@ -54587,5 +54587,14 @@
     "repoOwner": "clockgrove",
     "repoName": "pendulum",
     "repoBranch": "main"
+  },
+  "romanticamaj/suno-toolkits": {
+    "name": "suno-toolkits",
+    "description": "Batch-submit prompts.json files to Suno and download whole workspaces as lossless WAV with metadata sidecars. Each skill is one script the model launches, not a model-driven browser loop. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "romanticamaj",
+    "repoName": "suno-toolkits",
+    "repoBranch": "main"
   }
 }
