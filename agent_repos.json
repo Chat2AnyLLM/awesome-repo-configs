@@ -8087,5 +8087,19 @@
     "branch": "master",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "aaddrick/unofficial-brand-book": {
+    "owner": "aaddrick",
+    "name": "unofficial-brand-book",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "KhodorRifaii/Agentic-team": {
+    "owner": "KhodorRifaii",
+    "name": "Agentic-team",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

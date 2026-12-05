@@ -62060,5 +62060,104 @@
         "name": "zato-coach-plugin",
         "branch": "main",
         "enabled": true
+    },
+    "ilang-ai/Imprint": {
+        "owner": "ilang-ai",
+        "name": "Imprint",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pbe-creative-ventures/gta6-skill-pack": {
+        "owner": "pbe-creative-ventures",
+        "name": "gta6-skill-pack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Gramcart-Labs/kitcrate": {
+        "owner": "Gramcart-Labs",
+        "name": "kitcrate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SRathinaGiri/AutoFlowMate": {
+        "owner": "SRathinaGiri",
+        "name": "AutoFlowMate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "lamngockhuong/termote-plugins": {
+        "owner": "lamngockhuong",
+        "name": "termote-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "berkantshn/marketingskills-tr": {
+        "owner": "berkantshn",
+        "name": "marketingskills-tr",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mmgghh/claude-orchestrate": {
+        "owner": "mmgghh",
+        "name": "claude-orchestrate",
+        "branch": "main",
+        "enabled": true
+    },
+    "shihaanhussain/style-bible": {
+        "owner": "shihaanhussain",
+        "name": "style-bible",
+        "branch": "main",
+        "enabled": true
+    },
+    "AdCodicem/skills": {
+        "owner": "AdCodicem",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "dbaggott/dnbg-plugins": {
+        "owner": "dbaggott",
+        "name": "dnbg-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "anilsoylu/famiglia-agent-skills": {
+        "owner": "anilsoylu",
+        "name": "famiglia-agent-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "aaddrick/unofficial-brand-book": {
+        "owner": "aaddrick",
+        "name": "unofficial-brand-book",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "KhodorRifaii/Agentic-team": {
+        "owner": "KhodorRifaii",
+        "name": "Agentic-team",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "roy7/claude-skill-grok-review": {
+        "owner": "roy7",
+        "name": "claude-skill-grok-review",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "clockgrove/pendulum": {
+        "owner": "clockgrove",
+        "name": "pendulum",
+        "branch": "main",
+        "enabled": true
     }
 }

@@ -54461,5 +54461,131 @@
     "repoOwner": "Fortitude-Group",
     "repoName": "OmnisSwarm",
     "repoBranch": "master"
+  },
+  "ilang-ai/Imprint": {
+    "name": "ilang-ai/Imprint",
+    "description": "Your portable working profile (.dna.md) + personalized iLang v5.0 judgment across 13+ AI coding agents (Claude Code, Codex, Antigravity, Cursor, Gemini CLI, Hermes, Windsurf). Under 500 tokens.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ilang-ai",
+    "repoName": "Imprint",
+    "repoBranch": "main"
+  },
+  "SRathinaGiri/AutoFlowMate": {
+    "name": "SRathinaGiri/AutoFlowMate",
+    "description": "Free, open-source Windows automation (RPA): build flows in a visual flowchart or record them like a macro. Excel, PDF, Word, e-mail, Tally, web, OCR, offline DPDP redaction. 17 languages, AI-assistant plugins.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SRathinaGiri",
+    "repoName": "AutoFlowMate",
+    "repoBranch": "main"
+  },
+  "lamngockhuong/termote-plugins": {
+    "name": "lamngockhuong/termote-plugins",
+    "description": "Termote plugin for Claude Code and Codex: coordinate the agents in your termote panes (generated from lamngockhuong/termote)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lamngockhuong",
+    "repoName": "termote-plugins",
+    "repoBranch": "main"
+  },
+  "berkantshn/marketingskills-tr": {
+    "name": "berkantshn/marketingskills-tr",
+    "description": "Claude Code i\u00e7in T\u00fcrkiye'ye uyarlanm\u0131\u015f pazarlama becerileri: e-ticaret, SEO, reklam, abonelik, mobil uygulama. Made By FALCREB",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "berkantshn",
+    "repoName": "marketingskills-tr",
+    "repoBranch": "main"
+  },
+  "mmgghh/claude-orchestrate": {
+    "name": "mmgghh/claude-orchestrate",
+    "description": "Claude Code plugin for staged plans and subagent delegation, with approval checkpoints, resumable progress, and context-size reminders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mmgghh",
+    "repoName": "claude-orchestrate",
+    "repoBranch": "main"
+  },
+  "shihaanhussain/style-bible": {
+    "name": "shihaanhussain/style-bible",
+    "description": "4,325 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shihaanhussain",
+    "repoName": "style-bible",
+    "repoBranch": "main"
+  },
+  "AdCodicem/skills": {
+    "name": "AdCodicem/skills",
+    "description": "Personal Claude Code plugin marketplace: skills, subagents, hooks and MCP servers grouped into thematic plugins, some also packaged for claude.ai and the Claude API.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AdCodicem",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "dbaggott/dnbg-plugins": {
+    "name": "dbaggott/dnbg-plugins",
+    "description": "An opinionated software factory, packaged as a set of Claude Code plugins. AI-driven and human-directed: agents do the work, you make the calls. Honed over its first 7 months across 35 repos, ~2k PRs, 1.2M+ lines of c...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dbaggott",
+    "repoName": "dnbg-plugins",
+    "repoBranch": "main"
+  },
+  "tonysafonov/skills": {
+    "name": "tonysafonov/skills",
+    "description": "Agent skills that measure before they claim: load testing, MCP token cuts, ADRs agents actually see, Codex migration.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tonysafonov",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "anilsoylu/famiglia-agent-skills": {
+    "name": "anilsoylu/famiglia-agent-skills",
+    "description": "Agent skills for Claude Code, Codex, Cursor and OpenCode: take a feature from plan to merged PR with review gates, run SEO for a site, and write text that doesn't read as AI. Subagents and safety hooks included.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "anilsoylu",
+    "repoName": "famiglia-agent-skills",
+    "repoBranch": "master"
+  },
+  "aaddrick/unofficial-brand-book": {
+    "name": "aaddrick/unofficial-brand-book",
+    "description": "Reverse-engineer an unofficial brand book from any public website. Every claim tagged stated, observed or inferred with its source, rendered as a PDF in the brand's own style. A Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aaddrick",
+    "repoName": "unofficial-brand-book",
+    "repoBranch": "main"
+  },
+  "KhodorRifaii/Agentic-team": {
+    "name": "KhodorRifaii/Agentic-team",
+    "description": "Team of Claude Code agents with different jobs: manager, full-stack AI engineer, QA, marketing, prompt engineer. Brief, build, independent QA check, your approval before anything goes out.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "KhodorRifaii",
+    "repoName": "Agentic-team",
+    "repoBranch": "main"
+  },
+  "roy7/claude-skill-grok-review": {
+    "name": "roy7/claude-skill-grok-review",
+    "description": "Claude Code skill: get second opinions from Grok Build via the local grok CLI \u2014 read-only cross-model code review",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "roy7",
+    "repoName": "claude-skill-grok-review",
+    "repoBranch": "main"
+  },
+  "clockgrove/pendulum": {
+    "name": "clockgrove/pendulum",
+    "description": "Label a GitHub issue and walk away: a coding agent (Claude Code, Codex or Copilot CLI) plans, builds and opens the PR, a second agent reviews it, and your CI and merge queue land it. Open-source plugin + GitHub Action.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "clockgrove",
+    "repoName": "pendulum",
+    "repoBranch": "main"
   }
 }
