@@ -54830,5 +54830,77 @@
     "repoOwner": "Nadir-Alishly",
     "repoName": "enki",
     "repoBranch": "main"
+  },
+  "AlexjComeau/marmalade": {
+    "name": "AlexjComeau/marmalade",
+    "description": "Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find out which brands AI recommends to your buyers.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AlexjComeau",
+    "repoName": "marmalade",
+    "repoBranch": "main"
+  },
+  "raoufb3n/claude-code-wrapped": {
+    "name": "raoufb3n/claude-code-wrapped",
+    "description": "Your year in Claude Code as Spotify Wrapped-style images: tokens burned, streak, model twin and top artist cards.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "raoufb3n",
+    "repoName": "claude-code-wrapped",
+    "repoBranch": "main"
+  },
+  "stavares843/beaverlist": {
+    "name": "stavares843/beaverlist",
+    "description": "iOS app and custom keyboard with tricky test inputs (Unicode, RTL, emoji, injection, long values) for manual QA and a Claude Code plugin that generates XCUITests \ud83e\uddab",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "stavares843",
+    "repoName": "beaverlist",
+    "repoBranch": "main"
+  },
+  "blauwtje/bossy": {
+    "name": "blauwtje/bossy",
+    "description": "Sit down, Senior. That's an Intern job. A Claude Code plugin that hands every task to the cheapest model that can do it: 37% cheaper.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "blauwtje",
+    "repoName": "bossy",
+    "repoBranch": "main"
+  },
+  "MichaelSyvovol/gamedev-career-agent": {
+    "name": "MichaelSyvovol/gamedev-career-agent",
+    "description": "Open-source Claude Code plugin that hunts game-industry jobs: multi-source discovery, scoring, a private kanban board, salary research and tailored drafts from your CV facts only. It never sends or applies on its own:...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MichaelSyvovol",
+    "repoName": "gamedev-career-agent",
+    "repoBranch": "main"
+  },
+  "tomkd555/jobchange-skills": {
+    "name": "tomkd555/jobchange-skills",
+    "description": "\u65e5\u672c\u306e\u4e2d\u9014\u63a1\u7528\u306b\u304a\u3051\u308b\u8ee2\u8077\u6d3b\u52d5\u3092\u652f\u63f4\u3059\u308b\u30c4\u30fc\u30eb\u3067\u3059\u3002\u6839\u62e0\u3068\u306a\u308b\u60c5\u5831\u306b\u57fa\u3065\u304d\u3001\u6c42\u4eba\u691c\u7d22\u3001\u6c42\u4eba\u691c\u8a3c\u3001\u4f01\u696d\u7814\u7a76\u3001\u9078\u8003\u6bd4\u8f03\u3001\u5fdc\u52df\u66f8\u985e\u306e\u6700\u9069\u5316\u3092\u304a\u3053\u306a\u3044\u307e\u3059\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tomkd555",
+    "repoName": "jobchange-skills",
+    "repoBranch": "main"
+  },
+  "alessandrokatayama/instagram-agent-skill-br": {
+    "name": "alessandrokatayama/instagram-agent-skill-br",
+    "description": "Skills de Instagram para o Claude e o Claude Code, em portugu\u00eas do Brasil: roteiro de Reels com nota de gancho, legenda, hashtags, carrossel, stories, perfil, plano semanal e humanizador de texto de IA. Uma ou v\u00e1rias...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alessandrokatayama",
+    "repoName": "instagram-agent-skill-br",
+    "repoBranch": "main"
+  },
+  "tombanaszek1-sketch/liquid-glass-skill": {
+    "name": "tombanaszek1-sketch/liquid-glass-skill",
+    "description": "Apple-style Liquid Glass for websites: real refraction, not blur. A Claude Code skill that also works with Codex, Cursor and other agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tombanaszek1-sketch",
+    "repoName": "liquid-glass-skill",
+    "repoBranch": "main"
   }
 }

@@ -8122,5 +8122,33 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "blauwtje/bossy": {
+    "owner": "blauwtje",
+    "name": "bossy",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "edheltzel/Do-Skills": {
+    "owner": "edheltzel",
+    "name": "Do-Skills",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "MichaelSyvovol/gamedev-career-agent": {
+    "owner": "MichaelSyvovol",
+    "name": "gamedev-career-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "tomkd555/jobchange-skills": {
+    "owner": "tomkd555",
+    "name": "jobchange-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

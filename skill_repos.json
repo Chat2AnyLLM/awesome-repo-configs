@@ -62375,5 +62375,133 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "AlexjComeau/marmalade": {
+        "owner": "AlexjComeau",
+        "name": "marmalade",
+        "branch": "main",
+        "enabled": true
+    },
+    "Webba-Creative-Technologies/forge": {
+        "owner": "Webba-Creative-Technologies",
+        "name": "forge",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Alexandre-LPZ/avant-garde": {
+        "owner": "Alexandre-LPZ",
+        "name": "avant-garde",
+        "branch": "main",
+        "enabled": true
+    },
+    "raoufb3n/claude-code-wrapped": {
+        "owner": "raoufb3n",
+        "name": "claude-code-wrapped",
+        "branch": "main",
+        "enabled": true
+    },
+    "agenvoy/skill-readme-generate": {
+        "owner": "agenvoy",
+        "name": "skill-readme-generate",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "stavares843/beaverlist": {
+        "owner": "stavares843",
+        "name": "beaverlist",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "blauwtje/bossy": {
+        "owner": "blauwtje",
+        "name": "bossy",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MattGrundy/leadkit": {
+        "owner": "MattGrundy",
+        "name": "leadkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "erickhenke2-eng/henke-skills-vibecoding": {
+        "owner": "erickhenke2-eng",
+        "name": "henke-skills-vibecoding",
+        "branch": "main",
+        "enabled": true
+    },
+    "edheltzel/Do-Skills": {
+        "owner": "edheltzel",
+        "name": "Do-Skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MichaelSyvovol/gamedev-career-agent": {
+        "owner": "MichaelSyvovol",
+        "name": "gamedev-career-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Terryc21/Orchestrator": {
+        "owner": "Terryc21",
+        "name": "Orchestrator",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tomkd555/jobchange-skills": {
+        "owner": "tomkd555",
+        "name": "jobchange-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "agenvoy/skill-seo-optimize": {
+        "owner": "agenvoy",
+        "name": "skill-seo-optimize",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "agenvoy/skill-version-generate": {
+        "owner": "agenvoy",
+        "name": "skill-version-generate",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "agenvoy/skill-wiki-generate": {
+        "owner": "agenvoy",
+        "name": "skill-wiki-generate",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "alessandrokatayama/instagram-agent-skill-br": {
+        "owner": "alessandrokatayama",
+        "name": "instagram-agent-skill-br",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ChiefYasser/badger": {
+        "owner": "ChiefYasser",
+        "name": "badger",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "tombanaszek1-sketch/liquid-glass-skill": {
+        "owner": "tombanaszek1-sketch",
+        "name": "liquid-glass-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
