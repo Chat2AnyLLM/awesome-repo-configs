@@ -62274,5 +62274,12 @@
         "name": "pencils-down",
         "branch": "main",
         "enabled": true
-    }
+    },
+  "aistudio12/socialmediascraper-skills": {
+    "owner": "aistudio12",
+    "name": "socialmediascraper-skills",
+    "branch": "main",
+    "skillsPath": "skills",
+    "enabled": true
+  }
 }

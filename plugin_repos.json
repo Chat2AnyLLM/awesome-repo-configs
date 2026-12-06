@@ -54713,5 +54713,15 @@
     "repoOwner": "jamiemitchellconsultants",
     "repoName": "pencils-down",
     "repoBranch": "main"
+  },
+  "aistudio12/socialmediascraper-skills": {
+    "name": "socialmediascraper-skills",
+    "description": "20 MIT instruction workflows for cited public social research. Free installation; live data requires customer OAuth/API keys and prepaid API balance.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aistudio12",
+    "repoName": "socialmediascraper-skills",
+    "repoBranch": "main",
+    "pluginPath": ".claude-plugin"
   }
 }
