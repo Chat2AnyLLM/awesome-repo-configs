@@ -1,4 +1,13 @@
 {
+  "Hasib105/scribeo": {
+    "name": "scribeo",
+    "description": "Make narrated coding tutorial and explainer videos from one JSON script: VS Code-style typing, real code runs, Manim diagrams, TTS voice. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Hasib105",
+    "repoName": "scribeo",
+    "repoBranch": "main"
+  },
   "bmacbuilds/app-cloning-skill": {
     "name": "appcloning",
     "description": "Turn an app idea, URL, or screenshots into a working application. /appcloning plans, builds and tests it; each of its eleven stages is also its own command. Free, MIT.",
