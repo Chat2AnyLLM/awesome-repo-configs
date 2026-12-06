@@ -62375,5 +62375,12 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "abdurakhmonoff/speakfunnel-presentation-skill": {
+        "owner": "abdurakhmonoff",
+        "name": "speakfunnel-presentation-skill",
+        "branch": "main",
+        "skillsPath": ".",
+        "enabled": true
     }
 }
