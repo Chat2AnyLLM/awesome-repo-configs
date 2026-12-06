@@ -8101,5 +8101,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "nirholas/pumpkit": {
+    "owner": "nirholas",
+    "name": "pumpkit",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Nadir-Alishly/enki": {
+    "owner": "Nadir-Alishly",
+    "name": "enki",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Getty/loadguard": {
+    "owner": "Getty",
+    "name": "loadguard",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

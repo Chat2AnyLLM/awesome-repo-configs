@@ -62274,5 +62274,106 @@
         "name": "pencils-down",
         "branch": "main",
         "enabled": true
+    },
+    "artemnovitckii/claude-animation-skills": {
+        "owner": "artemnovitckii",
+        "name": "claude-animation-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nirholas/XActions": {
+        "owner": "nirholas",
+        "name": "XActions",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nirholas/plugin.delivery": {
+        "owner": "nirholas",
+        "name": "plugin.delivery",
+        "branch": "main",
+        "enabled": true
+    },
+    "nirholas/pumpkit": {
+        "owner": "nirholas",
+        "name": "pumpkit",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "fabioc-aloha/spotify-youtube-skills": {
+        "owner": "fabioc-aloha",
+        "name": "spotify-youtube-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "tronmanx/gpt-ui-assets": {
+        "owner": "tronmanx",
+        "name": "gpt-ui-assets",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "GhazaGG/Game-Sound-Effect-for-Claude": {
+        "owner": "GhazaGG",
+        "name": "Game-Sound-Effect-for-Claude",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nishkarsh-shah/tutorbench": {
+        "owner": "nishkarsh-shah",
+        "name": "tutorbench",
+        "branch": "main",
+        "enabled": true
+    },
+    "therwn/limberpix": {
+        "owner": "therwn",
+        "name": "limberpix",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "furkandvrc/conductor": {
+        "owner": "furkandvrc",
+        "name": "conductor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LoveDoLove/Veyra": {
+        "owner": "LoveDoLove",
+        "name": "Veyra",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kerlos/cve-monitor": {
+        "owner": "kerlos",
+        "name": "cve-monitor",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "vaportown/product-skills": {
+        "owner": "vaportown",
+        "name": "product-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "Nadir-Alishly/enki": {
+        "owner": "Nadir-Alishly",
+        "name": "enki",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Getty/loadguard": {
+        "owner": "Getty",
+        "name": "loadguard",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
     }
 }

@@ -54713,5 +54713,122 @@
     "repoOwner": "jamiemitchellconsultants",
     "repoName": "pencils-down",
     "repoBranch": "main"
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "name": "artemnovitckii/claude-animation-skills",
+    "description": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Dan Koe line art, stick figure, minimal line art, 3D map rout...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "artemnovitckii",
+    "repoName": "claude-animation-skills",
+    "repoBranch": "main"
+  },
+  "nirholas/XActions": {
+    "name": "nirholas/XActions",
+    "description": "X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nirholas",
+    "repoName": "XActions",
+    "repoBranch": "main"
+  },
+  "nirholas/plugin.delivery": {
+    "name": "nirholas/plugin.delivery",
+    "description": "Index, SDK and gateway for function-calling AI plugins with OpenAPI manifests, focused on crypto and DeFi data.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nirholas",
+    "repoName": "plugin.delivery",
+    "repoBranch": "main"
+  },
+  "nirholas/pumpkit": {
+    "name": "nirholas/pumpkit",
+    "description": "Open-source TypeScript framework for PumpFun Telegram bots on Solana: claim, launch, graduation and whale monitors.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nirholas",
+    "repoName": "pumpkit",
+    "repoBranch": "main"
+  },
+  "tronmanx/gpt-ui-assets": {
+    "name": "tronmanx/gpt-ui-assets",
+    "description": "Claude Code skill: design platform-native app UIs with GPT and turn them into production assets \u2014 every asset redrawn 1:1 (never cropped), SVG/VectorDrawable icons, app icons, frame/Lottie/AVD animation, fonts, theme...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tronmanx",
+    "repoName": "gpt-ui-assets",
+    "repoBranch": "main"
+  },
+  "GhazaGG/Game-Sound-Effect-for-Claude": {
+    "name": "GhazaGG/Game-Sound-Effect-for-Claude",
+    "description": "\ud83d\udd0a Claude Code skill that designs game sound effects that don't sound like raw beeps: click-proof synth, CC0 foley pipeline, and a doctor that lets an AI 'hear' via metrics + spectrograms. Unity, Godot, Unreal, Phaser.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "GhazaGG",
+    "repoName": "Game-Sound-Effect-for-Claude",
+    "repoBranch": "main"
+  },
+  "therwn/limberpix": {
+    "name": "therwn/limberpix",
+    "description": "Agent skills for Claude Code and Codex that find and fix what an image model's pixel-art sprite sheet loses between frames, and check sprite motion before anyone sees it.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "therwn",
+    "repoName": "limberpix",
+    "repoBranch": "main"
+  },
+  "furkandvrc/conductor": {
+    "name": "furkandvrc/conductor",
+    "description": "Claude Code & Codex plugin: Claude plans while Codex, Gemini, Cursor, Copilot or Ollama do the volume work. Multi-account rotation, a local dashboard for cost and tasks, a Projects page with App Store / Google Play /...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "furkandvrc",
+    "repoName": "conductor",
+    "repoBranch": "main"
+  },
+  "LoveDoLove/Veyra": {
+    "name": "LoveDoLove/Veyra",
+    "description": "Persistent, evidence-backed engineering memory and hybrid retrieval for coding agents (Claude Code & DeepSeek Harness). Local SQLite, zero daemon, zero API keys.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LoveDoLove",
+    "repoName": "Veyra",
+    "repoBranch": "main"
+  },
+  "Getty/marketplace": {
+    "name": "Getty/marketplace",
+    "description": "Plugins by Getty for Claude Code and Codex \u2014 one marketplace, two manifests.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Getty",
+    "repoName": "marketplace",
+    "repoBranch": "main"
+  },
+  "z13z4ck/claude-plugins": {
+    "name": "z13z4ck/claude-plugins",
+    "description": "Claude Code plugin marketplace: fable-advisor (hook-enforced Fable second opinions), feature-crew (background workers on their own branches), security-advisor (security review and vulnerability analysis on Mythos, nee...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "z13z4ck",
+    "repoName": "claude-plugins",
+    "repoBranch": "main"
+  },
+  "vaportown/product-skills": {
+    "name": "vaportown/product-skills",
+    "description": "Skills and small open-source helpers for Dawn, Yaptake, Textmock and Sponge.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vaportown",
+    "repoName": "product-skills",
+    "repoBranch": "main"
+  },
+  "Nadir-Alishly/enki": {
+    "name": "Nadir-Alishly/enki",
+    "description": "A Claude Code plugin that turns your session into an orchestrator: you approve the plan, then a team of Claude agents (scout, planner, coder, tester, QA, reviewer) builds the change in herdr panes, with hooks enforcin...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Nadir-Alishly",
+    "repoName": "enki",
+    "repoBranch": "main"
   }
 }
