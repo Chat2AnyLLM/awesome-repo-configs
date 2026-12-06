@@ -54830,5 +54830,14 @@
     "repoOwner": "Nadir-Alishly",
     "repoName": "enki",
     "repoBranch": "main"
+  },
+  "shisan12323/giky-api-claude-code": {
+    "name": "shisan12323/giky-api-claude-code",
+    "description": "Publisher-hosted Giky API marketplace with 20 creative planning Skills for product imagery and motion briefs. Uses public catalogue discovery and separately authenticated, prepaid rendering.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shisan12323",
+    "repoName": "giky-api-claude-code",
+    "repoBranch": "main"
   }
 }
