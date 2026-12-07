@@ -62503,5 +62503,103 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "cbeeswax/software-factory": {
+        "owner": "cbeeswax",
+        "name": "software-factory",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "Eas00000n/persona-loop": {
+        "owner": "Eas00000n",
+        "name": "persona-loop",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mifsopo1/MifBlender": {
+        "owner": "mifsopo1",
+        "name": "MifBlender",
+        "branch": "main",
+        "enabled": true
+    },
+    "Avyayalaya/agent-council": {
+        "owner": "Avyayalaya",
+        "name": "agent-council",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "reelstyles/reelstyles-free": {
+        "owner": "reelstyles",
+        "name": "reelstyles-free",
+        "branch": "main",
+        "enabled": true
+    },
+    "Light5566/claude-lightkeeper": {
+        "owner": "Light5566",
+        "name": "claude-lightkeeper",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "trillion-labs/schemantics-skills": {
+        "owner": "trillion-labs",
+        "name": "schemantics-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "shihaanhussain/odysseus": {
+        "owner": "shihaanhussain",
+        "name": "odysseus",
+        "branch": "main",
+        "enabled": true
+    },
+    "subarasi520/cmh-skills": {
+        "owner": "subarasi520",
+        "name": "cmh-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Evref-BL/pharo-agent-plugin": {
+        "owner": "Evref-BL",
+        "name": "pharo-agent-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "jd20030807/touch-grass": {
+        "owner": "jd20030807",
+        "name": "touch-grass",
+        "branch": "main",
+        "enabled": true
+    },
+    "SandrineAnne/Construire-base-Grist-avec-un-LLM": {
+        "owner": "SandrineAnne",
+        "name": "Construire-base-Grist-avec-un-LLM",
+        "branch": "main",
+        "enabled": true
+    },
+    "thedanielmay/visual-review-skill": {
+        "owner": "thedanielmay",
+        "name": "visual-review-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cathyzhang0905/wechat-article-reader": {
+        "owner": "cathyzhang0905",
+        "name": "wechat-article-reader",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "abhishekinvission/uiuxabhishek-devkit": {
+        "owner": "abhishekinvission",
+        "name": "uiuxabhishek-devkit",
+        "branch": "main",
+        "enabled": true
     }
 }

@@ -54902,5 +54902,122 @@
     "repoOwner": "tombanaszek1-sketch",
     "repoName": "liquid-glass-skill",
     "repoBranch": "main"
+  },
+  "cbeeswax/software-factory": {
+    "name": "cbeeswax/software-factory",
+    "description": "An agentic software factory for Claude Code: GitHub issues in, reviewed pull requests out.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cbeeswax",
+    "repoName": "software-factory",
+    "repoBranch": "main"
+  },
+  "mifsopo1/MifBlender": {
+    "name": "mifsopo1/MifBlender",
+    "description": "Your AI assistant, working inside a running Blender: 735 typed MCP tools that check their parameters and read the result back. Blender 3.6\u20135.3, Windows and macOS. Free to use.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mifsopo1",
+    "repoName": "MifBlender",
+    "repoBranch": "main"
+  },
+  "Avyayalaya/agent-council": {
+    "name": "Avyayalaya/agent-council",
+    "description": "A runtime-portable 5-agent adjudicator council for universal quality gating of text artifacts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Avyayalaya",
+    "repoName": "agent-council",
+    "repoBranch": "main"
+  },
+  "reelstyles/reelstyles-free": {
+    "name": "reelstyles/reelstyles-free",
+    "description": "Free video styles for Claude Code, Codex and Cursor. Your agent animates the film in code and renders it on your computer. More every week.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "reelstyles",
+    "repoName": "reelstyles-free",
+    "repoBranch": "main"
+  },
+  "Light5566/claude-lightkeeper": {
+    "name": "Light5566/claude-lightkeeper",
+    "description": "Stop re-explaining your architecture every session. Lightkeeper keeps a living knowledge map of your code that Claude Code, Hermes Agent and Codex read before editing and update before stopping.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Light5566",
+    "repoName": "claude-lightkeeper",
+    "repoBranch": "main"
+  },
+  "dimka3553/codopus": {
+    "name": "dimka3553/codopus",
+    "description": "Claude Code, with eight arms: one chat runs many jobs at once, with a panel showing each. macOS",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dimka3553",
+    "repoName": "codopus",
+    "repoBranch": "main"
+  },
+  "jota-kit/thrift-mode": {
+    "name": "jota-kit/thrift-mode",
+    "description": "Stretch your Claude Code limits: busywork subagents go to Haiku/Sonnet automatically, judgment stays on your main model.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jota-kit",
+    "repoName": "thrift-mode",
+    "repoBranch": "main"
+  },
+  "trillion-labs/schemantics-skills": {
+    "name": "trillion-labs/schemantics-skills",
+    "description": "Claude Code plugin for version control and visualisation of MOC on P&IDs, DEXPI 2.0.1 compatible.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "trillion-labs",
+    "repoName": "schemantics-skills",
+    "repoBranch": "main"
+  },
+  "shihaanhussain/odysseus": {
+    "name": "shihaanhussain/odysseus",
+    "description": "4,325 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shihaanhussain",
+    "repoName": "odysseus",
+    "repoBranch": "main"
+  },
+  "Evref-BL/pharo-agent-plugin": {
+    "name": "Evref-BL/pharo-agent-plugin",
+    "description": "Coding agent plugin for developing in live Pharo images",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Evref-BL",
+    "repoName": "pharo-agent-plugin",
+    "repoBranch": "main"
+  },
+  "jd20030807/touch-grass": {
+    "name": "jd20030807/touch-grass",
+    "description": "A local break-reminder companion for Codex and Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jd20030807",
+    "repoName": "touch-grass",
+    "repoBranch": "main"
+  },
+  "thedanielmay/visual-review-skill": {
+    "name": "thedanielmay/visual-review-skill",
+    "description": "Visual review skill for Claude Code \u2014 QA rendered PDFs, slide decks, reports, and HTML pages for clipped content, overflow, typography problems, and brand drift",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "thedanielmay",
+    "repoName": "visual-review-skill",
+    "repoBranch": "main"
+  },
+  "abhishekinvission/uiuxabhishek-devkit": {
+    "name": "abhishekinvission/uiuxabhishek-devkit",
+    "description": "Craftline: Claude Code plugin and agent skill for UI/UX design, frontend engineering and Git delivery, with 22 specialist agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abhishekinvission",
+    "repoName": "uiuxabhishek-devkit",
+    "repoBranch": "main"
   }
 }
