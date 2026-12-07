@@ -62503,5 +62503,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "TripoGrowthLab/vibe-gaming-interactive-playbook": {
+        "owner": "TripoGrowthLab",
+        "name": "vibe-gaming-interactive-playbook",
+        "branch": "main",
+        "skillsPath": "plugin/skills",
+        "enabled": true
     }
 }
