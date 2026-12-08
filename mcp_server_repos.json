@@ -1,4 +1,52 @@
 {
+        "ZhuLinsen/alphasift": {
+            "owner": "ZhuLinsen",
+            "name": "alphasift",
+            "branch": "main",
+            "enabled": true,
+            "note": "Local stdio MCP server (alphasift-mcp, 14 read-only tools) and CLI for multi-market stock screening across CN, HK, US, JP, KR, TW and ETFs, with no-lookahead walk-forward / T+N pattern verification. Zero order-execution tools. Apache-2.0."
+        },
+    "tokportal/tokportal-mcp": {
+      "owner": "tokportal",
+      "name": "tokportal-mcp",
+      "branch": "main",
+      "enabled": true,
+      "serverName": "com.tokportal/mcp",
+      "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    },
+  "joinwell52-AI/instant-page-mcp": {
+    "owner": "joinwell52-AI",
+    "name": "instant-page-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.joinwell52-AI/instant-page-mcp",
+    "note": "Local stdio MCP server available on npm. Generates task-specific forms, editable reviews and selection pages, validates user input, and returns submissions to the originating agent. Its managed launcher starts the local browser service alongside MCP."
+  },
+  "worklittle/jobs-mcp": {
+    "owner": "worklittle",
+    "name": "jobs-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.worklittle/jobs",
+    "note": "Free job search and apply MCP. Search 7.5M+ open jobs from company career pages, refreshed hourly, with links straight to the employer posting. Hosted only: Streamable HTTP at https://mcp.worklittle.com/. Search, job details, companies and market stats need no account. Resumes, cover letters and applying use OAuth or an API key from the person's Worklittle account. The repo holds the README, client configs and skills, not the server source."
+  },
+  "kitedotnew/kite-agent-plugins": {
+    "owner": "kitedotnew",
+    "name": "kite-agent-plugins",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "new.kite/kite",
+    "subPath": "plugins/kite",
+    "note": "Kite (kite.new), an agent-first design tool: agents create and edit real, editable layers (frames, text, components, auto layout) in a design file the team edits live. Hosted only: Streamable HTTP at https://kite.new/api/mcp with OAuth; the repo holds the plugin, MCP client config and Kite skill, not the server source. MIT."
+  },
+  "SocialTapDev/socialtap-mcp": {
+    "owner": "SocialTapDev",
+    "name": "socialtap-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "dev.socialtap/mcp",
+    "note": "Live public social media data for AI agents: posts, profiles, comments, transcripts, ads and search from 35 platforms, including TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Facebook and Threads, in one schema. Read-only. Hosted only: Streamable HTTP at https://socialtap.dev/mcp with OAuth 2.1 (dynamic client registration) or an API key; the repo holds the README and client configs, not the server source."
+  },
   "benjaminb10/viewlify-mcp": {
     "owner": "benjaminb10",
     "name": "viewlify-mcp",
@@ -528,11 +576,28 @@
     "serverName": "io.github.i2v-ai/mcp",
     "note": "Image generation and text-to-video or image-to-video generation across 12 image and 16 video models. Hosted only: Streamable HTTP at https://i2v.ai/api/mcp with OAuth 2.1 (mcp:read / mcp:write), or a local stdio bridge through npx @i2v-ai/cli mcp. Every paid task is quoted in USD first and submitted with an explicit ceiling and an idempotency key. The repo holds server.json, connection files and llms-install.md, not the server source. MIT."
   },
-  "ZhuLinsen/alphasift": {
-    "owner": "ZhuLinsen",
-    "name": "alphasift",
+  "lotsofsounds/lots-of-sounds-mcp": {
+    "owner": "lotsofsounds",
+    "name": "lots-of-sounds-mcp",
     "branch": "main",
     "enabled": true,
-    "note": "Local stdio MCP server (alphasift-mcp, 14 read-only tools) and CLI for multi-market stock screening across CN, HK, US, JP, KR, TW and ETFs, with no-lookahead walk-forward / T+N pattern verification. Zero order-execution tools. Apache-2.0."
+    "serverName": "com.lotsofsounds/mcp",
+    "note": "Search, inspect, and download CC0 royalty-free sound effects from Lots of Sounds. Hosted only: Streamable HTTP at https://api.lotsofsounds.com/mcp (browse_samples works without a key; search_sounds, get_sound, and download_sound require an x-api-key header). The repo holds client configs and setup guides. MIT."
+  },
+  "LogBrewCo/mcp": {
+    "owner": "LogBrewCo",
+    "name": "mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "co.logbrew/mcp",
+    "note": "Hosted only: Streamable HTTP at https://logbrew.co/mcp with OAuth sign-in. AI agents read errors, logs, traces, and product analytics from LogBrew and can triage issues. Apache-2.0."
+  },
+  "tuantqse90/chordsi": {
+    "owner": "tuantqse90",
+    "name": "chordsi",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "xyz.chordsi/chordsi",
+    "note": "ChordSI: Chord's store of web3 Agent Skills. Hosted MCP: https://chordsi.xyz/mcp (Streamable HTTP; search_skills, get_skill and install_skill need no key, get_usage and add_credit need a ChordSI key). Agents search, read and install skills for token safety checks, wallet PnL, smart money, market maps, swaps and cross-chain moves; the skills never sign and never ask for private keys (trade skills prepare an unsigned transaction for the user's own wallet). The MIT repo holds the skills, not the hosted server. Canonical metadata is in server.json. Store: https://chordsi.xyz"
   }
 }

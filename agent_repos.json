@@ -7863,5 +7863,320 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "gaurav0107/superhuman": {
+    "owner": "gaurav0107",
+    "name": "superhuman",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "olimorris/foreman": {
+    "owner": "olimorris",
+    "name": "foreman",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "OnurSamett/tokenwise": {
+    "owner": "OnurSamett",
+    "name": "tokenwise",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "transatron/awesome-tron-agents": {
+    "owner": "transatron",
+    "name": "awesome-tron-agents",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "andreibesleaga/GABBE": {
+    "owner": "andreibesleaga",
+    "name": "GABBE",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "aegntic/compound-engineering": {
+    "owner": "aegntic",
+    "name": "compound-engineering",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "RamonsDka/agent-youtube": {
+    "owner": "RamonsDka",
+    "name": "agent-youtube",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "pglejzer/kitvas": {
+    "owner": "pglejzer",
+    "name": "kitvas",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Vyrenbusiness-source/warmd": {
+    "owner": "Vyrenbusiness-source",
+    "name": "warmd",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "landim32/awesome-ai-skills": {
+    "owner": "landim32",
+    "name": "awesome-ai-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "CodaColaLight/nightmill": {
+    "owner": "CodaColaLight",
+    "name": "nightmill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "mirac221/frame-judge": {
+    "owner": "mirac221",
+    "name": "frame-judge",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "a1-gallery/a1-mcp": {
+    "owner": "a1-gallery",
+    "name": "a1-mcp",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "luomufanye-cloud/draftseal": {
+    "owner": "luomufanye-cloud",
+    "name": "draftseal",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Sassy-Dog/skills": {
+    "owner": "Sassy-Dog",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "SomeClown/the-foundry": {
+    "owner": "SomeClown",
+    "name": "the-foundry",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Paradiddle131/loadout": {
+    "owner": "Paradiddle131",
+    "name": "loadout",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "alchristleo/lean-sdd": {
+    "owner": "alchristleo",
+    "name": "lean-sdd",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "vzubcu/dotnet-48-master-architect-skill": {
+    "owner": "vzubcu",
+    "name": "dotnet-48-master-architect-skill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "minhdaohuu/quayflow": {
+    "owner": "minhdaohuu",
+    "name": "quayflow",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "kiduki77/human-rights": {
+    "owner": "kiduki77",
+    "name": "human-rights",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "vladimiracunadev-create/operational-ai-agents": {
+    "owner": "vladimiracunadev-create",
+    "name": "operational-ai-agents",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "siifii/sauces": {
+    "owner": "siifii",
+    "name": "sauces",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nirholas/three.ws": {
+    "owner": "nirholas",
+    "name": "three.ws",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kevin-2023-code/job-agent": {
+    "owner": "kevin-2023-code",
+    "name": "job-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "MacroTechTitan/MaximusAI": {
+    "owner": "MacroTechTitan",
+    "name": "MaximusAI",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "paulopanissa/harness-execution": {
+    "owner": "paulopanissa",
+    "name": "harness-execution",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zagrosi-code/zagrosi-forge": {
+    "owner": "zagrosi-code",
+    "name": "zagrosi-forge",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "alexnthnz/keel": {
+    "owner": "alexnthnz",
+    "name": "keel",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "stavT/agentic-due-diligence": {
+    "owner": "stavT",
+    "name": "agentic-due-diligence",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zato-coach/zato-coach-plugin": {
+    "owner": "zato-coach",
+    "name": "zato-coach-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Fortitude-Group/OmnisSwarm": {
+    "owner": "Fortitude-Group",
+    "name": "OmnisSwarm",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "aaddrick/unofficial-brand-book": {
+    "owner": "aaddrick",
+    "name": "unofficial-brand-book",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "KhodorRifaii/Agentic-team": {
+    "owner": "KhodorRifaii",
+    "name": "Agentic-team",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nirholas/pumpkit": {
+    "owner": "nirholas",
+    "name": "pumpkit",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Nadir-Alishly/enki": {
+    "owner": "Nadir-Alishly",
+    "name": "enki",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Getty/loadguard": {
+    "owner": "Getty",
+    "name": "loadguard",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "blauwtje/bossy": {
+    "owner": "blauwtje",
+    "name": "bossy",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "edheltzel/Do-Skills": {
+    "owner": "edheltzel",
+    "name": "Do-Skills",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "MichaelSyvovol/gamedev-career-agent": {
+    "owner": "MichaelSyvovol",
+    "name": "gamedev-career-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "tomkd555/jobchange-skills": {
+    "owner": "tomkd555",
+    "name": "jobchange-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "cbeeswax/software-factory": {
+    "owner": "cbeeswax",
+    "name": "software-factory",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Eas00000n/persona-loop": {
+    "owner": "Eas00000n",
+    "name": "persona-loop",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "jota-kit/thrift-mode": {
+    "owner": "jota-kit",
+    "name": "thrift-mode",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "edseabolt/turnstile": {
+    "owner": "edseabolt",
+    "name": "turnstile",
+    "branch": "dev",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
