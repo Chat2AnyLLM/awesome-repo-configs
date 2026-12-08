@@ -55019,5 +55019,104 @@
     "repoOwner": "abhishekinvission",
     "repoName": "uiuxabhishek-devkit",
     "repoBranch": "main"
+  },
+  "gzchenhao/openhire": {
+    "name": "gzchenhao/openhire",
+    "description": "Companies screen you with AI. Screen them back. Eight job-search commands for your AI assistant, with their own data: is the job still open, is the company real, did the posting you applied to close. Read straight fro...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gzchenhao",
+    "repoName": "openhire",
+    "repoBranch": "main"
+  },
+  "multiplex-ai/muggle-ai-works": {
+    "name": "multiplex-ai/muggle-ai-works",
+    "description": "An acceptance test agent that keeps your AI agent team building to your taste. Works with Claude Code, Cursor, Codex and Windsurf.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "multiplex-ai",
+    "repoName": "muggle-ai-works",
+    "repoBranch": "master"
+  },
+  "edseabolt/turnstile": {
+    "name": "edseabolt/turnstile",
+    "description": "Agent pipeline enforcement for OpenCode and Claude Code: plan approval, test gates, and a tamper-evident audit trail \u2014 enforced by hooks, not prompts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "edseabolt",
+    "repoName": "turnstile",
+    "repoBranch": "dev"
+  },
+  "trenchrun/heres": {
+    "name": "trenchrun/heres",
+    "description": "A lightweight Git client for macOS, made for working beside AI coding agents: worktrees, agent notes and diff reviews.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "trenchrun",
+    "repoName": "heres",
+    "repoBranch": "main"
+  },
+  "reubenamuzu/exam-prep-kit": {
+    "name": "reubenamuzu/exam-prep-kit",
+    "description": "Turn your lecture slides into real exam-style questions with Claude. No AI giveaways",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "reubenamuzu",
+    "repoName": "exam-prep-kit",
+    "repoBranch": "main"
+  },
+  "notinferred/caliper": {
+    "name": "notinferred/caliper",
+    "description": "Skills for making software products with Claude Code, organised by discipline. Early: only the Design discipline exists, as a skeleton.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "notinferred",
+    "repoName": "caliper",
+    "repoBranch": "main"
+  },
+  "jueyi6/empstack": {
+    "name": "jueyi6/empstack",
+    "description": "Claude Code plugin: engineering playbooks, planning skills and token-saving hooks in one install. No settings to change.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jueyi6",
+    "repoName": "empstack",
+    "repoBranch": "main"
+  },
+  "bebecap/frontier-orchestration": {
+    "name": "bebecap/frontier-orchestration",
+    "description": "Agent skill and plugin that routes high-stakes work across Claude, Codex and Gemini: a decision engine (TypeSafe Jev, OpenJev or local rules) picks the model, and a different vendor reviews the result.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bebecap",
+    "repoName": "frontier-orchestration",
+    "repoBranch": "main"
+  },
+  "bbuehne/cc-docket": {
+    "name": "bbuehne/cc-docket",
+    "description": "A Claude Code mod: a pane that queues Claude's questions for you, so they neither scroll by nor pause the session",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bbuehne",
+    "repoName": "cc-docket",
+    "repoBranch": "main"
+  },
+  "maxwellar52/fh-research-kit": {
+    "name": "maxwellar52/fh-research-kit",
+    "description": "Genealogy and family history research kit for Claude: researches ancestors on FamilySearch, builds cited research logs and life stories, and uploads them as Memories.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "maxwellar52",
+    "repoName": "fh-research-kit",
+    "repoBranch": "main"
+  },
+  "tech-team-up/ttu-skills": {
+    "name": "tech-team-up/ttu-skills",
+    "description": "Free agent skills that make an AI agent better at working for you. Skill building, memory, standing rules, helper briefs, human writing and more, for Claude Code, Hermes Agent, Codex and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tech-team-up",
+    "repoName": "ttu-skills",
+    "repoBranch": "main"
   }
 }
