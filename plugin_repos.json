@@ -1,4 +1,85 @@
 {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "TripoGrowthLab/vibe-gaming-interactive-playbook": {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "name": "vibe-gaming-playbook",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "description": "Tripo's Vibe Gaming playbook as a Claude Code plugin: make a small 3D browser game (three.js + Vite) with your coding agent, step by step, with 3D models generated through the bundled Tripo MCP.",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "enabled": true,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "type": "marketplace",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "repoOwner": "TripoGrowthLab",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "repoName": "vibe-gaming-interactive-playbook",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "repoBranch": "main"
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                },
+                                                                                                                                                                                                                                                                "yiios/llm-api-purity-check": {
+                                                                                                                                                                                                                                                                                                                                                                                                "name": "yiios/llm-api-purity-check",
+                                                                                                                                                                                                                                                                                                                                                                                                "description": "Zero-dependency CLI and three-tier Claude Code skill (aiapipk-check) for auditing third-party LLM API relays for hidden prompt injection, model substitution (38-model 1-355 fingerprinting), fake Prompt Caching, forged thinking signatures, and billing inflation. MIT.",
+                                                                                                                                                                                                                                                                                                                                                                                                "enabled": true,
+                                                                                                                                                                                                                                                                                                                                                                                                "type": "marketplace",
+                                                                                                                                                                                                                                                                                                                                                                                                "repoOwner": "yiios",
+                                                                                                                                                                                                                                                                                                                                                                                                "repoName": "llm-api-purity-check",
+                                                                                                                                                                                                                                                                                                                                                                                                "repoBranch": "main"
+                                                                                                                                                                                                                                                                },
+                                                                                                                                "Panahifarah/cloud-ops-skills": {
+                                                                                                                                                                                                "name": "Panahifarah/cloud-ops-skills",
+                                                                                                                                                                                                "description": "Agent skills for managing cloud infrastructure safely through provider MCP servers (CDN/DNS, compute, object storage, databases, logging, cost), organised by capability with per-provider guides. First provider: ArvanCloud (unofficial). CC-BY-4.0.",
+                                                                                                                                                                                                "enabled": true,
+                                                                                                                                                                                                "type": "marketplace",
+                                                                                                                                                                                                "repoOwner": "Panahifarah",
+                                                                                                                                                                                                "repoName": "cloud-ops-skills",
+                                                                                                                                                                                                "repoBranch": "main"
+                                                                                                                                },
+                                                                "getscriptkitty/scriptkitty-source": {
+                                                                                                "name": "getscriptkitty/scriptkitty-source",
+                                                                                                "description": "ScriptKitty's bookmark hook for Claude Code: a point to go back to before your agent changes your files.",
+                                                                                                "enabled": true,
+                                                                                                "type": "marketplace",
+                                                                                                "repoOwner": "getscriptkitty",
+                                                                                                "repoName": "scriptkitty-source",
+                                                                                                "repoBranch": "main"
+                                                                },
+                                "romanticamaj/suno-toolkits": {
+                                                "name": "suno-toolkits",
+                                                "description": "Batch-submit prompts.json files to Suno and download whole workspaces as lossless WAV with metadata sidecars. Each skill is one script the model launches, not a model-driven browser loop. Free, MIT.",
+                                                "enabled": true,
+                                                "type": "marketplace",
+                                                "repoOwner": "romanticamaj",
+                                                "repoName": "suno-toolkits",
+                                                "repoBranch": "main"
+                                },
+                "shisan12323/giky-api-claude-code": {
+                        "name": "shisan12323/giky-api-claude-code",
+                        "description": "Publisher-hosted Giky API marketplace with 20 creative planning Skills for product imagery and motion briefs. Uses public catalogue discovery and separately authenticated, prepaid rendering.",
+                        "enabled": true,
+                        "type": "marketplace",
+                        "repoOwner": "shisan12323",
+                        "repoName": "giky-api-claude-code",
+                        "repoBranch": "main"
+                },
+        "workouter-co/agent-plugins": {
+            "name": "workouter",
+            "description": "Build structured workouts and training plans with Claude and send them to your Apple Watch: intervals, tempo runs, EMOMs, circuits, swim sets and strength. Garmin coming soon.",
+            "enabled": true,
+            "type": "marketplace",
+            "repoOwner": "workouter-co",
+            "repoName": "agent-plugins",
+            "repoBranch": "main"
+        },
+    "annamatveev/hive": {
+      "name": "hive",
+      "description": "One live local kanban board over every project's TASKS.md. Claude writes and moves the tasks as it works. Free, MIT.",
+      "enabled": true,
+      "type": "marketplace",
+      "repoOwner": "annamatveev",
+      "repoName": "hive",
+      "repoBranch": "main"
+    },
+  "Hasib105/scribeo": {
+    "name": "scribeo",
+    "description": "Make narrated coding tutorial and explainer videos from one JSON script: VS Code-style typing, real code runs, Manim diagrams, TTS voice. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Hasib105",
+    "repoName": "scribeo",
+    "repoBranch": "main"
+  },
   "bmacbuilds/app-cloning-skill": {
     "name": "appcloning",
     "description": "Turn an app idea, URL, or screenshots into a working application. /appcloning plans, builds and tests it; each of its eleven stages is also its own command. Free, MIT.",
@@ -54211,8 +54292,8 @@
     "repoBranch": "main"
   },
   "maifeeulasad/cterm": {
-    "name": "maifeeulasad/cterm",
-    "description": "cerm - A terminal integration / shim tool. cterm sits between a process and its shell so that command executions can be streamed, tracked, recorded, and driven by agents \u2014 without an agent ever needing to hold the cre...",
+    "name": "cterm",
+    "description": "Run and observe shell executions through the local cterm daemon so they are recorded, streamable, and replayable \u2014 without the agent holding SSH keys.",
     "enabled": true,
     "type": "marketplace",
     "repoOwner": "maifeeulasad",
@@ -54903,13 +54984,220 @@
     "repoName": "liquid-glass-skill",
     "repoBranch": "main"
   },
-  "TripoGrowthLab/vibe-gaming-interactive-playbook": {
-    "name": "vibe-gaming-playbook",
-    "description": "Tripo's Vibe Gaming playbook as a Claude Code plugin: make a small 3D browser game (three.js + Vite) with your coding agent, step by step, with 3D models generated through the bundled Tripo MCP.",
+  "cbeeswax/software-factory": {
+    "name": "cbeeswax/software-factory",
+    "description": "An agentic software factory for Claude Code: GitHub issues in, reviewed pull requests out.",
     "enabled": true,
     "type": "marketplace",
-    "repoOwner": "TripoGrowthLab",
-    "repoName": "vibe-gaming-interactive-playbook",
+    "repoOwner": "cbeeswax",
+    "repoName": "software-factory",
+    "repoBranch": "main"
+  },
+  "mifsopo1/MifBlender": {
+    "name": "mifsopo1/MifBlender",
+    "description": "Your AI assistant, working inside a running Blender: 735 typed MCP tools that check their parameters and read the result back. Blender 3.6\u20135.3, Windows and macOS. Free to use.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mifsopo1",
+    "repoName": "MifBlender",
+    "repoBranch": "main"
+  },
+  "Avyayalaya/agent-council": {
+    "name": "Avyayalaya/agent-council",
+    "description": "A runtime-portable 5-agent adjudicator council for universal quality gating of text artifacts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Avyayalaya",
+    "repoName": "agent-council",
+    "repoBranch": "main"
+  },
+  "reelstyles/reelstyles-free": {
+    "name": "reelstyles/reelstyles-free",
+    "description": "Free video styles for Claude Code, Codex and Cursor. Your agent animates the film in code and renders it on your computer. More every week.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "reelstyles",
+    "repoName": "reelstyles-free",
+    "repoBranch": "main"
+  },
+  "Light5566/claude-lightkeeper": {
+    "name": "Light5566/claude-lightkeeper",
+    "description": "Stop re-explaining your architecture every session. Lightkeeper keeps a living knowledge map of your code that Claude Code, Hermes Agent and Codex read before editing and update before stopping.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Light5566",
+    "repoName": "claude-lightkeeper",
+    "repoBranch": "main"
+  },
+  "dimka3553/codopus": {
+    "name": "dimka3553/codopus",
+    "description": "Claude Code, with eight arms: one chat runs many jobs at once, with a panel showing each. macOS",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dimka3553",
+    "repoName": "codopus",
+    "repoBranch": "main"
+  },
+  "jota-kit/thrift-mode": {
+    "name": "jota-kit/thrift-mode",
+    "description": "Stretch your Claude Code limits: busywork subagents go to Haiku/Sonnet automatically, judgment stays on your main model.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jota-kit",
+    "repoName": "thrift-mode",
+    "repoBranch": "main"
+  },
+  "trillion-labs/schemantics-skills": {
+    "name": "trillion-labs/schemantics-skills",
+    "description": "Claude Code plugin for version control and visualisation of MOC on P&IDs, DEXPI 2.0.1 compatible.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "trillion-labs",
+    "repoName": "schemantics-skills",
+    "repoBranch": "main"
+  },
+  "shihaanhussain/odysseus": {
+    "name": "shihaanhussain/odysseus",
+    "description": "4,325 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shihaanhussain",
+    "repoName": "odysseus",
+    "repoBranch": "main"
+  },
+  "Evref-BL/pharo-agent-plugin": {
+    "name": "Evref-BL/pharo-agent-plugin",
+    "description": "Coding agent plugin for developing in live Pharo images",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Evref-BL",
+    "repoName": "pharo-agent-plugin",
+    "repoBranch": "main"
+  },
+  "jd20030807/touch-grass": {
+    "name": "jd20030807/touch-grass",
+    "description": "A local break-reminder companion for Codex and Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jd20030807",
+    "repoName": "touch-grass",
+    "repoBranch": "main"
+  },
+  "thedanielmay/visual-review-skill": {
+    "name": "thedanielmay/visual-review-skill",
+    "description": "Visual review skill for Claude Code \u2014 QA rendered PDFs, slide decks, reports, and HTML pages for clipped content, overflow, typography problems, and brand drift",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "thedanielmay",
+    "repoName": "visual-review-skill",
+    "repoBranch": "main"
+  },
+  "abhishekinvission/uiuxabhishek-devkit": {
+    "name": "abhishekinvission/uiuxabhishek-devkit",
+    "description": "Craftline: Claude Code plugin and agent skill for UI/UX design, frontend engineering and Git delivery, with 22 specialist agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abhishekinvission",
+    "repoName": "uiuxabhishek-devkit",
+    "repoBranch": "main"
+  },
+  "gzchenhao/openhire": {
+    "name": "gzchenhao/openhire",
+    "description": "Companies screen you with AI. Screen them back. Eight job-search commands for your AI assistant, with their own data: is the job still open, is the company real, did the posting you applied to close. Read straight fro...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gzchenhao",
+    "repoName": "openhire",
+    "repoBranch": "main"
+  },
+  "multiplex-ai/muggle-ai-works": {
+    "name": "multiplex-ai/muggle-ai-works",
+    "description": "An acceptance test agent that keeps your AI agent team building to your taste. Works with Claude Code, Cursor, Codex and Windsurf.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "multiplex-ai",
+    "repoName": "muggle-ai-works",
+    "repoBranch": "master"
+  },
+  "edseabolt/turnstile": {
+    "name": "edseabolt/turnstile",
+    "description": "Agent pipeline enforcement for OpenCode and Claude Code: plan approval, test gates, and a tamper-evident audit trail \u2014 enforced by hooks, not prompts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "edseabolt",
+    "repoName": "turnstile",
+    "repoBranch": "dev"
+  },
+  "trenchrun/heres": {
+    "name": "trenchrun/heres",
+    "description": "A lightweight Git client for macOS, made for working beside AI coding agents: worktrees, agent notes and diff reviews.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "trenchrun",
+    "repoName": "heres",
+    "repoBranch": "main"
+  },
+  "reubenamuzu/exam-prep-kit": {
+    "name": "reubenamuzu/exam-prep-kit",
+    "description": "Turn your lecture slides into real exam-style questions with Claude. No AI giveaways",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "reubenamuzu",
+    "repoName": "exam-prep-kit",
+    "repoBranch": "main"
+  },
+  "notinferred/caliper": {
+    "name": "notinferred/caliper",
+    "description": "Skills for making software products with Claude Code, organised by discipline. Early: only the Design discipline exists, as a skeleton.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "notinferred",
+    "repoName": "caliper",
+    "repoBranch": "main"
+  },
+  "jueyi6/empstack": {
+    "name": "jueyi6/empstack",
+    "description": "Claude Code plugin: engineering playbooks, planning skills and token-saving hooks in one install. No settings to change.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jueyi6",
+    "repoName": "empstack",
+    "repoBranch": "main"
+  },
+  "bebecap/frontier-orchestration": {
+    "name": "bebecap/frontier-orchestration",
+    "description": "Agent skill and plugin that routes high-stakes work across Claude, Codex and Gemini: a decision engine (TypeSafe Jev, OpenJev or local rules) picks the model, and a different vendor reviews the result.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bebecap",
+    "repoName": "frontier-orchestration",
+    "repoBranch": "main"
+  },
+  "bbuehne/cc-docket": {
+    "name": "bbuehne/cc-docket",
+    "description": "A Claude Code mod: a pane that queues Claude's questions for you, so they neither scroll by nor pause the session",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bbuehne",
+    "repoName": "cc-docket",
+    "repoBranch": "main"
+  },
+  "maxwellar52/fh-research-kit": {
+    "name": "maxwellar52/fh-research-kit",
+    "description": "Genealogy and family history research kit for Claude: researches ancestors on FamilySearch, builds cited research logs and life stories, and uploads them as Memories.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "maxwellar52",
+    "repoName": "fh-research-kit",
+    "repoBranch": "main"
+  },
+  "tech-team-up/ttu-skills": {
+    "name": "tech-team-up/ttu-skills",
+    "description": "Free agent skills that make an AI agent better at working for you. Skill building, memory, standing rules, helper briefs, human writing and more, for Claude Code, Hermes Agent, Codex and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tech-team-up",
+    "repoName": "ttu-skills",
     "repoBranch": "main"
   }
 }
