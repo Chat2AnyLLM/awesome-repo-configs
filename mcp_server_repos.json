@@ -1,4 +1,232 @@
 {
+        "ZhuLinsen/alphasift": {
+            "owner": "ZhuLinsen",
+            "name": "alphasift",
+            "branch": "main",
+            "enabled": true,
+            "note": "Local stdio MCP server (alphasift-mcp, 14 read-only tools) and CLI for multi-market stock screening across CN, HK, US, JP, KR, TW and ETFs, with no-lookahead walk-forward / T+N pattern verification. Zero order-execution tools. Apache-2.0."
+        },
+    "tokportal/tokportal-mcp": {
+      "owner": "tokportal",
+      "name": "tokportal-mcp",
+      "branch": "main",
+      "enabled": true,
+      "serverName": "com.tokportal/mcp",
+      "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    },
+  "joinwell52-AI/instant-page-mcp": {
+    "owner": "joinwell52-AI",
+    "name": "instant-page-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.joinwell52-AI/instant-page-mcp",
+    "note": "Local stdio MCP server available on npm. Generates task-specific forms, editable reviews and selection pages, validates user input, and returns submissions to the originating agent. Its managed launcher starts the local browser service alongside MCP."
+  },
+  "worklittle/jobs-mcp": {
+    "owner": "worklittle",
+    "name": "jobs-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.worklittle/jobs",
+    "note": "Free job search and apply MCP. Search 7.5M+ open jobs from company career pages, refreshed hourly, with links straight to the employer posting. Hosted only: Streamable HTTP at https://mcp.worklittle.com/. Search, job details, companies and market stats need no account. Resumes, cover letters and applying use OAuth or an API key from the person's Worklittle account. The repo holds the README, client configs and skills, not the server source."
+  },
+  "kitedotnew/kite-agent-plugins": {
+    "owner": "kitedotnew",
+    "name": "kite-agent-plugins",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "new.kite/kite",
+    "subPath": "plugins/kite",
+    "note": "Kite (kite.new), an agent-first design tool: agents create and edit real, editable layers (frames, text, components, auto layout) in a design file the team edits live. Hosted only: Streamable HTTP at https://kite.new/api/mcp with OAuth; the repo holds the plugin, MCP client config and Kite skill, not the server source. MIT."
+  },
+  "SocialTapDev/socialtap-mcp": {
+    "owner": "SocialTapDev",
+    "name": "socialtap-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "dev.socialtap/mcp",
+    "note": "Live public social media data for AI agents: posts, profiles, comments, transcripts, ads and search from 35 platforms, including TikTok, Instagram, YouTube, X, LinkedIn, Reddit, Facebook and Threads, in one schema. Read-only. Hosted only: Streamable HTTP at https://socialtap.dev/mcp with OAuth 2.1 (dynamic client registration) or an API key; the repo holds the README and client configs, not the server source."
+  },
+  "benjaminb10/viewlify-mcp": {
+    "owner": "benjaminb10",
+    "name": "viewlify-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.benjaminb10/viewlify",
+    "note": "Public TikTok data for AI agents: videos that beat their creator's usual views, trending videos, hashtags and sounds by niche. Hosted only: Streamable HTTP at https://viewlify.app/api/mcp; three tools answer without a key, an API key unlocks full search. The repo holds server.json, connection files and the viewlify npm CLI, not the server source. MIT."
+  },
+  "bereach-ai/bereach-claude-plugin": {
+    "owner": "bereach-ai",
+    "name": "bereach-claude-plugin",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.benjaminb10/bereach",
+    "note": "Find people and companies from a one-sentence description, read a profile, see who reacts to a post, find work emails and prepare first messages. Hosted only: Streamable HTTP at https://mcp.bereach.ai/mcp with OAuth; the repo holds server.json and connection files, not the server source. MIT."
+  },
+  "wavegrain/wavegrain-mcp": {
+    "owner": "wavegrain",
+    "name": "wavegrain-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.wavegrain/mcp",
+    "note": "Make, schedule and post TikTok slideshows and Instagram carousels for a brand. Hosted only: Streamable HTTP at https://wavegrain.com/api/mcp with OAuth or an access key; the repo holds server.json and connection files, not the server source. MIT."
+  },
+  "Toolbox-POD/toolbox-pod-mcp": {
+    "owner": "Toolbox-POD",
+    "name": "toolbox-pod-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.toolboxpod/mcp",
+    "note": "Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah. Hosted only: Streamable HTTP at https://mcp.toolboxpod.com/mcp with OAuth; the repo holds server.json and connection files, not the server source. MIT."
+  },
+  "HoneyVid/cli": {
+    "owner": "HoneyVid",
+    "name": "cli",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "ai.honeyvid/honeyvid",
+    "note": "Official HoneyVid CLI, skills and MCP Registry server.json for the hosted HoneyVid MCP server (Streamable HTTP at https://honeyvid.ai/mcp, OAuth 2.1, no API key): trending AI video templates and Kling/Veo/Seedance video and image generation, paid credits quoted before each run. CLI is MIT."
+  },
+  "clipugc/ClipUGC-CLI": {
+    "owner": "clipugc",
+    "name": "ClipUGC-CLI",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.clipugc/clipugc",
+    "note": "Makes UGC videos for mobile apps with an AI influencer who keeps the same face. Local stdio (npx -y clipugc mcp, API key) or hosted Streamable HTTP at https://clipugc.com/mcp with OAuth. MIT. Canonical metadata is in server.json."
+  },
+  "emirmrkaljevic/behave": {
+    "owner": "emirmrkaljevic",
+    "name": "behave",
+    "branch": "main",
+    "enabled": true,
+    "note": "Go CLI and MCP server for recording CLI behavior as golden tests and comparing implementations. MIT."
+  },
+  "jobspipe/mcp": {
+    "owner": "jobspipe",
+    "name": "mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "dev.jobspipe/mcp",
+    "note": "Hosted job-posting search from ATS feeds and job boards: https://mcp.jobspipe.dev/mcp. Supports OAuth or an API key."
+  },
+  "vaneform/vaneform-mcp": {
+    "owner": "vaneform",
+    "name": "vaneform-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.jiangqizheng/vaneform-mcp",
+    "note": "Hosted website traffic analytics MCP: https://vaneform.com/mcp. The registry metadata specifies an API key; hosted service is proprietary."
+  },
+  "SudoAI-App/statorigin-mcp": {
+    "owner": "SudoAI-App",
+    "name": "statorigin-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "org.statorigin/statorigin",
+    "note": "Read-only hosted search of sourced industry statistics: https://statorigin.org/mcp. No authentication. Repository contains documentation and registry metadata, not the hosted server implementation."
+  },
+  "GeminiGeorge22/gov-tenders-mcp": {
+    "owner": "GeminiGeorge22",
+    "name": "gov-tenders-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.GeminiGeorge22/gov-tenders-mcp",
+    "note": "Local stdio MCP for public-sector tenders, grants, awards and council meetings; forwards to hosted Apify tools and requires an Apify token. MIT."
+  },
+  "GeminiGeorge22/ats-jobs-mcp": {
+    "owner": "GeminiGeorge22",
+    "name": "ats-jobs-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.GeminiGeorge22/ats-jobs-mcp",
+    "note": "Local stdio MCP for job postings from Ashby, Greenhouse, Lever and SmartRecruiters; forwards to hosted Apify tools and requires an Apify token. MIT."
+  },
+  "GeminiGeorge22/etsy-sales-mcp": {
+    "owner": "GeminiGeorge22",
+    "name": "etsy-sales-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.GeminiGeorge22/etsy-sales-mcp",
+    "note": "Local stdio MCP for Etsy search and shop sales data; forwards to hosted Apify tools and requires an Apify token. MIT."
+  },
+  "seifip/kilobat-cli": {
+    "owner": "seifip",
+    "name": "kilobat-cli",
+    "branch": "main",
+    "enabled": true,
+    "note": "Local stdio MCP for macOS network diagnostics. Requires macOS 14+; some Wi-Fi data also requires permissions and a separate proprietary app. GPL-3.0-only."
+  },
+  "GeminiGeorge22/sports-odds-mcp": {
+    "owner": "GeminiGeorge22",
+    "name": "sports-odds-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.GeminiGeorge22/sports-odds-api",
+    "note": "Hosted sports odds MCP via Apify: https://mcp.apify.com?tools=publicrecords/sports-odds-api. Uses Apify OAuth or a token; repository contains client documentation and registry metadata."
+  },
+  "kasovy/neverapply-mcp": {
+    "owner": "kasovy",
+    "name": "neverapply-mcp",
+    "branch": "main",
+    "enabled": true,
+    "note": "Hosted job-search and application MCP: https://neverapply.co/mcp. OAuth 2.1; application actions require user approval. Repository contains client plugin manifests and skills."
+  },
+  "nuanu-ai/agent-payment-node": {
+    "owner": "nuanu-ai",
+    "name": "agent-payment-node",
+    "branch": "main",
+    "enabled": true,
+    "note": "Local macOS Apple Silicon CLI and stdio MCP payment runtime with x402 support. Signing requires foreground owner approval; network and third-party fees may apply. MIT."
+  },
+  "yumaheymans/carejobs-mcp": {
+    "owner": "yumaheymans",
+    "name": "carejobs-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "now.carejobs/healthcare-jobs",
+    "note": "Read-only hosted MCP for US healthcare job postings and employer-posted pay: https://carejobs.now/api/mcp. No API key; public repository is MIT."
+  },
+  "blockvectra/mcp": {
+    "owner": "blockvectra",
+    "name": "mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.blockvectra/docs",
+    "note": "Public client configuration and documentation for BlockVectra's hosted MCP. Endpoint: https://docs.blockvectra.com/mcp. Some account and data tools require an API key; send_raw_transaction can broadcast signed transactions."
+  },
+  "loootai/looot-mcp": {
+    "owner": "loootai",
+    "name": "looot-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "ai.looot/looot",
+    "note": "Hosted business-data and enrichment MCP: https://api.looot.ai/mcp. OAuth or API key; prepaid pay-per-call service without a free tier."
+  },
+  "estevecastells/invokely-mcp-connector": {
+    "owner": "estevecastells",
+    "name": "invokely-mcp-connector",
+    "branch": "main",
+    "enabled": true,
+    "note": "Local Node.js stdio adapter for Invokely's hosted statistics MCP. MIT applies to the connector, not the hosted backend; an API key is optional for trial access."
+  },
+  "lognorm/lognorm-mcp": {
+    "owner": "lognorm",
+    "name": "lognorm-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.lognorm/lognorm",
+    "note": "Hosted SEO and AI-visibility MCP: https://lognorm.com/api/mcp. Requires an account and OAuth; hosted service is proprietary, while the public documentation and skill repository is MIT."
+  },
+  "Aident-AI/aident-skill": {
+    "owner": "Aident-AI",
+    "name": "aident-skill",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "ai.aident/loadout",
+    "subPath": "mcp-registry",
+    "note": "Aident Loadout connects agents to apps and actions through a hosted MCP: https://loadout.aident.ai/mcp. Registry metadata is in mcp-registry/server.json."
+  },
   "commentkeyword/agent-toolkit": {
     "owner": "commentkeyword",
     "name": "agent-toolkit",
@@ -284,5 +512,235 @@
     "enabled": true,
     "serverName": "com.getyoutubetranscript/youtube-transcript-and-youtube-search",
     "note": "Hosted MCP (streamable HTTP): https://getyoutubetranscript.com/api/mcp. Needs an OAuth sign-in or an API key. YouTube transcripts with timestamps, caption languages, YouTube and in-channel search, channel and playlist video lists. MIT. Canonical metadata is in server.json."
-  }
+  },
+  "azmartone67/dchub-mcp-server": {
+    "owner": "azmartone67",
+    "name": "dchub-mcp-server",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "cloud.dchub/mcp-server",
+    "note": "Hosted MCP (streamable HTTP): https://dchub.cloud/mcp, 94 tools. Live data center, power grid, energy and fiber data for data-center site selection, with an as-of timestamp and citation line on answers. Free tier needs no key. MIT. Canonical metadata is in server.json."
+  },
+  "robinfaraj/postel-mcp": {
+    "owner": "robinfaraj",
+    "name": "postel-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "app.postel/postel",
+    "note": "Hosted MCP (streamable HTTP): https://www.postel.app/api/mcp, 17 tools, OAuth 2.1 or API key. Find posts going viral in your niche, write your version in your own voice, and schedule it to X, LinkedIn, Bluesky and Mastodon. Viral post research works without an account. Canonical metadata is in server.json."
+  },
+  "waynehamadi/datacircle": {
+    "owner": "waynehamadi",
+    "name": "datacircle",
+    "branch": "main",
+    "enabled": true,
+    "note": "Hosted MCP (streamable HTTP): https://api.datacircle.dev/mcp, 2 tools, no key. Find the best GTM APIs: list_apis lists them, search_plans finds their plans by API, provider or price."
+  },
+  "Frank-Masciopinto/ironheights": {
+    "owner": "Frank-Masciopinto",
+    "name": "ironheights",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.Frank-Masciopinto/ironheights",
+    "note": "Local stdio MCP (npx -y ironheights mcp). Checks an agent skill before install: A-F grade, findings, drift and threat model; reads files as data, never runs them. No key, runs locally, no telemetry. Apache-2.0. Canonical metadata is in server.json."
+  },
+  "kosa8ai/kosa8-claude-plugin": {
+    "owner": "kosa8ai",
+    "name": "kosa8-claude-plugin",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.kosa8ai/kosa8",
+    "note": "Local stdio MCP (kosa8 mcp serve, needs the kosa8 CLI) and remote Streamable HTTP at https://api.kosa8.com/mcp (kosa8 Cloud API key as Bearer). Creates sealed microVM sandboxes for agents: run commands, move files, checkpoint, rewind and fork. Commercial (plans from $29/month); repo MIT. Canonical metadata is in server.json."
+  },
+  "editmamei/editmamei": {
+    "owner": "editmamei",
+    "name": "editmamei",
+    "branch": "dev",
+    "enabled": true,
+    "serverName": "io.github.editmamei/editmamei-photoshop-mcp",
+    "note": "AI photo editing in Photoshop and GIMP. Let AI do the parts of the edit you don't want to, layer by layer with real tools, and keep the final touches for yourself. No regenerated image, just a layered file. A desktop MCP server for Claude and other MCP-compatible AI apps, on Mac, Windows and Linux."
+  },
+  "HalberdLLC/dank-meme-sounds": {
+    "owner": "HalberdLLC",
+    "name": "dank-meme-sounds",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.dankmachine/dank-meme-sounds",
+    "note": "Local stdio MCP (npx -y dank-meme-sounds, adds play_sound for playback on macOS, Windows and Linux) and remote Streamable HTTP at https://dankmachine.com/mcp (no auth). 38,000+ meme sound effects: find a reaction sound for a moment, search by name, mood or use case, live trending. Read-only, free, no API key. MIT. Canonical metadata is in server.json."
+  },
+  "i2v-ai/i2v-mcp": {
+    "owner": "i2v-ai",
+    "name": "i2v-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.i2v-ai/mcp",
+    "note": "Image generation and text-to-video or image-to-video generation across 12 image and 16 video models. Hosted only: Streamable HTTP at https://i2v.ai/api/mcp with OAuth 2.1 (mcp:read / mcp:write), or a local stdio bridge through npx @i2v-ai/cli mcp. Every paid task is quoted in USD first and submitted with an explicit ceiling and an idempotency key. The repo holds server.json, connection files and llms-install.md, not the server source. MIT."
+  },
+  "lotsofsounds/lots-of-sounds-mcp": {
+    "owner": "lotsofsounds",
+    "name": "lots-of-sounds-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.lotsofsounds/mcp",
+    "note": "Search, inspect, and download CC0 royalty-free sound effects from Lots of Sounds. Hosted only: Streamable HTTP at https://api.lotsofsounds.com/mcp (browse_samples works without a key; search_sounds, get_sound, and download_sound require an x-api-key header). The repo holds client configs and setup guides. MIT."
+  },
+  "LogBrewCo/mcp": {
+    "owner": "LogBrewCo",
+    "name": "mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "co.logbrew/mcp",
+    "note": "Hosted only: Streamable HTTP at https://logbrew.co/mcp with OAuth sign-in. AI agents read errors, logs, traces, and product analytics from LogBrew and can triage issues. Apache-2.0."
+  },
+  "tuantqse90/chordsi": {
+    "owner": "tuantqse90",
+    "name": "chordsi",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "xyz.chordsi/chordsi",
+    "note": "ChordSI: Chord's store of web3 Agent Skills. Hosted MCP: https://chordsi.xyz/mcp (Streamable HTTP; search_skills, get_skill and install_skill need no key, get_usage and add_credit need a ChordSI key). Agents search, read and install skills for token safety checks, wallet PnL, smart money, market maps, swaps and cross-chain moves; the skills never sign and never ask for private keys (trade skills prepare an unsigned transaction for the user's own wallet). The MIT repo holds the skills, not the hosted server. Canonical metadata is in server.json. Store: https://chordsi.xyz"
+  },
+        "emirmrkaljevic/iotaudit": {
+            "owner": "emirmrkaljevic",
+            "name": "iotaudit",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.emirmrkaljevic/iotaudit",
+            "note": "Local stdio MCP and CLI for auditing smart-home devices you own. Reports network destinations, encryption and open ports, and produces a local report. MIT."
+        },
+        "MGM-FALCON/quelllm-mcp": {
+            "owner": "MGM-FALCON",
+            "name": "quelllm-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.MGM-FALCON/quelllm-mcp",
+            "note": "Local stdio MCP to search and compare open-weight model metadata and estimate VRAM and costs. Estimates are indicative; does not run inference. MIT."
+        },
+        "aleksandrjefimov4-crypto/cheapcarent-mcp": {
+            "owner": "aleksandrjefimov4-crypto",
+            "name": "cheapcarent-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "com.cheapcarent/search",
+            "note": "Hosted read-only car rental search and pickup-location lookup: https://cheapcarent.com/mcp. No authentication. The public repository contains MCP metadata and setup documentation."
+        },
+        "moonlitnayeem/fairvalid-ai": {
+            "owner": "moonlitnayeem",
+            "name": "fairvalid-ai",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.moonlitnayeem/fairvalid",
+            "note": "Hosted email verification and FairMatch business-lead search and unlocks: https://mcp.fairvalid.com/mcp. Requires OAuth or an API key. The hosted service is proprietary; the public integration package is MIT."
+        },
+        "IPGeolocation/ipgeolocation-io-mcp": {
+            "owner": "IPGeolocation",
+            "name": "ipgeolocation-io-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.IPGeolocation/ipgeolocation-io-mcp",
+            "note": "IP geolocation, ASN, network, abuse and related lookups via npm stdio or https://mcp.ipgeolocation.io/mcp. Both transports require an IPGeolocation.io API key. MIT."
+        },
+        "akii-technologies/revenue-scout-plugins": {
+            "owner": "akii-technologies",
+            "name": "revenue-scout-plugins",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.akii-technologies/revenue-scout",
+            "note": "Hosted MCP for reviewing saved leads from public social posts and preparing replies for human review: https://revenuescout.ai/api/mcp. Requires a Revenue Scout account and scoped authorization. The public repository contains setup and plugin configuration."
+        },
+        "mohamedalani/mimikflow-mcp": {
+            "owner": "mohamedalani",
+            "name": "mimikflow-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "com.mimikflow/mcp",
+            "note": "Hosted AI sales prospecting and follow-up MCP: https://mimikflow.com/api/mcp. Requires a MimikFlow account and OAuth. The public repository contains registry metadata and client integrations; the hosted service is proprietary."
+        },
+        "weiweiwang/telo-claude-plugin": {
+            "owner": "weiweiwang",
+            "name": "telo-claude-plugin",
+            "branch": "main",
+            "enabled": true,
+            "note": "Telo Health Claude plugin and client configuration for the OAuth-protected MCP at https://api.incubator.blynkai.app/v1/health/mcp. Reads sleep, HRV, exercise and workout data synced from Apple Health; the plugin also documents an optional Health Log write action. Requires the Telo iPhone app."
+        },
+        "muranwirebaugh-cmyk/ours-mcp": {
+            "owner": "muranwirebaugh-cmyk",
+            "name": "ours-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.muranwirebaugh-cmyk/oursmeme",
+            "note": "Hosted OursMeme BNB Chain perpetuals MCP for market data and trade operations, including scoped-session execution. The public repository documents the dev endpoint at https://devapi.ours.meme/api/mcp; the legacy submission identifies it as testnet."
+        },
+        "apifymcpfactory-droid/mcp-factory-servers": {
+            "owner": "apifymcpfactory-droid",
+            "name": "mcp-factory-servers",
+            "branch": "main",
+            "enabled": true,
+            "subPath": "apify",
+            "note": "HTF Agentic publisher collection. The machine-readable apify/catalogue.json maps 62 submitted Actors to per-product setup documentation and hosted Apify MCP selectors. Connect with Apify sign-in or an Apify API token where supported; Actor usage may incur charges. The public repository contains setup and configuration examples."
+        },
+        "LLM-Pulse/llmpulse-mcp": {
+            "owner": "LLM-Pulse",
+            "name": "llmpulse-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.LLM-Pulse/llmpulse-mcp",
+            "note": "Hosted brand visibility and AI search analytics MCP: https://api.llmpulse.ai/api/v1/mcp. Requires an eligible LLM Pulse plan and API key. The public repository contains registry metadata and client configuration."
+        },
+        "vostride/agent-qa": {
+            "owner": "vostride",
+            "name": "agent-qa",
+            "branch": "main",
+            "enabled": true,
+            "subPath": "packages/mcp",
+            "note": "MCP integration for Agent QA, a test harness for web and mobile user journeys that captures test evidence."
+        },
+        "Orkas-AI/Orkas-VideoStudio": {
+            "owner": "Orkas-AI",
+            "name": "Orkas-VideoStudio",
+            "branch": "main",
+            "enabled": true,
+            "subPath": "packages/mcp",
+            "note": "Local stdio MCP for the Orkas Video Studio editor and rendering workflow. Mirrors the ovs CLI for editing footage, graphics and audio and rendering video."
+        },
+        "RevList/pocket-drives-mcp": {
+            "owner": "RevList",
+            "name": "pocket-drives-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "ai.pocketdrives/pocket-drives",
+            "note": "Hosted US peer-to-peer car rental search and quote MCP: https://pocketdrives.ai/mcp. The public repository contains discovery metadata and client configuration."
+        },
+        "sandbaseai/sandbase-harness": {
+            "owner": "sandbaseai",
+            "name": "sandbase-harness",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.sandbaseai/sandbase-harness",
+            "note": "MCP bridge for the self-hosted SandBase Harness: sandboxed turns, sessions, artifacts, audit and replay. Uses the SandBase runtime API and a key when authentication is enabled."
+        },
+        "azeemkafridi/bulkpublish-api": {
+            "owner": "azeemkafridi",
+            "name": "bulkpublish-api",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "io.github.azeemkafridi/bulkpublish",
+            "subPath": "mcp-server",
+            "note": "Social media scheduling, publishing and analytics via hosted MCP at https://mcp.bulkpublish.com/mcp or the local npm stdio package. Hosted access uses OAuth; the local package requires a BulkPublish API key."
+        },
+        "process-street/process-street-mcp": {
+            "owner": "process-street",
+            "name": "process-street-mcp",
+            "branch": "main",
+            "enabled": true,
+            "serverName": "st.process/mcp",
+            "note": "Public discovery metadata and client configuration for the hosted Process Street MCP at https://mcp.process.st/. Works with workflows, tasks, runs and operational records."
+        },
+        "firstsalesio/firstsales-cli": {
+            "owner": "firstsalesio",
+            "name": "firstsales-cli",
+            "branch": "main",
+            "enabled": true,
+            "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+        }
 }
