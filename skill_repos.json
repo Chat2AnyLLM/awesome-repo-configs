@@ -1,4 +1,11 @@
 {
+                                "yiios/llm-api-purity-check": {
+                                                "owner": "yiios",
+                                                "name": "llm-api-purity-check",
+                                                "branch": "main",
+                                                "enabled": true,
+                                                "skillsPath": "skills"
+                                },
                 "Panahifarah/cloud-ops-skills": {
                         "owner": "Panahifarah",
                         "name": "cloud-ops-skills",
