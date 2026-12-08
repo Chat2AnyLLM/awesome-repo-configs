@@ -1,4 +1,13 @@
 {
+        "workouter-co/agent-plugins": {
+            "name": "workouter",
+            "description": "Build structured workouts and training plans with Claude and send them to your Apple Watch: intervals, tempo runs, EMOMs, circuits, swim sets and strength. Garmin coming soon.",
+            "enabled": true,
+            "type": "marketplace",
+            "repoOwner": "workouter-co",
+            "repoName": "agent-plugins",
+            "repoBranch": "main"
+        },
     "annamatveev/hive": {
       "name": "hive",
       "description": "One live local kanban board over every project's TASKS.md. Claude writes and moves the tasks as it works. Free, MIT.",
