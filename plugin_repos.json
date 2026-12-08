@@ -1,4 +1,13 @@
 {
+                "shisan12323/giky-api-claude-code": {
+                        "name": "shisan12323/giky-api-claude-code",
+                        "description": "Publisher-hosted Giky API marketplace with 20 creative planning Skills for product imagery and motion briefs. Uses public catalogue discovery and separately authenticated, prepaid rendering.",
+                        "enabled": true,
+                        "type": "marketplace",
+                        "repoOwner": "shisan12323",
+                        "repoName": "giky-api-claude-code",
+                        "repoBranch": "main"
+                },
         "workouter-co/agent-plugins": {
             "name": "workouter",
             "description": "Build structured workouts and training plans with Claude and send them to your Apple Watch: intervals, tempo runs, EMOMs, circuits, swim sets and strength. Garmin coming soon.",
