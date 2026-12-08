@@ -1,4 +1,11 @@
 {
+                                                                                                                                "TripoGrowthLab/vibe-gaming-interactive-playbook": {
+                                                                                                                                                                                                "owner": "TripoGrowthLab",
+                                                                                                                                                                                                "name": "vibe-gaming-interactive-playbook",
+                                                                                                                                                                                                "branch": "main",
+                                                                                                                                                                                                "skillsPath": "plugin/skills",
+                                                                                                                                                                                                "enabled": true
+                                                                                                                                },
                                                                 "ZhuLinsen/alphasift": {
                                                                                                 "owner": "ZhuLinsen",
                                                                                                 "name": "alphasift",
