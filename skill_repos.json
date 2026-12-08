@@ -1,60 +1,60 @@
 {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "abdurakhmonoff/speakfunnel-presentation-skill": {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "owner": "abdurakhmonoff",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "name": "speakfunnel-presentation-skill",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "branch": "main",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "skillsPath": "speakfunnel-presentation",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "enabled": true
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                },
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "aistudio12/socialmediascraper-skills": {
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "owner": "aistudio12",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "name": "socialmediascraper-skills",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "branch": "main",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "skillsPath": "skills",
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "enabled": true
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                },
-                                                                                                                                                                                                                                                                "manalens/game-marketing-skills": {
-                                                                                                                                                                                                                                                                                                                                                                                                "owner": "manalens",
-                                                                                                                                                                                                                                                                                                                                                                                                "name": "game-marketing-skills",
-                                                                                                                                                                                                                                                                                                                                                                                                "branch": "main",
-                                                                                                                                                                                                                                                                                                                                                                                                "skillsPath": "plugin/skills",
-                                                                                                                                                                                                                                                                                                                                                                                                "enabled": true
-                                                                                                                                                                                                                                                                },
-                                                                                                                                "TripoGrowthLab/vibe-gaming-interactive-playbook": {
-                                                                                                                                                                                                "owner": "TripoGrowthLab",
-                                                                                                                                                                                                "name": "vibe-gaming-interactive-playbook",
-                                                                                                                                                                                                "branch": "main",
-                                                                                                                                                                                                "skillsPath": "plugin/skills",
-                                                                                                                                                                                                "enabled": true
-                                                                                                                                },
-                                                                "ZhuLinsen/alphasift": {
-                                                                                                "owner": "ZhuLinsen",
-                                                                                                "name": "alphasift",
-                                                                                                "branch": "main",
-                                                                                                "skillsPath": ".github/skills",
-                                                                                                "enabled": true
-                                                                },
-                                "yiios/llm-api-purity-check": {
-                                                "owner": "yiios",
-                                                "name": "llm-api-purity-check",
-                                                "branch": "main",
-                                                "enabled": true,
-                                                "skillsPath": "skills"
-                                },
-                "Panahifarah/cloud-ops-skills": {
-                        "owner": "Panahifarah",
-                        "name": "cloud-ops-skills",
-                        "branch": "main",
-                        "skillsPath": "skills",
-                        "enabled": true
-                },
-        "CarGod/ai-ui-design-skills": {
-            "owner": "CarGod",
-            "name": "ai-ui-design-skills",
-            "branch": "main",
-            "enabled": true,
-            "skillsPath": "skills"
-        },
+    "abdurakhmonoff/speakfunnel-presentation-skill": {
+        "owner": "abdurakhmonoff",
+        "name": "speakfunnel-presentation-skill",
+        "branch": "main",
+        "skillsPath": "speakfunnel-presentation",
+        "enabled": true
+    },
+    "aistudio12/socialmediascraper-skills": {
+        "owner": "aistudio12",
+        "name": "socialmediascraper-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "manalens/game-marketing-skills": {
+        "owner": "manalens",
+        "name": "game-marketing-skills",
+        "branch": "main",
+        "skillsPath": "plugin/skills",
+        "enabled": true
+    },
+    "TripoGrowthLab/vibe-gaming-interactive-playbook": {
+        "owner": "TripoGrowthLab",
+        "name": "vibe-gaming-interactive-playbook",
+        "branch": "main",
+        "skillsPath": "plugin/skills",
+        "enabled": true
+    },
+    "ZhuLinsen/alphasift": {
+        "owner": "ZhuLinsen",
+        "name": "alphasift",
+        "branch": "main",
+        "skillsPath": ".github/skills",
+        "enabled": true
+    },
+    "yiios/llm-api-purity-check": {
+        "owner": "yiios",
+        "name": "llm-api-purity-check",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "skills"
+    },
+    "Panahifarah/cloud-ops-skills": {
+        "owner": "Panahifarah",
+        "name": "cloud-ops-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "CarGod/ai-ui-design-skills": {
+        "owner": "CarGod",
+        "name": "ai-ui-design-skills",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "skills"
+    },
     "Hasib105/scribeo": {
         "owner": "Hasib105",
         "name": "scribeo",
