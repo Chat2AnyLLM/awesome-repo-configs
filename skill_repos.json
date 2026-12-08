@@ -1,4 +1,11 @@
 {
+    "Hasib105/scribeo": {
+        "owner": "Hasib105",
+        "name": "scribeo",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "roamseo/roamseo-plugins": {
         "owner": "roamseo",
         "name": "roamseo-plugins",
@@ -62600,6 +62607,125 @@
         "owner": "abhishekinvission",
         "name": "uiuxabhishek-devkit",
         "branch": "main",
+        "enabled": true
+    },
+    "CoderAndyLee/amz-review-analysis-skill": {
+        "owner": "CoderAndyLee",
+        "name": "amz-review-analysis-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "gzchenhao/openhire": {
+        "owner": "gzchenhao",
+        "name": "openhire",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "multiplex-ai/muggle-ai-works": {
+        "owner": "multiplex-ai",
+        "name": "muggle-ai-works",
+        "branch": "master",
+        "enabled": true
+    },
+    "ravsau/youtuber-skills": {
+        "owner": "ravsau",
+        "name": "youtuber-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "edseabolt/turnstile": {
+        "owner": "edseabolt",
+        "name": "turnstile",
+        "branch": "dev",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "trenchrun/heres": {
+        "owner": "trenchrun",
+        "name": "heres",
+        "branch": "main",
+        "enabled": true
+    },
+    "suyuhan070406-ops/data2fig": {
+        "owner": "suyuhan070406-ops",
+        "name": "data2fig",
+        "branch": "main",
+        "enabled": true
+    },
+    "reubenamuzu/exam-prep-kit": {
+        "owner": "reubenamuzu",
+        "name": "exam-prep-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "obywans/human-touch": {
+        "owner": "obywans",
+        "name": "human-touch",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "notinferred/caliper": {
+        "owner": "notinferred",
+        "name": "caliper",
+        "branch": "main",
+        "enabled": true
+    },
+    "jueyi6/empstack": {
+        "owner": "jueyi6",
+        "name": "empstack",
+        "branch": "main",
+        "enabled": true
+    },
+    "szchan/agy-claude-plugins": {
+        "owner": "szchan",
+        "name": "agy-claude-plugins",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "bebecap/frontier-orchestration": {
+        "owner": "bebecap",
+        "name": "frontier-orchestration",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "maxwellar52/fh-research-kit": {
+        "owner": "maxwellar52",
+        "name": "fh-research-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "aubadream/aubadream": {
+        "owner": "aubadream",
+        "name": "aubadream",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rubykachu/agent-real-talk": {
+        "owner": "rubykachu",
+        "name": "agent-real-talk",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "turningdev/turning-teams": {
+        "owner": "turningdev",
+        "name": "turning-teams",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tech-team-up/ttu-skills": {
+        "owner": "tech-team-up",
+        "name": "ttu-skills",
+        "branch": "main",
+        "skillsPath": "skills",
         "enabled": true
     }
 }

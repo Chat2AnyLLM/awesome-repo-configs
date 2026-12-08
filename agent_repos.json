@@ -8171,5 +8171,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "edseabolt/turnstile": {
+    "owner": "edseabolt",
+    "name": "turnstile",
+    "branch": "dev",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
