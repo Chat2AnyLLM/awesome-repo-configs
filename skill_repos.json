@@ -1,4 +1,11 @@
 {
+                                                                "ZhuLinsen/alphasift": {
+                                                                                                "owner": "ZhuLinsen",
+                                                                                                "name": "alphasift",
+                                                                                                "branch": "main",
+                                                                                                "skillsPath": ".github/skills",
+                                                                                                "enabled": true
+                                                                },
                                 "yiios/llm-api-purity-check": {
                                                 "owner": "yiios",
                                                 "name": "llm-api-purity-check",

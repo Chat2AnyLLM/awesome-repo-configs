@@ -1,4 +1,11 @@
 {
+        "ZhuLinsen/alphasift": {
+            "owner": "ZhuLinsen",
+            "name": "alphasift",
+            "branch": "main",
+            "enabled": true,
+            "note": "Local stdio MCP server (alphasift-mcp, 14 read-only tools) and CLI for multi-market stock screening across CN, HK, US, JP, KR, TW and ETFs, with no-lookahead walk-forward / T+N pattern verification. Zero order-execution tools. Apache-2.0."
+        },
     "tokportal/tokportal-mcp": {
       "owner": "tokportal",
       "name": "tokportal-mcp",
