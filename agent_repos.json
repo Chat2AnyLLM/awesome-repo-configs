@@ -8178,5 +8178,12 @@
     "branch": "dev",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "chuang44-tiff/optivibe-mcp": {
+    "owner": "chuang44-tiff",
+    "name": "optivibe-mcp",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

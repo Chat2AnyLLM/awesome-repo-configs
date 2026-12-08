@@ -62791,5 +62791,105 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "devcelio/resume-template": {
+        "owner": "devcelio",
+        "name": "resume-template",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iart-ai/motion-design-skills": {
+        "owner": "iart-ai",
+        "name": "motion-design-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iart-ai/explainer-video-skills": {
+        "owner": "iart-ai",
+        "name": "explainer-video-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iart-ai/tiktok-video-skills": {
+        "owner": "iart-ai",
+        "name": "tiktok-video-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "suzhe-ai/suzhe-ui": {
+        "owner": "suzhe-ai",
+        "name": "suzhe-ui",
+        "branch": "main",
+        "enabled": true
+    },
+    "iart-ai/data-animation-skills": {
+        "owner": "iart-ai",
+        "name": "data-animation-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iart-ai/ad-video-skills": {
+        "owner": "iart-ai",
+        "name": "ad-video-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "chuang44-tiff/optivibe-mcp": {
+        "owner": "chuang44-tiff",
+        "name": "optivibe-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "iart-ai/ecommerce-video-skills": {
+        "owner": "iart-ai",
+        "name": "ecommerce-video-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "yldm-ai/neo-switch": {
+        "owner": "yldm-ai",
+        "name": "neo-switch",
+        "branch": "main",
+        "enabled": true
+    },
+    "iart-ai/freelance-motion-skills": {
+        "owner": "iart-ai",
+        "name": "freelance-motion-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "BwL1289/founder-deal-skills": {
+        "owner": "BwL1289",
+        "name": "founder-deal-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "codalio/codalio-blueprint": {
+        "owner": "codalio",
+        "name": "codalio-blueprint",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Octonove/invokard-studio": {
+        "owner": "Octonove",
+        "name": "invokard-studio",
+        "branch": "main",
+        "enabled": true
+    },
+    "kasiablaszczyk114-afk/earworm": {
+        "owner": "kasiablaszczyk114-afk",
+        "name": "earworm",
+        "branch": "main",
+        "enabled": true
     }
 }

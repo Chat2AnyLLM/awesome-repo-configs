@@ -55217,5 +55217,131 @@
     "repoOwner": "tech-team-up",
     "repoName": "ttu-skills",
     "repoBranch": "main"
+  },
+  "devcelio/resume-template": {
+    "name": "devcelio/resume-template",
+    "description": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "devcelio",
+    "repoName": "resume-template",
+    "repoBranch": "main"
+  },
+  "iart-ai/motion-design-skills": {
+    "name": "iart-ai/motion-design-skills",
+    "description": "Motion design fundamentals, engines, and brand elements as installable Claude Code skills \u2014 timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "motion-design-skills",
+    "repoBranch": "main"
+  },
+  "iart-ai/explainer-video-skills": {
+    "name": "iart-ai/explainer-video-skills",
+    "description": "Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "explainer-video-skills",
+    "repoBranch": "main"
+  },
+  "iart-ai/tiktok-video-skills": {
+    "name": "iart-ai/tiktok-video-skills",
+    "description": "Short-form video skills for Claude Code \u2014 engineer Reels, TikToks, and YouTube Shorts that survive the swipe.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "tiktok-video-skills",
+    "repoBranch": "main"
+  },
+  "suzhe-ai/suzhe-ui": {
+    "name": "suzhe-ai/suzhe-ui",
+    "description": "The web design method behind suzhe.ai, as a Claude Skill. Two registers, one signature visual per page, fewer elements, smooth on every device. \u82cf\u54f2 UI",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "suzhe-ai",
+    "repoName": "suzhe-ui",
+    "repoBranch": "main"
+  },
+  "iart-ai/data-animation-skills": {
+    "name": "iart-ai/data-animation-skills",
+    "description": "Data video / animated infographic skills for Claude Code \u2014 turn a CSV into a chart that moves, with exact, accurate numbers on every frame.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "data-animation-skills",
+    "repoBranch": "main"
+  },
+  "iart-ai/ad-video-skills": {
+    "name": "iart-ai/ad-video-skills",
+    "description": "Claude Code skills for ad / advertising video \u2014 turn one motion-graphics template into batches of on-brand, A/B-testable ad creative, launch films, and testimonial clips.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "ad-video-skills",
+    "repoBranch": "main"
+  },
+  "chuang44-tiff/optivibe-mcp": {
+    "name": "chuang44-tiff/optivibe-mcp",
+    "description": "AI agent for Zemax OpticStudio lens design: an MCP server, Claude Code plugin and skills for optimization, glass choice and tolerancing through the ZOS-API",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "chuang44-tiff",
+    "repoName": "optivibe-mcp",
+    "repoBranch": "main"
+  },
+  "iart-ai/ecommerce-video-skills": {
+    "name": "iart-ai/ecommerce-video-skills",
+    "description": "Generate ecommerce / product video \u2014 product demos, sale promos, and photo slideshows \u2014 straight from your screenshots, prices, and image folders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "ecommerce-video-skills",
+    "repoBranch": "main"
+  },
+  "yldm-ai/neo-switch": {
+    "name": "yldm-ai/neo-switch",
+    "description": "Keep Claude Code. Switch your models. Use Gemini 4 Neon in Claude Code through a local Anthropic-compatible proxy.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yldm-ai",
+    "repoName": "neo-switch",
+    "repoBranch": "main"
+  },
+  "iart-ai/freelance-motion-skills": {
+    "name": "iart-ai/freelance-motion-skills",
+    "description": "The motion design business / freelance toolkit for Claude \u2014 brief, price, manage revisions, deliver, and document brand motion without the back-office guesswork.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iart-ai",
+    "repoName": "freelance-motion-skills",
+    "repoBranch": "main"
+  },
+  "BwL1289/founder-deal-skills": {
+    "name": "BwL1289/founder-deal-skills",
+    "description": "AI agent skills that help startup founders get ready to raise from VCs: exact deal math, a check of your ask, and adversarial reviews of your pitch and your deck's claims. A Claude Code plugin with an MCP server.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BwL1289",
+    "repoName": "founder-deal-skills",
+    "repoBranch": "main"
+  },
+  "codalio/codalio-blueprint": {
+    "name": "codalio/codalio-blueprint",
+    "description": "Plan-then-review skills for coding agents. Plan: PRD builder, MVP scoping, GTM plan, architecture review, PRD to docs, code to PRD. Review: security, performance, regression risk, tests. Measure: code quality and deli...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "codalio",
+    "repoName": "codalio-blueprint",
+    "repoBranch": "main"
+  },
+  "Octonove/invokard-studio": {
+    "name": "Octonove/invokard-studio",
+    "description": "Videos made with code by your coding agent: reels that look edited and animations that look designed. A skill and plugin for Claude Code, Codex, Antigravity, Gemini CLI and Cursor: montage in Python (word-by-word capt...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Octonove",
+    "repoName": "invokard-studio",
+    "repoBranch": "main"
   }
 }
