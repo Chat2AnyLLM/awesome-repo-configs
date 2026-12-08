@@ -1,4 +1,11 @@
 {
+    "Hasib105/scribeo": {
+        "owner": "Hasib105",
+        "name": "scribeo",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "roamseo/roamseo-plugins": {
         "owner": "roamseo",
         "name": "roamseo-plugins",
