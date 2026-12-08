@@ -1,4 +1,12 @@
 {
+    "tokportal/tokportal-mcp": {
+      "owner": "tokportal",
+      "name": "tokportal-mcp",
+      "branch": "main",
+      "enabled": true,
+      "serverName": "com.tokportal/mcp",
+      "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    },
   "joinwell52-AI/instant-page-mcp": {
     "owner": "joinwell52-AI",
     "name": "instant-page-mcp",
