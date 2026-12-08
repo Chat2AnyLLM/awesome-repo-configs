@@ -1,11 +1,19 @@
 {
-  "tokportal/tokportal-mcp": {
-    "owner": "tokportal",
-    "name": "tokportal-mcp",
+    "tokportal/tokportal-mcp": {
+      "owner": "tokportal",
+      "name": "tokportal-mcp",
+      "branch": "main",
+      "enabled": true,
+      "serverName": "com.tokportal/mcp",
+      "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    },
+  "joinwell52-AI/instant-page-mcp": {
+    "owner": "joinwell52-AI",
+    "name": "instant-page-mcp",
     "branch": "main",
     "enabled": true,
-    "serverName": "com.tokportal/mcp",
-    "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
+    "serverName": "io.github.joinwell52-AI/instant-page-mcp",
+    "note": "Local stdio MCP server available on npm. Generates task-specific forms, editable reviews and selection pages, validates user input, and returns submissions to the originating agent. Its managed launcher starts the local browser service alongside MCP."
   },
   "worklittle/jobs-mcp": {
     "owner": "worklittle",
@@ -576,5 +584,13 @@
     "enabled": true,
     "serverName": "co.logbrew/mcp",
     "note": "Hosted only: Streamable HTTP at https://logbrew.co/mcp with OAuth sign-in. AI agents read errors, logs, traces, and product analytics from LogBrew and can triage issues. Apache-2.0."
+  },
+  "tuantqse90/chordsi": {
+    "owner": "tuantqse90",
+    "name": "chordsi",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "xyz.chordsi/chordsi",
+    "note": "ChordSI: Chord's store of web3 Agent Skills. Hosted MCP: https://chordsi.xyz/mcp (Streamable HTTP; search_skills, get_skill and install_skill need no key, get_usage and add_credit need a ChordSI key). Agents search, read and install skills for token safety checks, wallet PnL, smart money, market maps, swaps and cross-chain moves; the skills never sign and never ask for private keys (trade skills prepare an unsigned transaction for the user's own wallet). The MIT repo holds the skills, not the hosted server. Canonical metadata is in server.json. Store: https://chordsi.xyz"
   }
 }
