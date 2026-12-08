@@ -55217,5 +55217,14 @@
     "repoOwner": "tech-team-up",
     "repoName": "ttu-skills",
     "repoBranch": "main"
+  },
+  "secuveri/claude-plugin": {
+    "name": "secuveri",
+    "description": "Claude Code plugin for the secuveri identity and age verification API: adds the hosted secuveri MCP server plus skills for building integrations and designing verification workflows (ID document, liveness and face match, age checks, sanctions/PEP screening), tested in a free sandbox. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "secuveri",
+    "repoName": "claude-plugin",
+    "repoBranch": "main"
   }
 }
