@@ -1,4 +1,11 @@
 {
+        "CarGod/ai-ui-design-skills": {
+            "owner": "CarGod",
+            "name": "ai-ui-design-skills",
+            "branch": "main",
+            "enabled": true,
+            "skillsPath": "skills"
+        },
     "Hasib105/scribeo": {
         "owner": "Hasib105",
         "name": "scribeo",
