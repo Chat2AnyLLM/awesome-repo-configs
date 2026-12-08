@@ -1,4 +1,13 @@
 {
+                                "romanticamaj/suno-toolkits": {
+                                                "name": "suno-toolkits",
+                                                "description": "Batch-submit prompts.json files to Suno and download whole workspaces as lossless WAV with metadata sidecars. Each skill is one script the model launches, not a model-driven browser loop. Free, MIT.",
+                                                "enabled": true,
+                                                "type": "marketplace",
+                                                "repoOwner": "romanticamaj",
+                                                "repoName": "suno-toolkits",
+                                                "repoBranch": "main"
+                                },
                 "shisan12323/giky-api-claude-code": {
                         "name": "shisan12323/giky-api-claude-code",
                         "description": "Publisher-hosted Giky API marketplace with 20 creative planning Skills for product imagery and motion briefs. Uses public catalogue discovery and separately authenticated, prepaid rendering.",
