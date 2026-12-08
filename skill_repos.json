@@ -54067,6 +54067,7 @@
         "owner": "cerredz",
         "name": "vidbyte-memory",
         "branch": "main",
+        "skillsPath": "skills",
         "enabled": true
     },
     "MaximeRumpler/Make_Colors_PPTX": {
