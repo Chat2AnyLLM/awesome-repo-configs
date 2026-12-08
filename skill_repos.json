@@ -62791,5 +62791,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "IMBAwallet/agent-mcp": {
+        "owner": "IMBAwallet",
+        "name": "agent-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
