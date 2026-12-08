@@ -1,4 +1,13 @@
 {
+    "annamatveev/hive": {
+      "name": "hive",
+      "description": "One live local kanban board over every project's TASKS.md. Claude writes and moves the tasks as it works. Free, MIT.",
+      "enabled": true,
+      "type": "marketplace",
+      "repoOwner": "annamatveev",
+      "repoName": "hive",
+      "repoBranch": "main"
+    },
   "Hasib105/scribeo": {
     "name": "scribeo",
     "description": "Make narrated coding tutorial and explainer videos from one JSON script: VS Code-style typing, real code runs, Manim diagrams, TTS voice. MIT.",
