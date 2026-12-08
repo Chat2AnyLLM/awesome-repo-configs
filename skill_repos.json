@@ -1,4 +1,11 @@
 {
+    "GeminiGeorge22/publicrecords-skills": {
+        "owner": "GeminiGeorge22",
+        "name": "publicrecords-skills",
+        "branch": "main",
+        "skillsPath": "skills/skool-communities",
+        "enabled": true
+    },
     "abdurakhmonoff/speakfunnel-presentation-skill": {
         "owner": "abdurakhmonoff",
         "name": "speakfunnel-presentation-skill",
