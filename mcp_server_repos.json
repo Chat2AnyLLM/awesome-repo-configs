@@ -1,4 +1,12 @@
 {
+  "joinwell52-AI/instant-page-mcp": {
+    "owner": "joinwell52-AI",
+    "name": "instant-page-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.joinwell52-AI/instant-page-mcp",
+    "note": "Local stdio MCP server available on npm. Generates task-specific forms, editable reviews and selection pages, validates user input, and returns submissions to the originating agent. Its managed launcher starts the local browser service alongside MCP."
+  },
   "worklittle/jobs-mcp": {
     "owner": "worklittle",
     "name": "jobs-mcp",
