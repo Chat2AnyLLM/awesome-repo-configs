@@ -1,4 +1,13 @@
 {
+                                                                                                                                "Panahifarah/cloud-ops-skills": {
+                                                                                                                                                                                                "name": "Panahifarah/cloud-ops-skills",
+                                                                                                                                                                                                "description": "Agent skills for managing cloud infrastructure safely through provider MCP servers (CDN/DNS, compute, object storage, databases, logging, cost), organised by capability with per-provider guides. First provider: ArvanCloud (unofficial). CC-BY-4.0.",
+                                                                                                                                                                                                "enabled": true,
+                                                                                                                                                                                                "type": "marketplace",
+                                                                                                                                                                                                "repoOwner": "Panahifarah",
+                                                                                                                                                                                                "repoName": "cloud-ops-skills",
+                                                                                                                                                                                                "repoBranch": "main"
+                                                                                                                                },
                                                                 "getscriptkitty/scriptkitty-source": {
                                                                                                 "name": "getscriptkitty/scriptkitty-source",
                                                                                                 "description": "ScriptKitty's bookmark hook for Claude Code: a point to go back to before your agent changes your files.",
