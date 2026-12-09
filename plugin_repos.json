@@ -1,4 +1,13 @@
 {
+  "RICK-ORPHEN/keyless-ai-mcp": {
+    "name": "keyless-ai",
+    "description": "Keyless AI: call OpenAI, Gemini, GitHub, Supabase, Stripe, Slack and more from Claude Code through one Keyless key. Provider keys stay in the vault; every call is checked and logged (remote MCP + usage skill).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RICK-ORPHEN",
+    "repoName": "keyless-ai-mcp",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
