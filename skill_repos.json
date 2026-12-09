@@ -62984,5 +62984,12 @@
         "name": "sade-kod",
         "branch": "main",
         "enabled": true
+    },
+    "sensai-academy/sensai-free-skills": {
+        "owner": "sensai-academy",
+        "name": "sensai-free-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
