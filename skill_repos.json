@@ -62891,5 +62891,98 @@
         "name": "earworm",
         "branch": "main",
         "enabled": true
+    },
+    "lurkar/just-add-z": {
+        "owner": "lurkar",
+        "name": "just-add-z",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "yayashuxue/solo-founder-playbook": {
+        "owner": "yayashuxue",
+        "name": "solo-founder-playbook",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "byoverseas/knacco-free-skills": {
+        "owner": "byoverseas",
+        "name": "knacco-free-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "martianmobile/backtest2live": {
+        "owner": "martianmobile",
+        "name": "backtest2live",
+        "branch": "main",
+        "enabled": true
+    },
+    "shibinmariyan/enterprise-software-engineering-team": {
+        "owner": "shibinmariyan",
+        "name": "enterprise-software-engineering-team",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Book0fEli/lumiere-paycheck": {
+        "owner": "Book0fEli",
+        "name": "lumiere-paycheck",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Mayank9404/keelcrew": {
+        "owner": "Mayank9404",
+        "name": "keelcrew",
+        "branch": "main",
+        "enabled": true
+    },
+    "aakashjariwala/shipshape": {
+        "owner": "aakashjariwala",
+        "name": "shipshape",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nurullahanildal-ops/ROADMAP": {
+        "owner": "nurullahanildal-ops",
+        "name": "ROADMAP",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "jessealexander3263-dot/tool-finder": {
+        "owner": "jessealexander3263-dot",
+        "name": "tool-finder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "IteraCompute/agent-skills-mcp": {
+        "owner": "IteraCompute",
+        "name": "agent-skills-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AllegroMoltoV/plugin-soko-kun": {
+        "owner": "AllegroMoltoV",
+        "name": "plugin-soko-kun",
+        "branch": "main",
+        "enabled": true
+    },
+    "jeongyundo/dummy-students": {
+        "owner": "jeongyundo",
+        "name": "dummy-students",
+        "branch": "main",
+        "enabled": true
+    },
+    "EmirhanPasa/sade-kod": {
+        "owner": "EmirhanPasa",
+        "name": "sade-kod",
+        "branch": "main",
+        "enabled": true
     }
 }

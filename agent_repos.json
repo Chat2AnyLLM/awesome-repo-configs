@@ -8185,5 +8185,26 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "anefzaoui/ai-rulebook": {
+    "owner": "anefzaoui",
+    "name": "ai-rulebook",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "shibinmariyan/enterprise-software-engineering-team": {
+    "owner": "shibinmariyan",
+    "name": "enterprise-software-engineering-team",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nurullahanildal-ops/ROADMAP": {
+    "owner": "nurullahanildal-ops",
+    "name": "ROADMAP",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

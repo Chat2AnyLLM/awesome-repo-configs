@@ -55343,5 +55343,122 @@
     "repoOwner": "Octonove",
     "repoName": "invokard-studio",
     "repoBranch": "main"
+  },
+  "lurkar/just-add-z": {
+    "name": "lurkar/just-add-z",
+    "description": "A 3D workspace Claude drives from the chat: models from pictures, bones, animations, skill effects and game-ready exports. No Blender needed.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lurkar",
+    "repoName": "just-add-z",
+    "repoBranch": "main"
+  },
+  "yayashuxue/solo-founder-playbook": {
+    "name": "yayashuxue/solo-founder-playbook",
+    "description": "6 Claude Code skills for solo founders, built from 101 Starter Story founder interviews. Idea evaluation, growth strategy, failure-mode diagnosis, plan roasting \u2014 all data-backed. Try in browser: solo-founder-playbook...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yayashuxue",
+    "repoName": "solo-founder-playbook",
+    "repoBranch": "main"
+  },
+  "byoverseas/knacco-free-skills": {
+    "name": "byoverseas/knacco-free-skills",
+    "description": "Ready-to-use tools. Better AI outputs. Free AI skills, guides and workflows for writing, research and creative work in Claude, Gemini, ChatGPT and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "byoverseas",
+    "repoName": "knacco-free-skills",
+    "repoBranch": "main"
+  },
+  "martianmobile/backtest2live": {
+    "name": "martianmobile/backtest2live",
+    "description": "Check a backtest against what live execution would do. Convergence, fill-gap (resting orders vs a queue proxy) and cost-gap (taker orders vs the real book), run locally on your own files and public data. Python CLI (b...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "martianmobile",
+    "repoName": "backtest2live",
+    "repoBranch": "main"
+  },
+  "shibinmariyan/enterprise-software-engineering-team": {
+    "name": "shibinmariyan/enterprise-software-engineering-team",
+    "description": "A nine-member software engineering team for Claude Code: an orchestrator and eight subagents take one request from requirements to a security-reviewed, tested commit on a local branch, behind a policy hook and your ap...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shibinmariyan",
+    "repoName": "enterprise-software-engineering-team",
+    "repoBranch": "main"
+  },
+  "Book0fEli/lumiere-paycheck": {
+    "name": "Book0fEli/lumiere-paycheck",
+    "description": "Anti-fraud protection for AI agents that pay online. Docs, examples, and feedback for Lumi\u00e8re PayCheck.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Book0fEli",
+    "repoName": "lumiere-paycheck",
+    "repoBranch": "main"
+  },
+  "Mayank9404/keelcrew": {
+    "name": "Mayank9404/keelcrew",
+    "description": "A whole AI crew inside Claude Code: engineers, reviewers, QA, writers and analysts on a private board, with rules so merges stay yours.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Mayank9404",
+    "repoName": "keelcrew",
+    "repoBranch": "main"
+  },
+  "Jevzza/status-colors": {
+    "name": "Jevzza/status-colors",
+    "description": "See at a glance which Claude Code session needs you: a colour-coded status strip (working, ready, question, testing, waiting, blocked).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Jevzza",
+    "repoName": "status-colors",
+    "repoBranch": "main"
+  },
+  "aakashjariwala/shipshape": {
+    "name": "aakashjariwala/shipshape",
+    "description": "Claude Code skill that makes a repo portfolio-ready: real screenshots with sample data, a demo GIF, a README, a repo score and a privacy scan",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aakashjariwala",
+    "repoName": "shipshape",
+    "repoBranch": "main"
+  },
+  "nurullahanildal-ops/ROADMAP": {
+    "name": "nurullahanildal-ops/ROADMAP",
+    "description": "Claude Code i\u00e7in yol haritas\u0131 skill'i: Obsidian notlar\u0131ndan s\u0131radaki i\u015fi, kald\u0131\u011f\u0131n yeri ve sorunlar\u0131 \u00e7\u0131kar\u0131r. Her i\u015fi kan\u0131tla kapat\u0131r, oturum sonunda SONRAK\u0130 ADIM kart\u0131 verir. Fikirden plana ba\u015flang\u0131\u00e7 hatt\u0131, kod kap\u0131s...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nurullahanildal-ops",
+    "repoName": "ROADMAP",
+    "repoBranch": "main"
+  },
+  "IteraCompute/agent-skills-mcp": {
+    "name": "IteraCompute/agent-skills-mcp",
+    "description": "707+ security-audited AI Agent Skills & MCP servers (115 threats blocked). Zero prompt injection, zero curl|sh, SHA-256 verified, 4 languages, 1-command CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "IteraCompute",
+    "repoName": "agent-skills-mcp",
+    "repoBranch": "main"
+  },
+  "AllegroMoltoV/plugin-soko-kun": {
+    "name": "AllegroMoltoV/plugin-soko-kun",
+    "description": "Unofficial, MCP-first registry of third-party OBS Studio plugins. Build plugins with Claude Code and list them here. / AI \u3068\u4e00\u7dd2\u306b OBS Studio \u306e\u30d7\u30e9\u30b0\u30a4\u30f3\u3092\u4f5c\u3063\u3066\u8f09\u305b\u305f\u308a\u63a2\u3057\u305f\u308a\u3067\u304d\u308b\u975e\u516c\u5f0f\u306e\u30ec\u30b8\u30b9\u30c8\u30ea\u300c\u914d\u4fe1\u30d7\u30e9\u30b0\u30a4\u30f3\u5009\u5eab\u304f\u3093\u300d",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AllegroMoltoV",
+    "repoName": "plugin-soko-kun",
+    "repoBranch": "main"
+  },
+  "jeongyundo/dummy-students": {
+    "name": "jeongyundo/dummy-students",
+    "description": "\uad6d\uc5b4 \uac00\uc0c1 \ud559\uc0dd 180\uba85(\uc218\ub2a5 9\ub4f1\uae09\u00d720\uba85)\uc73c\ub85c \ubb38\ud56d\u00b7\uc219\uc81c\u00b7\ud574\uc124\uc744 \uc2dc\ud5d8\ud558\ub294 Claude Code \uc2a4\ud0ac \u00b7 Simulated Korean CSAT students for testing reading questions",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jeongyundo",
+    "repoName": "dummy-students",
+    "repoBranch": "main"
   }
 }
