@@ -742,5 +742,13 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "sensai-academy/sensai-gsc": {
+    "owner": "sensai-academy",
+    "name": "sensai-gsc",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.sensai-academy/sensai-gsc",
+    "note": "Local stdio MCP server and CLI for read-only Google Search Console access: list properties, query performance, export CSV, sitemaps and URL inspection. MIT, npm package @sensaiio/gsc."
   }
 }
