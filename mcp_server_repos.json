@@ -742,5 +742,13 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "ip2location/mcp-ip2location-io": {
+    "owner": "ip2location",
+    "name": "mcp-ip2location-io",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.ip2location/mcp-ip2location-io",
+    "note": "IP geolocation, ASN and network lookups using the IP2Location.io API, via the hosted endpoint https://mcp.ip2location.io/ or the local uvx package mcp-ip2location-io. An API key is optional for single lookups; bulk lookups and proxy and security fields need a key on an eligible plan. MIT."
   }
 }
