@@ -53996,7 +53996,7 @@
   },
   "100bee/claude-code-mods": {
     "name": "100bee/claude-code-mods",
-    "description": "Claude Code\ub97c \ub0b4 \uc190\uc5d0 \ub9de\uac8c \ubc14\uafb8\ub294 mod \ubaa8\uc74c: \uc0ac\uc774\ub4dc\ubc14, \ucc44\ud305 \ud14c\ub9c8, \uc791\uc5c5 \uc911 \uc624\ub9ac",
+    "description": "Mods for Claude Code: sidebar, chat themes, seasonal spinner, Clawd buddy",
     "enabled": true,
     "type": "marketplace",
     "repoOwner": "100bee",
