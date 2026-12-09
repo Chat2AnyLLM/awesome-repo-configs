@@ -1,4 +1,13 @@
 {
+  "mintdotgg/mint-agent-skills": {
+    "name": "mint",
+    "description": "Official Mint 3D MCP server & skills plugin: generate and revise textured 3D GLB models from text or images and search 8,500+ free CC0 3D models.",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "mintdotgg",
+    "repoName": "mint-agent-skills",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
