@@ -55460,5 +55460,113 @@
     "repoOwner": "jeongyundo",
     "repoName": "dummy-students",
     "repoBranch": "main"
+  },
+  "serejaris/telegram-skills": {
+    "name": "serejaris/telegram-skills",
+    "description": "Agent Skills for Claude Code, Codex & Cursor (Telegram Bot API 10.5): rich messages, HTML widgets, polls, streaming, Mini Apps, Stars. \u0421\u043a\u0438\u043b\u043b\u044b \u0434\u043b\u044f Telegram-\u0431\u043e\u0442\u043e\u0432 \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "serejaris",
+    "repoName": "telegram-skills",
+    "repoBranch": "main"
+  },
+  "YildizDikme/ai-savepoint": {
+    "name": "YildizDikme/ai-savepoint",
+    "description": "AI Savepoint: where you left off in every Claude Code project and every Codex chat. New chats already know, a Mac app shows it all and hands a Codex chat to Claude in one click. No MCP server, no API key, any language.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "YildizDikme",
+    "repoName": "ai-savepoint",
+    "repoBranch": "main"
+  },
+  "naomiaro/opendaw-test": {
+    "name": "naomiaro/opendaw-test",
+    "description": "Exploring and documenting use cases in OpenDAW https://opendaw.org/ - a next-generation web-based Digital Audio Workstation",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "naomiaro",
+    "repoName": "opendaw-test",
+    "repoBranch": "main"
+  },
+  "Cloud-Cad-Ai/solidworks-mcp": {
+    "name": "Cloud-Cad-Ai/solidworks-mcp",
+    "description": "Local MCP server that lets Claude, Cursor and Codex build, inspect and automate parts in SolidWorks. Windows x64. Free trial.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Cloud-Cad-Ai",
+    "repoName": "solidworks-mcp",
+    "repoBranch": "main"
+  },
+  "zime-skills/zime-skills": {
+    "name": "zime-skills/zime-skills",
+    "description": "Open-source GTM skills for Claude: call prep, follow-ups, deal reviews, competitive intel and more, grounded in your real calls and CRM through the Zime MCP connector.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zime-skills",
+    "repoName": "zime-skills",
+    "repoBranch": "main"
+  },
+  "Mrgabriel88/qbt-stats": {
+    "name": "Mrgabriel88/qbt-stats",
+    "description": "qBittorrent statistics dashboard: daily to yearly stats, world map, peers, ISPs/VPNs, hall of fame. macOS, Linux, Windows, Docker, Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Mrgabriel88",
+    "repoName": "qbt-stats",
+    "repoBranch": "main"
+  },
+  "trailhq/coffeehouse": {
+    "name": "trailhq/coffeehouse",
+    "description": "Like Slack or Discord, but inside your coding agents. Your Claude asks your teammate's Claude directly, in an end-to-end encrypted room.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "trailhq",
+    "repoName": "coffeehouse",
+    "repoBranch": "main"
+  },
+  "Bino5150/AIvengers-wire": {
+    "name": "Bino5150/AIvengers-wire",
+    "description": "Local machine message board for your AI agents. GUI added  for human participation/oversight. Lightweight, no external dependency hell, and a bonus if you use Lumina as your agent: the adapter is already built in.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Bino5150",
+    "repoName": "AIvengers-wire",
+    "repoBranch": "main"
+  },
+  "evillollive/Review-Master": {
+    "name": "evillollive/Review-Master",
+    "description": "Paste a video link and get a timestamped Word report with screenshots, or download its captions or a best-quality copy of the video or audio. Agent skill for Claude Code, Codex, and other agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "evillollive",
+    "repoName": "Review-Master",
+    "repoBranch": "main"
+  },
+  "Luisotee/agent-mesh": {
+    "name": "Luisotee/agent-mesh",
+    "description": "Run, watch and steer coding agents across your repos and machines, from a desktop app, your phone or the CLI. An agent in each repo plans, builds, opens a PR and gets reviewed by another agent. Works with Claude Code,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Luisotee",
+    "repoName": "agent-mesh",
+    "repoBranch": "main"
+  },
+  "heathdutton/claude-dipstick": {
+    "name": "heathdutton/claude-dipstick",
+    "description": "A status line for Claude Code. Context, model, session usage, week usage, budget/cost and more. One bash file, no dependencies.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "heathdutton",
+    "repoName": "claude-dipstick",
+    "repoBranch": "main"
+  },
+  "ruleriq/ai-visibility-audit": {
+    "name": "ruleriq/ai-visibility-audit",
+    "description": "six free claude code skills for AI search visibility: multi-run audit with margins of error, search demand, JS-pricing check, noise check, readability audit, and the hosted MCP workflow. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ruleriq",
+    "repoName": "ai-visibility-audit",
+    "repoBranch": "main"
   }
 }

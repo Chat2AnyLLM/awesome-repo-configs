@@ -62984,5 +62984,126 @@
         "name": "sade-kod",
         "branch": "main",
         "enabled": true
+    },
+    "YildizDikme/claude-video-edit": {
+        "owner": "YildizDikme",
+        "name": "claude-video-edit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "serejaris/telegram-skills": {
+        "owner": "serejaris",
+        "name": "telegram-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "YildizDikme/ai-savepoint": {
+        "owner": "YildizDikme",
+        "name": "ai-savepoint",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "naomiaro/opendaw-test": {
+        "owner": "naomiaro",
+        "name": "opendaw-test",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "serejaris/kimi-skills": {
+        "owner": "serejaris",
+        "name": "kimi-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "serejaris/cyber": {
+        "owner": "serejaris",
+        "name": "cyber",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Cloud-Cad-Ai/solidworks-mcp": {
+        "owner": "Cloud-Cad-Ai",
+        "name": "solidworks-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zime-skills/zime-skills": {
+        "owner": "zime-skills",
+        "name": "zime-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Mrgabriel88/qbt-stats": {
+        "owner": "Mrgabriel88",
+        "name": "qbt-stats",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "beriki770-ship-it/code-animations": {
+        "owner": "beriki770-ship-it",
+        "name": "code-animations",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Terryc21/crew-chief": {
+        "owner": "Terryc21",
+        "name": "crew-chief",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "slartz/mostly-harness": {
+        "owner": "slartz",
+        "name": "mostly-harness",
+        "branch": "main",
+        "enabled": true
+    },
+    "trailhq/coffeehouse": {
+        "owner": "trailhq",
+        "name": "coffeehouse",
+        "branch": "main",
+        "enabled": true
+    },
+    "Bino5150/AIvengers-wire": {
+        "owner": "Bino5150",
+        "name": "AIvengers-wire",
+        "branch": "main",
+        "enabled": true
+    },
+    "evillollive/Review-Master": {
+        "owner": "evillollive",
+        "name": "Review-Master",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "regerolga/automation-portfolio": {
+        "owner": "regerolga",
+        "name": "automation-portfolio",
+        "branch": "main",
+        "enabled": true
+    },
+    "Luisotee/agent-mesh": {
+        "owner": "Luisotee",
+        "name": "agent-mesh",
+        "branch": "main",
+        "enabled": true
+    },
+    "ruleriq/ai-visibility-audit": {
+        "owner": "ruleriq",
+        "name": "ai-visibility-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
