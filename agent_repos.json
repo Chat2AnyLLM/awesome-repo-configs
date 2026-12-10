@@ -8206,5 +8206,19 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "Yazeedx0/qa-superteam": {
+    "owner": "Yazeedx0",
+    "name": "qa-superteam",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Maaz77/ohmyjob": {
+    "owner": "Maaz77",
+    "name": "ohmyjob",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

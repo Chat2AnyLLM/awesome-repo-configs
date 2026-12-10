@@ -55568,5 +55568,113 @@
     "repoOwner": "ruleriq",
     "repoName": "ai-visibility-audit",
     "repoBranch": "main"
+  },
+  "ivan-magda/claude-code-plugin-template": {
+    "name": "ivan-magda/claude-code-plugin-template",
+    "description": "GitHub template for creating Claude Code plugin marketplaces. Includes plugin scaffolding, validation commands, hooks, skills, agents, and CI/CD workflows. Ready-to-use toolkit for teams distributing Claude Code plugins.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ivan-magda",
+    "repoName": "claude-code-plugin-template",
+    "repoBranch": "main"
+  },
+  "testland/qa-skills": {
+    "name": "testland/qa-skills",
+    "description": "Testland QA skills for Claude: install-ready plugin packs built from testland/qa",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "testland",
+    "repoName": "qa-skills",
+    "repoBranch": "main"
+  },
+  "didit-protocol/skills": {
+    "name": "didit-protocol/skills",
+    "description": "Official Didit plugin and Agent Skills for Claude, Codex and Cursor: identity verification, KYC, KYB, AML screening, biometrics and transaction monitoring. Hosted MCP server + 20 REST API skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "didit-protocol",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "vunm-io/passdown": {
+    "name": "vunm-io/passdown",
+    "description": "Shift-handover workflow for AI coding agents \u2014 capture ideas into an inbox, dispatch tasks to the cheapest capable executor (any CLI agent or subagent), and hand work down between sessions, agents, and tools. Composes...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vunm-io",
+    "repoName": "passdown",
+    "repoBranch": "main"
+  },
+  "Potatohh/everyday-claude": {
+    "name": "Potatohh/everyday-claude",
+    "description": "Tested Claude skills for real-life paperwork, country by country: official petitions, complaint letters, contract cancellations. Add your country, no coding needed.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Potatohh",
+    "repoName": "everyday-claude",
+    "repoBranch": "main"
+  },
+  "Yazeedx0/qa-superteam": {
+    "name": "Yazeedx0/qa-superteam",
+    "description": "Turn your coding agent into an evidence-first QA engineering team: risk-based QA skills, real test execution, independently verified bugs and a deterministic release gate (PASS / REVIEW / BLOCK). Works with Claude Cod...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Yazeedx0",
+    "repoName": "qa-superteam",
+    "repoBranch": "main"
+  },
+  "martiro/AppFootings": {
+    "name": "martiro/AppFootings",
+    "description": "A Claude skill that guides the analysis of an app, from problem brief to aligned specs, clickable prototype and implementation prompts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "martiro",
+    "repoName": "AppFootings",
+    "repoBranch": "main"
+  },
+  "karthikrshet/seed-skill": {
+    "name": "karthikrshet/seed-skill",
+    "description": "12 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model, pitch deck, investor outreach, SAFE and cap table math, data room, YC application review. US and India.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "karthikrshet",
+    "repoName": "seed-skill",
+    "repoBranch": "main"
+  },
+  "Maaz77/ohmyjob": {
+    "name": "Maaz77/ohmyjob",
+    "description": "A Claude Code plugin that automates your entire job-hunting workflow\u2014from searching job boards to submitting applications on any webpage.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Maaz77",
+    "repoName": "ohmyjob",
+    "repoBranch": "main"
+  },
+  "bwfnx/sbdc-toolkit": {
+    "name": "bwfnx/sbdc-toolkit",
+    "description": "MARYLAND SBDC CONSULTANT TOOLKIT",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bwfnx",
+    "repoName": "sbdc-toolkit",
+    "repoBranch": "main"
+  },
+  "enzoo808/model-effort-router": {
+    "name": "enzoo808/model-effort-router",
+    "description": "Routes a prompt to the best-fit model and effort on Claude, Antigravity (Google AI Pro) and OpenCode Go: three lines plus a capability-first RECOMMENDED badge checked against independent benchmarks. It only routes; it...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "enzoo808",
+    "repoName": "model-effort-router",
+    "repoBranch": "main"
+  },
+  "simonediroma/claude-ghost-writer": {
+    "name": "simonediroma/claude-ghost-writer",
+    "description": "A Claude Code plugin for writing books. Onboarding, structured drafting, hostile critique, and integration \u2014 adapted to 6 genres. Based on the quantum_fatalism writing method.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "simonediroma",
+    "repoName": "claude-ghost-writer",
+    "repoBranch": "main"
   }
 }
