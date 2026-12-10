@@ -55676,5 +55676,14 @@
     "repoOwner": "simonediroma",
     "repoName": "claude-ghost-writer",
     "repoBranch": "main"
+  },
+  "DigitalTactics/greenai-claude-plugin": {
+    "name": "greenai",
+    "description": "Green AI practice from greenai.guide: skills to right-size AI, write energy-efficient AI code, measure AI energy honestly and buy AI with green criteria, a /green-ai-review command and a read-only MCP server.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DigitalTactics",
+    "repoName": "greenai-claude-plugin",
+    "repoBranch": "main"
   }
 }

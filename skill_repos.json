@@ -63214,5 +63214,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "DigitalTactics/greenai-claude-plugin": {
+        "owner": "DigitalTactics",
+        "name": "greenai-claude-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
