@@ -63219,7 +63219,7 @@
         "owner": "DigitalTactics",
         "name": "greenai-claude-plugin",
         "branch": "main",
-        "skillsPath": "skills",
+        "skillsPath": "plugins/greenai-guide/skills",
         "enabled": true
     }
 }
