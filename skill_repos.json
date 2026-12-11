@@ -63334,5 +63334,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "initMAX/zabbix-ai-skills": {
+        "owner": "initMAX",
+        "name": "zabbix-ai-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
