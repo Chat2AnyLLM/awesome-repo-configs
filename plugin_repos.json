@@ -1,4 +1,13 @@
 {
+  "imagine-art/skills": {
+    "name": "imagine-art",
+    "description": "21 skills that generate images, video, music, voiceover and sound effects through the hosted ImagineArt MCP. Needs an ImagineArt account.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "imagine-art",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
