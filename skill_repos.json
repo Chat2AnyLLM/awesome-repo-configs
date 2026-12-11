@@ -63214,5 +63214,125 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "ronkenx9/motion-library-skill": {
+        "owner": "ronkenx9",
+        "name": "motion-library-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "MWDLH/kaleidosec": {
+        "owner": "MWDLH",
+        "name": "kaleidosec",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "nisarg1212/StackX": {
+        "owner": "nisarg1212",
+        "name": "StackX",
+        "branch": "main",
+        "enabled": true
+    },
+    "Zephyr236/offsec-skill": {
+        "owner": "Zephyr236",
+        "name": "offsec-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mesubash/reportsmith": {
+        "owner": "mesubash",
+        "name": "reportsmith",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "alextongme/alex-tong-toolkit": {
+        "owner": "alextongme",
+        "name": "alex-tong-toolkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "lou1sxluv2302/trust-the-exit-code": {
+        "owner": "lou1sxluv2302",
+        "name": "trust-the-exit-code",
+        "branch": "main",
+        "enabled": true
+    },
+    "nicolasrandy086-cyber/daily-briefing": {
+        "owner": "nicolasrandy086-cyber",
+        "name": "daily-briefing",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "synthixx/motion-graphics-master-skill": {
+        "owner": "synthixx",
+        "name": "motion-graphics-master-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "lintsure/plugin": {
+        "owner": "lintsure",
+        "name": "plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "dbellizzi/agentlog": {
+        "owner": "dbellizzi",
+        "name": "agentlog",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Aryan-lakhotia99/Indian-stock-market": {
+        "owner": "Aryan-lakhotia99",
+        "name": "Indian-stock-market",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "williamslml/agentic-project-standard": {
+        "owner": "williamslml",
+        "name": "agentic-project-standard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "l1n80x/mitosis": {
+        "owner": "l1n80x",
+        "name": "mitosis",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Optimal-AI/structured-change-english": {
+        "owner": "Optimal-AI",
+        "name": "structured-change-english",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "thaithienvanid/skills": {
+        "owner": "thaithienvanid",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "saimskywalker/lumenparty": {
+        "owner": "saimskywalker",
+        "name": "lumenparty",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kinleyrabgay/cox-factory": {
+        "owner": "kinleyrabgay",
+        "name": "cox-factory",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

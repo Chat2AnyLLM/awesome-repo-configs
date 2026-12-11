@@ -55676,5 +55676,104 @@
     "repoOwner": "simonediroma",
     "repoName": "claude-ghost-writer",
     "repoBranch": "main"
+  },
+  "MWDLH/kaleidosec": {
+    "name": "MWDLH/kaleidosec",
+    "description": "\u7ed9 AI Agent \u7684\u6e17\u900f\u6d4b\u8bd5\u51b3\u7b56\u6a21\u5f0f\u3002\u4ee5 Claude Code \u63d2\u4ef6\u5206\u53d1\uff1a\u8ba9 AI \u50cf\u6709\u7ecf\u9a8c\u7684\u5de5\u7a0b\u5e08\u4e00\u6837\u53d6\u820d\u8def\u5f84\u3001\u63a7\u5236\u8282\u594f\u3001\u53ca\u65f6\u6b62\u635f\uff0c\u800c\u4e0d\u662f\u673a\u68b0\u6267\u884c\u5de5\u5177\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MWDLH",
+    "repoName": "kaleidosec",
+    "repoBranch": "master"
+  },
+  "mesubash/reportsmith": {
+    "name": "mesubash/reportsmith",
+    "description": "Agent skill for Claude Code, Codex and opencode that writes standups, daily logs, weekly and monthly reports, changelogs and release notes from your git commits and AI coding-agent sessions, then publishes them throug...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mesubash",
+    "repoName": "reportsmith",
+    "repoBranch": "main"
+  },
+  "alextongme/alex-tong-toolkit": {
+    "name": "alextongme/alex-tong-toolkit",
+    "description": "Open-source Claude Code toolkit: a CLAUDE.md auditor, a session-restart skill, a skill-run banner hook, a context status line, and an SEO and AI-visibility audit. Installs as a plugin marketplace.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alextongme",
+    "repoName": "alex-tong-toolkit",
+    "repoBranch": "main"
+  },
+  "lou1sxluv2302/trust-the-exit-code": {
+    "name": "lou1sxluv2302/trust-the-exit-code",
+    "description": "Claude Code plugin: an agent team and skills that push verification from agent judgment down to deterministic checks (lint, types, tests, CI, hooks).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lou1sxluv2302",
+    "repoName": "trust-the-exit-code",
+    "repoBranch": "main"
+  },
+  "lintsure/plugin": {
+    "name": "lintsure/plugin",
+    "description": "Guardrail plugin for Claude Code and Grok Build, with hooks for Codex and Gemini CLI. Holds each edit to your project rules, asks before a destructive command, notices when the agent repeats itself, and checks the cod...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lintsure",
+    "repoName": "plugin",
+    "repoBranch": "main"
+  },
+  "williamslml/agentic-project-standard": {
+    "name": "williamslml/agentic-project-standard",
+    "description": "Project organization standard for AI coding agents: AGENTS.md, project structure, ADRs, docs and Git conventions, with curated tools (agent-skills, Ponytail, Archify, OpenAPI, release-please). A skill for Claude Code...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "williamslml",
+    "repoName": "agentic-project-standard",
+    "repoBranch": "main"
+  },
+  "l1n80x/mitosis": {
+    "name": "l1n80x/mitosis",
+    "description": "An integrated engineering workflow: design interviews, competing runnable models, grounded abstraction, deterministic multi-phase workflows, multi-axis review, implementation, research, and verification.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "l1n80x",
+    "repoName": "mitosis",
+    "repoBranch": "main"
+  },
+  "Optimal-AI/structured-change-english": {
+    "name": "Optimal-AI/structured-change-english",
+    "description": "Structured Change English (SCE): an open format for pull request descriptions, commit messages and coding agent reports. Spec and checker.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Optimal-AI",
+    "repoName": "structured-change-english",
+    "repoBranch": "main"
+  },
+  "thaithienvanid/skills": {
+    "name": "thaithienvanid/skills",
+    "description": "Small, tested Agent Skills for Claude Code, Antigravity, and other agents \u2014 install as plugins, via npx skills, or over MCP (SEP-2640).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "thaithienvanid",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "saimskywalker/lumenparty": {
+    "name": "saimskywalker/lumenparty",
+    "description": "Claude Code plugin for Flutter and mobile apps: guard hooks for pushes to protected branches, PR merges, store releases and signing keys, plus review subagents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "saimskywalker",
+    "repoName": "lumenparty",
+    "repoBranch": "main"
+  },
+  "kinleyrabgay/cox-factory": {
+    "name": "kinleyrabgay/cox-factory",
+    "description": "A software factory for coding agents. /cox-mode in Claude Code routes any task to a playbook, plans it against your project blueprint, builds in tested slices, reviews it independently and opens a PR. Any stack.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kinleyrabgay",
+    "repoName": "cox-factory",
+    "repoBranch": "main"
   }
 }

@@ -8220,5 +8220,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "l1n80x/mitosis": {
+    "owner": "l1n80x",
+    "name": "mitosis",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "saimskywalker/lumenparty": {
+    "owner": "saimskywalker",
+    "name": "lumenparty",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kinleyrabgay/cox-factory": {
+    "owner": "kinleyrabgay",
+    "name": "cox-factory",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
