@@ -1,4 +1,13 @@
 {
+  "devplaninc/devplan-plugins": {
+    "name": "devplan",
+    "description": "Devplan (devplan.com) is product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source. Claude Code plugin with skills and Devplan's hosted remote MCP server (OAuth sign-in).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "devplaninc",
+    "repoName": "devplan-plugins",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
