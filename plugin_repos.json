@@ -55865,5 +55865,23 @@
     "repoOwner": "VanitasCaesar1",
     "repoName": "cyber",
     "repoBranch": "main"
+  },
+  "parvadiyaswet/rank-everywhere": {
+    "name": "rank-everywhere",
+    "description": "Audits a website for Google, Bing and AI assistants (ChatGPT, Claude, Perplexity, AI Overviews) with a built-in zero-install scanner, 147 step-by-step fixes and honest confidence scores.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "parvadiyaswet",
+    "repoName": "rank-everywhere",
+    "repoBranch": "main"
+  },
+  "parvadiyaswet/seo-aeo-geo": {
+    "name": "seo-aeo-geo",
+    "description": "SEO, AEO, GEO and E-E-A-T audits in one skill, merging the best checks from 15 open-source skill packs into one router and ten reference files.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "parvadiyaswet",
+    "repoName": "seo-aeo-geo",
+    "repoBranch": "main"
   }
 }
