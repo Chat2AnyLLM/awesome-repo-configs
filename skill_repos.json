@@ -63334,5 +63334,133 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+        "owner": "DeadInternetStudios",
+        "name": "100x-engineer-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "yuxuzi/pytemplate-uv": {
+        "owner": "yuxuzi",
+        "name": "pytemplate-uv",
+        "branch": "main",
+        "enabled": true
+    },
+    "cocoindex-io/cocomem": {
+        "owner": "cocoindex-io",
+        "name": "cocomem",
+        "branch": "main",
+        "enabled": true
+    },
+    "Aviatorxx/residential-egress-skill": {
+        "owner": "Aviatorxx",
+        "name": "residential-egress-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "bubu-brain-com/skills": {
+        "owner": "bubu-brain-com",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tonydzi/charm-os": {
+        "owner": "tonydzi",
+        "name": "charm-os",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tamtree-ai/stick-stage": {
+        "owner": "tamtree-ai",
+        "name": "stick-stage",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "boranb/ennyn": {
+        "owner": "boranb",
+        "name": "ennyn",
+        "branch": "main",
+        "enabled": true
+    },
+    "balinomad-skills/go-standards": {
+        "owner": "balinomad-skills",
+        "name": "go-standards",
+        "branch": "master",
+        "enabled": true
+    },
+    "AAAA-Coalition/cross-session-cooperation-protocol": {
+        "owner": "AAAA-Coalition",
+        "name": "cross-session-cooperation-protocol",
+        "branch": "main",
+        "enabled": true
+    },
+    "fainir/plainer-code": {
+        "owner": "fainir",
+        "name": "plainer-code",
+        "branch": "main",
+        "enabled": true
+    },
+    "M-khalifa/SkillArray": {
+        "owner": "M-khalifa",
+        "name": "SkillArray",
+        "branch": "main",
+        "enabled": true
+    },
+    "bamchoh/tsukuraku": {
+        "owner": "bamchoh",
+        "name": "tsukuraku",
+        "branch": "main",
+        "enabled": true
+    },
+    "mahinabrar1998-create/rich-charts": {
+        "owner": "mahinabrar1998-create",
+        "name": "rich-charts",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Ismosys/Reach": {
+        "owner": "Ismosys",
+        "name": "Reach",
+        "branch": "main",
+        "enabled": true
+    },
+    "NEOCHATAI/Super-Motion-Kit": {
+        "owner": "NEOCHATAI",
+        "name": "Super-Motion-Kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tortastudios/plugins": {
+        "owner": "tortastudios",
+        "name": "plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "VanitasCaesar1/cyber": {
+        "owner": "VanitasCaesar1",
+        "name": "cyber",
+        "branch": "main",
+        "enabled": true
+    },
+    "ges4/bucket": {
+        "owner": "ges4",
+        "name": "bucket",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gestontech/skills-en": {
+        "owner": "gestontech",
+        "name": "skills-en",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

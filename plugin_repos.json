@@ -55775,5 +55775,95 @@
     "repoOwner": "kinleyrabgay",
     "repoName": "cox-factory",
     "repoBranch": "main"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DeadInternetStudios",
+    "repoName": "100x-engineer-skill",
+    "repoBranch": "main"
+  },
+  "cocoindex-io/cocomem": {
+    "name": "cocoindex-io/cocomem",
+    "description": "Log is the memory. Give your agent the tool to search memory, cheap, fast and reliable",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cocoindex-io",
+    "repoName": "cocomem",
+    "repoBranch": "main"
+  },
+  "tonydzi/charm-os": {
+    "name": "tonydzi/charm-os",
+    "description": "CharmOS / C(H+A)RM \u2014 open-source framework to manage humans AND AI agents as first-class relationships, on a personal second brain, driven by the RDR loop (Recall to Deep Research). Manifest-first, Apache-2.0.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tonydzi",
+    "repoName": "charm-os",
+    "repoBranch": "main"
+  },
+  "boranb/ennyn": {
+    "name": "boranb/ennyn",
+    "description": "A Claude Code plugin and Node CLI that gives the agent a working routine: impact analysis before code is written, a two-round review, and checks on every commit for recurring classes of bugs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "boranb",
+    "repoName": "ennyn",
+    "repoBranch": "main"
+  },
+  "AAAA-Coalition/cross-session-cooperation-protocol": {
+    "name": "AAAA-Coalition/cross-session-cooperation-protocol",
+    "description": "An open, Git-native protocol for durable, auditable cooperation between AI agent sessions and human operators. Traceable REQUEST/ACK/RESPONSE/CLOSE mailboxes, multilingual onboarding, close to 2,000 real messages behi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AAAA-Coalition",
+    "repoName": "cross-session-cooperation-protocol",
+    "repoBranch": "main"
+  },
+  "M-khalifa/SkillArray": {
+    "name": "M-khalifa/SkillArray",
+    "description": "Cross-vendor AI code review for Claude Code and Codex",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "M-khalifa",
+    "repoName": "SkillArray",
+    "repoBranch": "main"
+  },
+  "mahinabrar1998-create/rich-charts": {
+    "name": "mahinabrar1998-create/rich-charts",
+    "description": "Claude Code skill: redraw a dull chart, or draw one from raw data",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mahinabrar1998-create",
+    "repoName": "rich-charts",
+    "repoBranch": "main"
+  },
+  "tortastudios/plugins": {
+    "name": "tortastudios/plugins",
+    "description": "Torta Studios' tools for Claude Code and Codex, in one catalog",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tortastudios",
+    "repoName": "plugins",
+    "repoBranch": "main"
+  },
+  "Entwining/claude-marketplace": {
+    "name": "Entwining/claude-marketplace",
+    "description": "Entwining's Claude Code plugin marketplace: add it once, then install the plugins you need.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Entwining",
+    "repoName": "claude-marketplace",
+    "repoBranch": "main"
+  },
+  "VanitasCaesar1/cyber": {
+    "name": "VanitasCaesar1/cyber",
+    "description": "Correct an agent once, and every agent remembers. Cyber reads the sessions your coding agents leave on your machine, drafts rules from your corrections, has a second model check each one, and starts every new session...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "VanitasCaesar1",
+    "repoName": "cyber",
+    "repoBranch": "main"
   }
 }
