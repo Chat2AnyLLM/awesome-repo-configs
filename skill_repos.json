@@ -1,4 +1,11 @@
 {
+    "muranwirebaugh-cmyk/oursmeme-agent-skills": {
+        "owner": "muranwirebaugh-cmyk",
+        "name": "oursmeme-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
