@@ -1,4 +1,12 @@
 {
+  "A7s-AI/a7s": {
+    "owner": "A7s-AI",
+    "name": "a7s",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "ai.a7s/a7s",
+    "note": "A7s.ai (A7s Analytics) hosted remote MCP server (Streamable HTTP: https://a7s.ai/mcp, OAuth / API key, 41 native MCP tools) for AI-era web analytics: <2 KB (1.95 KB) MIT tracker, 25+ AI crawlers & GEO tracking, Stripe / Creem / Waffo / Dodo Payments net-revenue attribution, and GSC SEO telemetry. Forever-free tier includes 5 sites / 100K human PV; hosted service is commercial freemium while this MIT repo holds 4 offline skills, server.json, docs, and https://a7s.ai/llms.txt links."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",

@@ -1,4 +1,13 @@
 {
+  "A7s-AI/a7s": {
+    "name": "a7s-analytics",
+    "description": "A7s.ai (A7s Analytics) plugin & 4 offline MIT skills for web telemetry code auditing, AI crawler/GEO readiness (robots.txt & llms.txt), migration inventory, and SEO/revenue triage — standalone offline or paired with the A7s.ai remote MCP server (41 native MCP tools, free tier 5 sites / 100K human PV).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "A7s-AI",
+    "repoName": "a7s",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
