@@ -63462,5 +63462,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "skillwright-labs/claude-code-skills": {
+        "owner": "skillwright-labs",
+        "name": "claude-code-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
