@@ -55865,5 +55865,122 @@
     "repoOwner": "VanitasCaesar1",
     "repoName": "cyber",
     "repoBranch": "main"
+  },
+  "study8677/Readme.skill": {
+    "name": "study8677/Readme.skill",
+    "description": "Turn your local Claude Code / Codex CLI history into a shareable, anonymized AI-Native developer profile + viral SVG poster. A skill, not a script \u2014 100% local & read-only.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "study8677",
+    "repoName": "Readme.skill",
+    "repoBranch": "main"
+  },
+  "marcotmguerra/seo-br-skill": {
+    "name": "marcotmguerra/seo-br-skill",
+    "description": "Skill de SEO para sites brasileiros: auditoria, palavras-chave, SEO local, schema, texto em pt-BR e busca por IA",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "marcotmguerra",
+    "repoName": "seo-br-skill",
+    "repoBranch": "main"
+  },
+  "hollandkevint/data-product-operator": {
+    "name": "hollandkevint/data-product-operator",
+    "description": "Decisions, not dashboards. Claude Code skills, loops and a Team Loop workspace for data leaders, data product operators, and their teams.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hollandkevint",
+    "repoName": "data-product-operator",
+    "repoBranch": "main"
+  },
+  "404Mayank/cachebeat": {
+    "name": "404Mayank/cachebeat",
+    "description": "A Claude Code mod that keeps your prompt cache warm while you're away.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "404Mayank",
+    "repoName": "cachebeat",
+    "repoBranch": "main"
+  },
+  "fahim-foysal/bd-income-tax-2026-27": {
+    "name": "fahim-foysal/bd-income-tax-2026-27",
+    "description": "Claude skill: Bangladesh individual income tax calculator and e-Return helper, tax year 2026-27 (NBR rules)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fahim-foysal",
+    "repoName": "bd-income-tax-2026-27",
+    "repoBranch": "main"
+  },
+  "cachly-dev/cachly-mcp": {
+    "name": "cachly-dev/cachly-mcp",
+    "description": "Explain it once. Every AI knows it. cachly keeps your project's rules, decisions and fixes for every AI tool, for individuals, teams and companies. EU-hosted.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cachly-dev",
+    "repoName": "cachly-mcp",
+    "repoBranch": "main"
+  },
+  "JasonColapietro/open-geo": {
+    "name": "JasonColapietro/open-geo",
+    "description": "Open GEO by Suede: 23 open-source agent skills for generative engine optimization (GEO), AI SEO, answer engine optimization (AEO) and technical SEO audits. Get cited by ChatGPT, Perplexity, Gemini and Google AI Overvi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JasonColapietro",
+    "repoName": "open-geo",
+    "repoBranch": "main"
+  },
+  "VScheglov/agent-duet": {
+    "name": "VScheglov/agent-duet",
+    "description": "Claude Code plugin: Codex or agy reviews, builds and audits alongside Claude. They settle each issue between themselves; you decide only what they cannot settle.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "VScheglov",
+    "repoName": "agent-duet",
+    "repoBranch": "main"
+  },
+  "rcsracing93/bambu-3mf-builder": {
+    "name": "rcsracing93/bambu-3mf-builder",
+    "description": "Claude skill that builds, changes and checks Bambu Studio project files (3MF): presets, colors, settings, pauses and calibration towers, with rules taken from the Bambu Studio source.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rcsracing93",
+    "repoName": "bambu-3mf-builder",
+    "repoBranch": "main"
+  },
+  "anapepitotuins71-boop/orbis-terrae": {
+    "name": "anapepitotuins71-boop/orbis-terrae",
+    "description": "Skill de IA para geolocalizar fotos: pistas, alternativas y comprobaciones. AI skill to geolocate photos. Claude, Codex, Gemini, ChatGPT, DeepSeek, Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "anapepitotuins71-boop",
+    "repoName": "orbis-terrae",
+    "repoBranch": "master"
+  },
+  "DavidSAkbulut/web-design-skills": {
+    "name": "DavidSAkbulut/web-design-skills",
+    "description": "Web Design Skills: a library of AI web design skills for Claude. Each teaches a complete visual style, with a live reference site, screenshots and copy-ready components.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DavidSAkbulut",
+    "repoName": "web-design-skills",
+    "repoBranch": "main"
+  },
+  "faizbenbenyapol/plugin-ai-final-boss": {
+    "name": "faizbenbenyapol/plugin-ai-final-boss",
+    "description": "Trust me bro, I'm the final boss.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "faizbenbenyapol",
+    "repoName": "plugin-ai-final-boss",
+    "repoBranch": "main"
+  },
+  "taskade/skills": {
+    "name": "taskade/skills",
+    "description": "Agent skills for Taskade: build AI apps, agents and automations from Claude Code, Grok Build (formerly Cursor) and Codex. Install with npx skills add taskade/skills. The hosted Taskade MCP server works on every plan,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "taskade",
+    "repoName": "skills",
+    "repoBranch": "main"
   }
 }

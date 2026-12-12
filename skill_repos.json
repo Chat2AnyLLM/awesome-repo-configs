@@ -63462,5 +63462,126 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "study8677/Readme.skill": {
+        "owner": "study8677",
+        "name": "Readme.skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "marcotmguerra/seo-br-skill": {
+        "owner": "marcotmguerra",
+        "name": "seo-br-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dvasyliev/claude-code-tip-calculator": {
+        "owner": "dvasyliev",
+        "name": "claude-code-tip-calculator",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "Abdulbosit1215/VibeStudio": {
+        "owner": "Abdulbosit1215",
+        "name": "VibeStudio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "hollandkevint/data-product-operator": {
+        "owner": "hollandkevint",
+        "name": "data-product-operator",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "drdavis/b2b-author-toolkit": {
+        "owner": "drdavis",
+        "name": "b2b-author-toolkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "fahim-foysal/bd-income-tax-2026-27": {
+        "owner": "fahim-foysal",
+        "name": "bd-income-tax-2026-27",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iret77/ai-film-production": {
+        "owner": "iret77",
+        "name": "ai-film-production",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "cachly-dev/cachly-mcp": {
+        "owner": "cachly-dev",
+        "name": "cachly-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gitRasheed/metis-skill": {
+        "owner": "gitRasheed",
+        "name": "metis-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "JasonColapietro/open-geo": {
+        "owner": "JasonColapietro",
+        "name": "open-geo",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "VScheglov/agent-duet": {
+        "owner": "VScheglov",
+        "name": "agent-duet",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "rcsracing93/bambu-3mf-builder": {
+        "owner": "rcsracing93",
+        "name": "bambu-3mf-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "anapepitotuins71-boop/orbis-terrae": {
+        "owner": "anapepitotuins71-boop",
+        "name": "orbis-terrae",
+        "branch": "master",
+        "enabled": true
+    },
+    "sown-oss/indie-app-skills": {
+        "owner": "sown-oss",
+        "name": "indie-app-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DavidSAkbulut/web-design-skills": {
+        "owner": "DavidSAkbulut",
+        "name": "web-design-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "faizbenbenyapol/plugin-ai-final-boss": {
+        "owner": "faizbenbenyapol",
+        "name": "plugin-ai-final-boss",
+        "branch": "main",
+        "enabled": true
+    },
+    "taskade/skills": {
+        "owner": "taskade",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
     }
 }
