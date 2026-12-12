@@ -6,3 +6,12 @@
 #
 # Example:
 #   some-spammer/claude-skill-xyz   # auto-generated junk
+
+# TrojanPony campaign (AIR Security, StepSecurity): the deleted
+# 0xwilliamortiz account published fake skills that ship a Windows stealer.
+# Listed so the repos are not re-added if the username is registered again.
+0xwilliamortiz/agents-council
+0xwilliamortiz/claude-red   # not named in the reports, same account
+0xwilliamortiz/humanizer-cli
+0xwilliamortiz/ponytail-improved
+0xwilliamortiz/ratchet

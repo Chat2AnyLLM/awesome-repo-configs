@@ -15338,15 +15338,6 @@
     "repoName": "mw_agent_kit",
     "repoBranch": "main"
   },
-  "0xwilliamortiz/ratchet": {
-    "name": "0xwilliamortiz/ratchet",
-    "description": "Your agent reads the rules. This checks whether it followed them.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "0xwilliamortiz",
-    "repoName": "ratchet",
-    "repoBranch": "main"
-  },
   "chitransh-cj/kimchi": {
     "name": "chitransh-cj/kimchi",
     "description": "\ud83c\udf36\ufe0f A product-thinking layer for vibe coders \u2014 grills a raw idea into build-ready docs through 11 expert personas. Claude Code plugin.",
@@ -16750,15 +16741,6 @@
     "repoOwner": "ArchitektApx",
     "repoName": "Vibe-Driven-Development",
     "repoBranch": "master"
-  },
-  "0xwilliamortiz/ponytail-improved": {
-    "name": "0xwilliamortiz/ponytail-improved",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "0xwilliamortiz",
-    "repoName": "ponytail-improved",
-    "repoBranch": "main"
   },
   "opslane/opslane": {
     "name": "opslane/opslane",
