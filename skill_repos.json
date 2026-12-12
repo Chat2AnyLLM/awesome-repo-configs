@@ -63334,5 +63334,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "FlicLabs/mcpmails-mcp": {
+        "owner": "FlicLabs",
+        "name": "mcpmails-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
