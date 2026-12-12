@@ -55865,5 +55865,14 @@
     "repoOwner": "VanitasCaesar1",
     "repoName": "cyber",
     "repoBranch": "main"
+  },
+  "skillwright-labs/claude-code-skills": {
+    "name": "skillwright",
+    "description": "218 free, MIT-licensed Claude Code skills (developer stacks, work, learning and everyday life), each fact-checked by a separate reviewer pass before release. Openly AI-written.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "skillwright-labs",
+    "repoName": "claude-code-skills",
+    "repoBranch": "main"
   }
 }
