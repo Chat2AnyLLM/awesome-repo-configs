@@ -63688,5 +63688,12 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "danilisk/trader-skills": {
+        "owner": "danilisk",
+        "name": "trader-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
