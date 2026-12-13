@@ -63583,5 +63583,12 @@
         "name": "skills",
         "branch": "main",
         "enabled": true
+    },
+    "twtdata/x-trends-history-skill": {
+        "owner": "twtdata",
+        "name": "x-trends-history-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
