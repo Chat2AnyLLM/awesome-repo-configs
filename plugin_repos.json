@@ -56081,5 +56081,14 @@
     "repoOwner": "walidboulanouar",
     "repoName": "marches-du-maroc-mcp",
     "repoBranch": "main"
+  },
+  "danilisk/trader-skills": {
+    "name": "danilisk/trader-skills",
+    "description": "Expected-move ranges, a one-page day plan and a 0DTE options pre-trade checklist with position sizing, for options and index traders. Works on numbers you give it; no market data, no signals.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "danilisk",
+    "repoName": "trader-skills",
+    "repoBranch": "master"
   }
 }
