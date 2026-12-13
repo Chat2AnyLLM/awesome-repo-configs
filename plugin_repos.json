@@ -55982,5 +55982,104 @@
     "repoOwner": "taskade",
     "repoName": "skills",
     "repoBranch": "main"
+  },
+  "CHSZLab/AgenticAlgorithmEngineering": {
+    "name": "CHSZLab/AgenticAlgorithmEngineering",
+    "description": "Agents that optimize code like an algorithm engineer: falsifiable hypotheses, benchmarks, verified patches, PDF report",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "CHSZLab",
+    "repoName": "AgenticAlgorithmEngineering",
+    "repoBranch": "main"
+  },
+  "LilMGenius/show-me-the-env": {
+    "name": "LilMGenius/show-me-the-env",
+    "description": "Save your coding-agent setup in a Git profile and restore it from a reviewed plan.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LilMGenius",
+    "repoName": "show-me-the-env",
+    "repoBranch": "main"
+  },
+  "cumalibilgic/cinematic-3d-video": {
+    "name": "cumalibilgic/cinematic-3d-video",
+    "description": "Claude skill for making 3D-animation-style videos with Three.js, headless Chrome and ffmpeg",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cumalibilgic",
+    "repoName": "cinematic-3d-video",
+    "repoBranch": "main"
+  },
+  "MilczekT1/Corral": {
+    "name": "MilczekT1/Corral",
+    "description": "ArchUnit rules that fail in the test loop your coding agent already runs, and tell it how to fix them",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MilczekT1",
+    "repoName": "Corral",
+    "repoBranch": "main"
+  },
+  "craicoverflow/herdr-spec-kit": {
+    "name": "craicoverflow/herdr-spec-kit",
+    "description": "Spec-driven development skills and a model-tiered task runner for agents in Herdr Core",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "craicoverflow",
+    "repoName": "herdr-spec-kit",
+    "repoBranch": "main"
+  },
+  "aberoham/contained-antigravity": {
+    "name": "aberoham/contained-antigravity",
+    "description": "Claude Code plugin that runs Google's Antigravity CLI (agy) in a container, never with --yolo on your workstation, for code review, planning, writing and rescue jobs. Safely unleash Neon with claude or codex",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aberoham",
+    "repoName": "contained-antigravity",
+    "repoBranch": "main"
+  },
+  "squidcode/staffengineer": {
+    "name": "squidcode/staffengineer",
+    "description": "Claude Code skills that set up a production stack the same way every time: 5 free skills (squidapp, squidops, squidhelp, squidup, squidupgrade). Full pack at staffengineer.dev.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "squidcode",
+    "repoName": "staffengineer",
+    "repoBranch": "main"
+  },
+  "zucchini-chat/shared-chrome-mcp": {
+    "name": "zucchini-chat/shared-chrome-mcp",
+    "description": "Shared Chrome for multiple agents: one always-on, logged-in Chrome over MCP, a window per agent and a wait until each page is ready. Claude Code plugin, and an MCP server for Codex, Cursor and Claude Desktop.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zucchini-chat",
+    "repoName": "shared-chrome-mcp",
+    "repoBranch": "master"
+  },
+  "freethedesk/b2c-seo-website-builder": {
+    "name": "freethedesk/b2c-seo-website-builder",
+    "description": "Input any website's URL or business idea and Claude Code builds an SEO and UX optimized website. The same business and facts, rebuilt cohesively using tested components. Every change is backed by a cited study.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "freethedesk",
+    "repoName": "b2c-seo-website-builder",
+    "repoBranch": "main"
+  },
+  "reddiana/AriadneNSD": {
+    "name": "reddiana/AriadneNSD",
+    "description": "Free, open-source editor for Nassi\u2013Shneiderman diagrams (NS diagrams) in the browser. Draw by structural editing \u2014 select blocks and wrap them. Files are .ns.svg: picture and source in one. Obsidian plugin and Claude...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "reddiana",
+    "repoName": "AriadneNSD",
+    "repoBranch": "main"
+  },
+  "walidboulanouar/marches-du-maroc-mcp": {
+    "name": "walidboulanouar/marches-du-maroc-mcp",
+    "description": "MCP server for Moroccan public procurement: tenders, buyers, winners and prices. Free, read only. Client configs and Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "walidboulanouar",
+    "repoName": "marches-du-maroc-mcp",
+    "repoBranch": "main"
   }
 }

@@ -8241,5 +8241,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "syahiidkamil/AI-Agent-Software-Engineer-Atlas": {
+    "owner": "syahiidkamil",
+    "name": "AI-Agent-Software-Engineer-Atlas",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "MilczekT1/Corral": {
+    "owner": "MilczekT1",
+    "name": "Corral",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "freethedesk/b2c-seo-website-builder": {
+    "owner": "freethedesk",
+    "name": "b2c-seo-website-builder",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

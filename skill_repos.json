@@ -63583,5 +63583,110 @@
         "name": "skills",
         "branch": "main",
         "enabled": true
+    },
+    "syahiidkamil/AI-Agent-Software-Engineer-Atlas": {
+        "owner": "syahiidkamil",
+        "name": "AI-Agent-Software-Engineer-Atlas",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "CHSZLab/AgenticAlgorithmEngineering": {
+        "owner": "CHSZLab",
+        "name": "AgenticAlgorithmEngineering",
+        "branch": "main",
+        "enabled": true
+    },
+    "LilMGenius/show-me-the-env": {
+        "owner": "LilMGenius",
+        "name": "show-me-the-env",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cumalibilgic/cinematic-3d-video": {
+        "owner": "cumalibilgic",
+        "name": "cinematic-3d-video",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "shinerio/SkillFlow": {
+        "owner": "shinerio",
+        "name": "SkillFlow",
+        "branch": "main",
+        "enabled": true
+    },
+    "genged/capshelf": {
+        "owner": "genged",
+        "name": "capshelf",
+        "branch": "main",
+        "enabled": true
+    },
+    "MilczekT1/Corral": {
+        "owner": "MilczekT1",
+        "name": "Corral",
+        "branch": "main",
+        "enabled": true
+    },
+    "craicoverflow/herdr-spec-kit": {
+        "owner": "craicoverflow",
+        "name": "herdr-spec-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "aberoham/contained-antigravity": {
+        "owner": "aberoham",
+        "name": "contained-antigravity",
+        "branch": "main",
+        "enabled": true
+    },
+    "fatih-inci/tabcrew": {
+        "owner": "fatih-inci",
+        "name": "tabcrew",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "squidcode/staffengineer": {
+        "owner": "squidcode",
+        "name": "staffengineer",
+        "branch": "main",
+        "enabled": true
+    },
+    "zucchini-chat/shared-chrome-mcp": {
+        "owner": "zucchini-chat",
+        "name": "shared-chrome-mcp",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jenny-gecglr/google-flow-video-image-generator": {
+        "owner": "jenny-gecglr",
+        "name": "google-flow-video-image-generator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "reddiana/AriadneNSD": {
+        "owner": "reddiana",
+        "name": "AriadneNSD",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "walidboulanouar/marches-du-maroc-mcp": {
+        "owner": "walidboulanouar",
+        "name": "marches-du-maroc-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "jenny-gecglr/code-video-scene-tool-picker": {
+        "owner": "jenny-gecglr",
+        "name": "code-video-scene-tool-picker",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
