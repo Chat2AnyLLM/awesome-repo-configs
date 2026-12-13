@@ -1,4 +1,13 @@
 {
+  "nortiqtools/claude-skills": {
+    "name": "nortiqtools/claude-skills",
+    "description": "Free MIT skill for Claude Code that turns a long npm, pip or cargo outdated list into an ordered upgrade plan, upgrading one step at a time and verifying after each step.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nortiqtools",
+    "repoName": "claude-skills",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
