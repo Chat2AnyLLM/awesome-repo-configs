@@ -8262,5 +8262,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "parkjui92/socsci-paper-kit": {
+    "owner": "parkjui92",
+    "name": "socsci-paper-kit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Ghenwy/M.A.I.S": {
+    "owner": "Ghenwy",
+    "name": "M.A.I.S",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

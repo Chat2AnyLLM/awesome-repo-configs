@@ -63688,5 +63688,117 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "doorlessai/stickman-video-director": {
+        "owner": "doorlessai",
+        "name": "stickman-video-director",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rsmdt/the-startup": {
+        "owner": "rsmdt",
+        "name": "the-startup",
+        "branch": "main",
+        "enabled": true
+    },
+    "flaviomartil/herdr-jev": {
+        "owner": "flaviomartil",
+        "name": "herdr-jev",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mhiqrambg/frascati-informatics-research": {
+        "owner": "mhiqrambg",
+        "name": "frascati-informatics-research",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nk-batman21/afar": {
+        "owner": "nk-batman21",
+        "name": "afar",
+        "branch": "main",
+        "enabled": true
+    },
+    "indie-dev-kevin/skills": {
+        "owner": "indie-dev-kevin",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "mikaevnikita/golden-harness": {
+        "owner": "mikaevnikita",
+        "name": "golden-harness",
+        "branch": "main",
+        "enabled": true
+    },
+    "parkjui92/socsci-paper-kit": {
+        "owner": "parkjui92",
+        "name": "socsci-paper-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "seranking-planable/smm-skills": {
+        "owner": "seranking-planable",
+        "name": "smm-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "crruton/MAN": {
+        "owner": "crruton",
+        "name": "MAN",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "robinyoon-dev/chinese-proofread": {
+        "owner": "robinyoon-dev",
+        "name": "chinese-proofread",
+        "branch": "main",
+        "enabled": true
+    },
+    "kiemtn-98/cc-ai-stack": {
+        "owner": "kiemtn-98",
+        "name": "cc-ai-stack",
+        "branch": "main",
+        "enabled": true
+    },
+    "restdigital/clearmind": {
+        "owner": "restdigital",
+        "name": "clearmind",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dapih/visualkan": {
+        "owner": "dapih",
+        "name": "visualkan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "fqix/claude-skills": {
+        "owner": "fqix",
+        "name": "claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ghenwy/M.A.I.S": {
+        "owner": "Ghenwy",
+        "name": "M.A.I.S",
+        "branch": "master",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "humbleteam/design-qa": {
+        "owner": "humbleteam",
+        "name": "design-qa",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }

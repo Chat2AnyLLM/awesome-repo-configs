@@ -56081,5 +56081,104 @@
     "repoOwner": "walidboulanouar",
     "repoName": "marches-du-maroc-mcp",
     "repoBranch": "main"
+  },
+  "rsmdt/the-startup": {
+    "name": "rsmdt/the-startup",
+    "description": "The Agentic Startup - A collection of Claude Code commands, skills, and agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rsmdt",
+    "repoName": "the-startup",
+    "repoBranch": "main"
+  },
+  "flaviomartil/herdr-jev": {
+    "name": "flaviomartil/herdr-jev",
+    "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "flaviomartil",
+    "repoName": "herdr-jev",
+    "repoBranch": "main"
+  },
+  "nk-batman21/afar": {
+    "name": "nk-batman21/afar",
+    "description": "Control Claude Code from your phone and let Claude use your own signed-in Chrome. Open source plugin: approve commands, watch sessions live and start new ones from anywhere. End-to-end encrypted, no extra Claude login.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nk-batman21",
+    "repoName": "afar",
+    "repoBranch": "main"
+  },
+  "mikaevnikita/golden-harness": {
+    "name": "mikaevnikita/golden-harness",
+    "description": "The best practices of AI coding, mixed into one workflow for Claude Code. Karpathy's principles, Matt Pocock's skills, superpowers' discipline, OpenSpec specs and Trail of Bits security audits, held together by gates...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mikaevnikita",
+    "repoName": "golden-harness",
+    "repoBranch": "main"
+  },
+  "parkjui92/socsci-paper-kit": {
+    "name": "parkjui92/socsci-paper-kit",
+    "description": "\uc0ac\ud68c\uacfc\ud559 \ub17c\ubb38\uc758 \uc5f0\uad6c \uc124\uacc4\u00b7\uc778\uc6a9 \uadfc\uac70\u00b7\ubd84\uc11d \uacb0\uacfc\ub97c \uc810\uac80\ud558\uace0 \uc2ec\uc0ac\uc758\uacac\ubcc4 \uc218\uc815 \ub0b4\uc5ed\uacfc \ub2f5\ubcc0\uc11c\ub97c \ub300\uc870\ud569\ub2c8\ub2e4. | Research design, citation checks & peer review",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "parkjui92",
+    "repoName": "socsci-paper-kit",
+    "repoBranch": "main"
+  },
+  "seranking-planable/smm-skills": {
+    "name": "seranking-planable/smm-skills",
+    "description": "Claude SMM Skills \u2014 production Claude Agent Skills for the Planable MCP server. Draft post batches, pending approvals roundup, monthly performance summary, content calendar audit, cross-client metrics overview, and co...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "seranking-planable",
+    "repoName": "smm-skills",
+    "repoBranch": "main"
+  },
+  "crruton/MAN": {
+    "name": "crruton/MAN",
+    "description": "MAN - My Anti-Neuroslop: a skill that finds and rewrites Russian AI slop",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "crruton",
+    "repoName": "MAN",
+    "repoBranch": "main"
+  },
+  "robinyoon-dev/chinese-proofread": {
+    "name": "robinyoon-dev/chinese-proofread",
+    "description": "Claude Code plugin that proofreads Chinese prompts before acting on them \u00b7 \uc911\uad6d\uc5b4\ub85c \uc4f4 \uc694\uccad\uc744 \uba3c\uc800 \uad50\uc815\ud55c \ub4a4 \uc218\ud589\ud558\ub294 Claude Code \ud50c\ub7ec\uadf8\uc778\uc785\ub2c8\ub2e4",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "robinyoon-dev",
+    "repoName": "chinese-proofread",
+    "repoBranch": "main"
+  },
+  "kiemtn-98/cc-ai-stack": {
+    "name": "kiemtn-98/cc-ai-stack",
+    "description": "Skills, workflows and sub-agents for running software projects with AI coding agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kiemtn-98",
+    "repoName": "cc-ai-stack",
+    "repoBranch": "main"
+  },
+  "restdigital/clearmind": {
+    "name": "restdigital/clearmind",
+    "description": "Talk to your agent by voice. Every request and correction is tracked.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "restdigital",
+    "repoName": "clearmind",
+    "repoBranch": "main"
+  },
+  "dapih/visualkan": {
+    "name": "dapih/visualkan",
+    "description": "AI agent skills for generating visual explanations through diagrams, infographics, whiteboards, and UI mockups.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dapih",
+    "repoName": "visualkan",
+    "repoBranch": "main"
   }
 }
