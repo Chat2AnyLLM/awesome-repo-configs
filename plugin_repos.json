@@ -1,4 +1,13 @@
 {
+  "FlicLabs/mcpmails-mcp": {
+    "name": "mcpmails",
+    "description": "Remote Streamable HTTP MCP server & 3 Agent Skills (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator) for sending real physical USPS mail and managed email",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FlicLabs",
+    "repoName": "mcpmails-mcp",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
