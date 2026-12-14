@@ -1,4 +1,11 @@
 {
+    "healthvietnam/healthvietnam.com": {
+        "owner": "healthvietnam",
+        "name": "healthvietnam.com",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",

@@ -1,4 +1,13 @@
 {
+  "healthvietnam/healthvietnam.com": {
+    "name": "health-vietnam",
+    "description": "5 clinical & nutrition SKILL.md skills, zero-auth Remote MCP (https://healthvietnam.com/mcp), 16 WHO Asia-Pacific calculators, and 15-language health directory. CC-BY-4.0.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "healthvietnam",
+    "repoName": "healthvietnam.com",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
