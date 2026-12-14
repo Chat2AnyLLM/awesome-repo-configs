@@ -1,4 +1,13 @@
 {
+  "huytieu/COG-second-brain": {
+    "name": "cog-second-brain",
+    "description": "Obsidian second brain run from Claude Code: 49 skills and 10 agents for braindumps, daily briefs, meeting notes, a people CRM and an opt-in closed-loop verification harness, stored as Markdown in Git. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "huytieu",
+    "repoName": "COG-second-brain",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
