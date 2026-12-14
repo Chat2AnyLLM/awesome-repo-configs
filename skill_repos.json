@@ -1,4 +1,11 @@
 {
+    "danielsinewe/indiecrm-claude": {
+        "owner": "danielsinewe",
+        "name": "indiecrm-claude",
+        "branch": "main",
+        "skillsPath": "plugins/indiecrm/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
