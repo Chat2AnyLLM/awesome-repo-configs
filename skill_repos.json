@@ -1,4 +1,11 @@
 {
+    "SeoByAgents/seobyagents": {
+        "owner": "SeoByAgents",
+        "name": "seobyagents",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
