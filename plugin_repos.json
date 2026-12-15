@@ -8,6 +8,15 @@
     "repoName": "pipeyield-review",
     "repoBranch": "main"
   },
+  "nymphar-ai/lead-scorer-plugin": {
+    "name": "nymphar-ai/lead-scorer-plugin",
+    "description": "Connects Claude Code to Lead Scorer over OAuth for market monitoring, approved LinkedIn scheduling, prospect scoring, and sales opportunity tracking.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nymphar-ai",
+    "repoName": "lead-scorer-plugin",
+    "repoBranch": "main"
+  },
   "aistudio12/socialmediascraper-skills": {
     "name": "socialmediascraper-skills",
     "description": "20 MIT instruction workflows for cited public social research. Free installation; live data requires customer OAuth/API keys and prepaid API balance.",

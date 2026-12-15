@@ -1,4 +1,11 @@
 {
+    "nymphar-ai/lead-scorer-plugin": {
+        "owner": "nymphar-ai",
+        "name": "lead-scorer-plugin",
+        "branch": "main",
+        "skillsPath": "plugins/lead-scorer-outreach/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
