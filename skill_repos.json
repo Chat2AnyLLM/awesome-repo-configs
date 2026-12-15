@@ -63918,5 +63918,12 @@
         "name": "claude-skills",
         "branch": "main",
         "enabled": true
+    },
+    "edaubert42/claudius-aurelius": {
+        "owner": "edaubert42",
+        "name": "claudius-aurelius",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

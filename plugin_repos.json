@@ -56297,5 +56297,14 @@
     "repoOwner": "FearlessCookiee",
     "repoName": "claude-skills",
     "repoBranch": "main"
+  },
+  "edaubert42/claudius-aurelius": {
+    "name": "claudius-aurelius",
+    "description": "Stoic discipline for Claude Code: say less, prove more, stay humble, own your mistakes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "edaubert42",
+    "repoName": "claudius-aurelius",
+    "repoBranch": "main"
   }
 }
