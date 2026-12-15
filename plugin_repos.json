@@ -1,4 +1,13 @@
 {
+  "SeoByAgents/seobyagents": {
+    "name": "seobyagents",
+    "description": "SEO workflows for Search Console, keywords, AI visibility, listicles and rank reviews using the hosted SeoByAgents MCP. Paid calls use the account balance; purchases require approval.",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "SeoByAgents",
+    "repoName": "seobyagents",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
