@@ -63918,5 +63918,12 @@
         "name": "claude-skills",
         "branch": "main",
         "enabled": true
+    },
+    "aniketatgithub/oncall-skills": {
+        "owner": "aniketatgithub",
+        "name": "oncall-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

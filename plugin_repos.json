@@ -56297,5 +56297,14 @@
     "repoOwner": "FearlessCookiee",
     "repoName": "claude-skills",
     "repoBranch": "main"
+  },
+  "aniketatgithub/oncall-skills": {
+    "name": "aniketatgithub/oncall-skills",
+    "description": "SRE and on-call skills for coding agents: change-safety gate, alert triage, rollback call, postmortem lint, each with a deterministic executable check, plus the ONCALL.md convention.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aniketatgithub",
+    "repoName": "oncall-skills",
+    "repoBranch": "main"
   }
 }
