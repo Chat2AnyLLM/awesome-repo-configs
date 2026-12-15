@@ -1,4 +1,13 @@
 {
+  "Piped-Creations/agent-dimensions": {
+    "name": "agent-dimensions",
+    "description": "Agent Dimensions shows every Claude Code session and subagent as a character on a live map: which one is waiting on you, what each is doing, failing tests and context running low. 12 dimensions to switch between.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Piped-Creations",
+    "repoName": "agent-dimensions",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
