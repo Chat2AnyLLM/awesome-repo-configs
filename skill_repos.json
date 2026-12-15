@@ -63800,5 +63800,123 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "tractorjuice/arc-kit": {
+        "owner": "tractorjuice",
+        "name": "arc-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "shiplaunchpad/launchpad": {
+        "owner": "shiplaunchpad",
+        "name": "launchpad",
+        "branch": "main",
+        "enabled": true
+    },
+    "ashmitmittal/photo-atlas-skill": {
+        "owner": "ashmitmittal",
+        "name": "photo-atlas-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "OpenWave-AppWave/AQUA": {
+        "owner": "OpenWave-AppWave",
+        "name": "AQUA",
+        "branch": "main",
+        "enabled": true
+    },
+    "Magistairs/The-Game-Making-Agent-Audio": {
+        "owner": "Magistairs",
+        "name": "The-Game-Making-Agent-Audio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "trmquang93/master-agent": {
+        "owner": "trmquang93",
+        "name": "master-agent",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "IBIT-SL/ibit-sl-devpack": {
+        "owner": "IBIT-SL",
+        "name": "ibit-sl-devpack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "hirowyh/settle": {
+        "owner": "hirowyh",
+        "name": "settle",
+        "branch": "main",
+        "enabled": true
+    },
+    "boqo-ai/boqo-mcp": {
+        "owner": "boqo-ai",
+        "name": "boqo-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "YK3D/iDevBench": {
+        "owner": "YK3D",
+        "name": "iDevBench",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "yuzhang-zhong/minecraft-style-video": {
+        "owner": "yuzhang-zhong",
+        "name": "minecraft-style-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pdemagny/logistics": {
+        "owner": "pdemagny",
+        "name": "logistics",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "JadElayan/warroom-ai": {
+        "owner": "JadElayan",
+        "name": "warroom-ai",
+        "branch": "main",
+        "enabled": true
+    },
+    "fastestrank/fastestrank": {
+        "owner": "fastestrank",
+        "name": "fastestrank",
+        "branch": "main",
+        "enabled": true
+    },
+    "pdemagny/clig-audit": {
+        "owner": "pdemagny",
+        "name": "clig-audit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "rfc1180/englessias": {
+        "owner": "rfc1180",
+        "name": "englessias",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jevony1016/ferryman": {
+        "owner": "jevony1016",
+        "name": "ferryman",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "FearlessCookiee/claude-skills": {
+        "owner": "FearlessCookiee",
+        "name": "claude-skills",
+        "branch": "main",
+        "enabled": true
     }
 }

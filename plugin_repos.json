@@ -56180,5 +56180,122 @@
     "repoOwner": "dapih",
     "repoName": "visualkan",
     "repoBranch": "main"
+  },
+  "tractorjuice/arc-kit": {
+    "name": "tractorjuice/arc-kit",
+    "description": "Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design reviews.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tractorjuice",
+    "repoName": "arc-kit",
+    "repoBranch": "main"
+  },
+  "shiplaunchpad/launchpad": {
+    "name": "shiplaunchpad/launchpad",
+    "description": "Tell Claude your idea and launchpad gets it live: hosting, payments, analytics and app testing, set up properly on free tiers. It costs $49 once for unlimited apps.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shiplaunchpad",
+    "repoName": "launchpad",
+    "repoBranch": "main"
+  },
+  "OpenWave-AppWave/AQUA": {
+    "name": "OpenWave-AppWave/AQUA",
+    "description": "Claude Code plugin that takes a project from an idea, or an existing codebase, to shipped, tested and security-reviewed features. Built on GitHub Spec Kit, Ponytail and security skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "OpenWave-AppWave",
+    "repoName": "AQUA",
+    "repoBranch": "main"
+  },
+  "Magistairs/The-Game-Making-Agent-Audio": {
+    "name": "Magistairs/The-Game-Making-Agent-Audio",
+    "description": "A Claude Code plugin that makes the audio of a game: sound effects and music loops, written into your project as ready-to-use OGG files.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Magistairs",
+    "repoName": "The-Game-Making-Agent-Audio",
+    "repoBranch": "main"
+  },
+  "IBIT-SL/ibit-sl-devpack": {
+    "name": "IBIT-SL/ibit-sl-devpack",
+    "description": "One install for developers: a task router, the IBIT SL handmade UI design system, a Cloudflare security test and helper skills, plus 56 more skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "IBIT-SL",
+    "repoName": "ibit-sl-devpack",
+    "repoBranch": "main"
+  },
+  "hirowyh/settle": {
+    "name": "hirowyh/settle",
+    "description": "Describe a piece of interface in plain words, and your coding agent builds it with motion that settles, in a look of its own.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hirowyh",
+    "repoName": "settle",
+    "repoBranch": "main"
+  },
+  "boqo-ai/boqo-mcp": {
+    "name": "boqo-ai/boqo-mcp",
+    "description": "boqo, the autonomous AI agent for social media, over MCP for any agent harness: Claude, Claude Code, ChatGPT, Cursor, VS Code, Codex, Gemini CLI. Find videos, make captioned vertical clips, schedule and auto-post to T...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "boqo-ai",
+    "repoName": "boqo-mcp",
+    "repoBranch": "main"
+  },
+  "YK3D/iDevBench": {
+    "name": "YK3D/iDevBench",
+    "description": "Free Windows app to set your iPhone\u2019s GPS location over USB. Teleport, drive realistic road routes, replay GPX files, no jailbreak.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "YK3D",
+    "repoName": "iDevBench",
+    "repoBranch": "main"
+  },
+  "yuzhang-zhong/minecraft-style-video": {
+    "name": "yuzhang-zhong/minecraft-style-video",
+    "description": "Make Minecraft-style voxel shorts with consistent characters, mobs and blocks. Agent Skill with free local 3D rendering, 9:16 storyboards and video model prompts. \u6211\u7684\u4e16\u754c\u98ce\u683c\u77ed\u89c6\u9891\u5236\u4f5c\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yuzhang-zhong",
+    "repoName": "minecraft-style-video",
+    "repoBranch": "main"
+  },
+  "pdemagny/logistics": {
+    "name": "pdemagny/logistics",
+    "description": "A Claude Code workflow from idea to merge-ready PR on autopilot: an AI engineering team in your terminal, with spec-driven planning, right-sized models and smart gates that only stop you when it matters.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pdemagny",
+    "repoName": "logistics",
+    "repoBranch": "main"
+  },
+  "JadElayan/warroom-ai": {
+    "name": "JadElayan/warroom-ai",
+    "description": "One brain for the whole team. A Claude Code plugin that shares decisions, owners and blockers between teammates' AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JadElayan",
+    "repoName": "warroom-ai",
+    "repoBranch": "main"
+  },
+  "fastestrank/fastestrank": {
+    "name": "fastestrank/fastestrank",
+    "description": "SEO MCP server and Claude Code plugin with live site audits, keyword data, backlinks, and curated agent skills for Cursor and Codex.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fastestrank",
+    "repoName": "fastestrank",
+    "repoBranch": "main"
+  },
+  "FearlessCookiee/claude-skills": {
+    "name": "FearlessCookiee/claude-skills",
+    "description": "Claude skills for solo founders: project hub, supervisor, idea analyst, freeing Google Photos storage, and Google + Yandex sign-in for websites.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FearlessCookiee",
+    "repoName": "claude-skills",
+    "repoBranch": "main"
   }
 }
