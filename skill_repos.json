@@ -1,4 +1,11 @@
 {
+    "FlicLabs/mcpmails-mcp": {
+        "owner": "FlicLabs",
+        "name": "mcpmails-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
