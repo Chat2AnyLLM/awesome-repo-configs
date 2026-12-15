@@ -1,4 +1,13 @@
 {
+  "AISoltani/humanizer-omni": {
+    "name": "humanizer-omni",
+    "description": "Rewrites AI-sounding text so it reads like a person wrote it, without changing names, numbers or citations. Detects genre and 13 languages. Local MCP server and CLI included. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AISoltani",
+    "repoName": "humanizer-omni",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",

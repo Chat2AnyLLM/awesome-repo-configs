@@ -1,4 +1,10 @@
 {
+    "AISoltani/humanizer-omni": {
+        "owner": "AISoltani",
+        "name": "humanizer-omni",
+        "branch": "main",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
