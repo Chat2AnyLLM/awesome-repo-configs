@@ -1874,6 +1874,15 @@
     "repoName": "ClaudeForge",
     "repoBranch": "dev"
   },
+  "modjolt/modjolt": {
+    "name": "modjolt/modjolt",
+    "description": "Claude Code plugin that saves changes to open-source apps as version-pinned mods with behavior checks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "modjolt",
+    "repoName": "modjolt",
+    "repoBranch": "main"
+  },
   "modu-ai/cowork-plugins": {
     "name": "modu-ai/cowork-plugins",
     "description": "\ubaa8\ub450\uc758 AI (MoAI) \u2014 Claude Cowork & Claude Code \ud55c\uad6d \uc2e4\ubb34 \ub3c4\uba54\uc778 AI \ud558\ub124\uc2a4\u00b7\ud50c\ub7ec\uadf8\uc778 \ub9c8\ucf13\ud50c\ub808\uc774\uc2a4. \uc0ac\uc5c5\uacc4\ud68d\uc11c\u00b7\uc138\ubb34\u00b7\ubc95\ub960\u00b7HR\u00b7\ub9c8\ucf00\ud305\u00b7\ucee4\uba38\uc2a4\u00b7BI\u00b7\ucf58\ud150\uce20 \ub3c4\uba54\uc778 \uc2a4\ud0ac\u00b7\uc5d0\uc774\uc804\ud2b8\u00b7\uc6cc\ud06c\ud50c\ub85c\uc6b0. Korean B2B + office docs (HWPX/DOCX/XLSX/PPTX/PDF) + AI media (image/video/voice). AI-slop \uac80\uc218...",
