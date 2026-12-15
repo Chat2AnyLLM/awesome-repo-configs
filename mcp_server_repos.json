@@ -742,5 +742,12 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "humanpen/humanpen-mcp": {
+    "owner": "humanpen",
+    "name": "humanpen-mcp",
+    "branch": "master",
+    "enabled": true,
+    "note": "Local stdio MCP (npx -y humanpen-mcp) for document-level rewriting of .docx/.pptx ? whole file, selected passages, or Turnitin/iThenticate-flagged text. Requires HUMANPEN_API_KEY; credit-based cloud service at https://humanpen.net."
   }
 }
