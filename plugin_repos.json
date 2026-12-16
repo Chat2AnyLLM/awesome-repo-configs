@@ -1,4 +1,13 @@
 {
+  "jangsejong/tistory-mcp": {
+    "name": "tistory-mcp",
+    "description": "Unofficial MCP server for Tistory (a Korean blog platform) packaged as a Claude Code plugin: publish posts as private by default, edit them, upload images and save drafts. Runs uvx tistory-mcp.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jangsejong",
+    "repoName": "tistory-mcp",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
