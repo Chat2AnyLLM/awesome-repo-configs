@@ -1,4 +1,11 @@
 {
+    "keyvwin/skills": {
+        "owner": "keyvwin",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true,
+        "skillsPath": "skills"
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
