@@ -63918,5 +63918,116 @@
         "name": "claude-skills",
         "branch": "main",
         "enabled": true
+    },
+    "KnowifyLab/Understand-Anything": {
+        "owner": "KnowifyLab",
+        "name": "Understand-Anything",
+        "branch": "main",
+        "enabled": true
+    },
+    "IgorGanapolsky/ThumbGate": {
+        "owner": "IgorGanapolsky",
+        "name": "ThumbGate",
+        "branch": "main",
+        "enabled": true
+    },
+    "PassTunnel/passtunnel": {
+        "owner": "PassTunnel",
+        "name": "passtunnel",
+        "branch": "dev",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "williamvoor/claude-crew": {
+        "owner": "williamvoor",
+        "name": "claude-crew",
+        "branch": "main",
+        "enabled": true
+    },
+    "vaneform/vaneform-mcp": {
+        "owner": "vaneform",
+        "name": "vaneform-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ventusff/cli-model-guard": {
+        "owner": "ventusff",
+        "name": "cli-model-guard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "miit-daga/claude-code-quality": {
+        "owner": "miit-daga",
+        "name": "claude-code-quality",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "why20261/douyin-account-teardown": {
+        "owner": "why20261",
+        "name": "douyin-account-teardown",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "sethkor/labgate": {
+        "owner": "sethkor",
+        "name": "labgate",
+        "branch": "main",
+        "enabled": true
+    },
+    "alvarobatelli/voice-recap": {
+        "owner": "alvarobatelli",
+        "name": "voice-recap",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "guaikei/douyin-audience": {
+        "owner": "guaikei",
+        "name": "douyin-audience",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "huytieu/decision-model-leaderboard": {
+        "owner": "huytieu",
+        "name": "decision-model-leaderboard",
+        "branch": "main",
+        "enabled": true
+    },
+    "Howlks/specialist-gerenciador": {
+        "owner": "Howlks",
+        "name": "specialist-gerenciador",
+        "branch": "v3",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Orbtile/orbtile-plugins": {
+        "owner": "Orbtile",
+        "name": "orbtile-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "jolordpro/mastertools": {
+        "owner": "jolordpro",
+        "name": "mastertools",
+        "branch": "main",
+        "enabled": true
+    },
+    "Krosebrook/loxihart-skills": {
+        "owner": "Krosebrook",
+        "name": "loxihart-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "nicolavalenti/xqc-hivemind-project": {
+        "owner": "nicolavalenti",
+        "name": "xqc-hivemind-project",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
     }
 }

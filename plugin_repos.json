@@ -56297,5 +56297,104 @@
     "repoOwner": "FearlessCookiee",
     "repoName": "claude-skills",
     "repoBranch": "main"
+  },
+  "KnowifyLab/Understand-Anything": {
+    "name": "KnowifyLab/Understand-Anything",
+    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "KnowifyLab",
+    "repoName": "Understand-Anything",
+    "repoBranch": "main"
+  },
+  "IgorGanapolsky/ThumbGate": {
+    "name": "IgorGanapolsky/ThumbGate",
+    "description": "ThumbGate Pre-Action Checks, the guardrail and learning layer for Claude Code, deny catastrophic commands and secret leaks by default.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "IgorGanapolsky",
+    "repoName": "ThumbGate",
+    "repoBranch": "main"
+  },
+  "williamvoor/claude-crew": {
+    "name": "williamvoor/claude-crew",
+    "description": "Claude Code plugin: crew multi-agent pipeline plus grilling and domain-modeling skills",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "williamvoor",
+    "repoName": "claude-crew",
+    "repoBranch": "main"
+  },
+  "ventusff/cli-model-guard": {
+    "name": "ventusff/cli-model-guard",
+    "description": "\ud83d\udea8 Model Guard for Claude Code and Codex CLI \u2014 statusline that catches silent model downgrades, hooks that undo them, and a native Codex build that shows where each request was routed",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ventusff",
+    "repoName": "cli-model-guard",
+    "repoBranch": "main"
+  },
+  "miit-daga/claude-code-quality": {
+    "name": "miit-daga/claude-code-quality",
+    "description": "Claude Code skill/plugin: strict, machine-checked quality gates for agent-written code from day one (complexity, coverage, CRAP, mutation testing, dead code, no any). Python, TS, Go, JVM, .NET, Ruby, PHP, Rust.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "miit-daga",
+    "repoName": "claude-code-quality",
+    "repoBranch": "main"
+  },
+  "alvarobatelli/voice-recap": {
+    "name": "alvarobatelli/voice-recap",
+    "description": "Your coding agent tells you out loud when the job is done. Go grab a coffee. Plugin for Claude Code, skill for Codex and Gemini CLI. Free voice by default, or Kokoro: a free natural voice that runs offline on your com...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alvarobatelli",
+    "repoName": "voice-recap",
+    "repoBranch": "main"
+  },
+  "huytieu/decision-model-leaderboard": {
+    "name": "huytieu/decision-model-leaderboard",
+    "description": "The decision-model list to give your coding agent: which model to call for each classify, route, gate, score or moderate job. Live benchmarks, 2,000+ projects, MCP server, Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "huytieu",
+    "repoName": "decision-model-leaderboard",
+    "repoBranch": "main"
+  },
+  "Howlks/specialist-gerenciador": {
+    "name": "Howlks/specialist-gerenciador",
+    "description": "Package manager for AI coding agents: install, update and manage skills, plugins, MCP servers and mods for Claude Code, Cursor and Codex \u00b7 Gerenciador de pacotes para agentes de IA",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Howlks",
+    "repoName": "specialist-gerenciador",
+    "repoBranch": "v3"
+  },
+  "Orbtile/orbtile-plugins": {
+    "name": "Orbtile/orbtile-plugins",
+    "description": "Starter plugins that help you set up Orbtile for your coding agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Orbtile",
+    "repoName": "orbtile-plugins",
+    "repoBranch": "main"
+  },
+  "jolordpro/mastertools": {
+    "name": "jolordpro/mastertools",
+    "description": "Master Tools is a free set of Claude Code plugins for creative work: a core of working rules, plus modules for After Effects, Cinema 4D and Redshift, motion, design, writing and more. MIT license.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jolordpro",
+    "repoName": "mastertools",
+    "repoBranch": "main"
+  },
+  "Krosebrook/loxihart-skills": {
+    "name": "Krosebrook/loxihart-skills",
+    "description": "Loxihart Toolchest (Skill Foundry): Claude Code plugin marketplace housing 98 Loxihart ops, engineering, design, and business skills",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Krosebrook",
+    "repoName": "loxihart-skills",
+    "repoBranch": "main"
   }
 }

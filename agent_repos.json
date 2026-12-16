@@ -8276,5 +8276,19 @@
     "branch": "master",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "IgorGanapolsky/ThumbGate": {
+    "owner": "IgorGanapolsky",
+    "name": "ThumbGate",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "nicolavalenti/xqc-hivemind-project": {
+    "owner": "nicolavalenti",
+    "name": "xqc-hivemind-project",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
