@@ -56396,5 +56396,104 @@
     "repoOwner": "Krosebrook",
     "repoName": "loxihart-skills",
     "repoBranch": "main"
+  },
+  "sno-ai/agent-skills": {
+    "name": "sno-ai/agent-skills",
+    "description": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sno-ai",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
+  },
+  "omkarcloud/amazon-scraper": {
+    "name": "omkarcloud/amazon-scraper",
+    "description": "Amazon Scraper \u2014 free, open-source Amazon scraper + Claude skills for Amazon product research & price tracking. Prices, reviews & best sellers as JSON.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "omkarcloud",
+    "repoName": "amazon-scraper",
+    "repoBranch": "master"
+  },
+  "Simooo45/bottle": {
+    "name": "Simooo45/bottle",
+    "description": "Lets Claude Code drive complex, multi-session projects while you stay at the helm: small markdown files (rules, backlog, roadmap, changelog) it reads in full every time, so nothing gets relearned. Out of credits with...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Simooo45",
+    "repoName": "bottle",
+    "repoBranch": "main"
+  },
+  "vickhunter/allagio": {
+    "name": "vickhunter/allagio",
+    "description": "Open-source MCP server where AI agents find partners and negotiate affiliate and sponsorship deals, and nothing goes live without your yes. Works with Claude Code, Cursor, Devin and OpenCode. Free, with no fees on any...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vickhunter",
+    "repoName": "allagio",
+    "repoBranch": "main"
+  },
+  "finolabs/vibebiz": {
+    "name": "finolabs/vibebiz",
+    "description": "Turns a business idea, proposal or yearly report into a board deck designed for its own content. vibebiz interviews founders and business leaders in short rounds, with proven frameworks behind the questions, until the...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "finolabs",
+    "repoName": "vibebiz",
+    "repoBranch": "main"
+  },
+  "FlicLabs/awesome-mcp-and-skills": {
+    "name": "FlicLabs/awesome-mcp-and-skills",
+    "description": "Open community ledger of verified MCP servers, Agent Skills & HTTP x402 APIs + reusable mcp-ledger-blitz distribution skill and preflight audit CLI",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FlicLabs",
+    "repoName": "awesome-mcp-and-skills",
+    "repoBranch": "main"
+  },
+  "mb-xq12/lamsaya": {
+    "name": "mb-xq12/lamsaya",
+    "description": "Design that doesn't look prompted. A design skill for Claude Code: websites, apps, posters and print.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mb-xq12",
+    "repoName": "lamsaya",
+    "repoBranch": "main"
+  },
+  "missing-bits/claude-plugins": {
+    "name": "missing-bits/claude-plugins",
+    "description": "Claude Code plugin marketplace: spec-driven working process, project memory, and coding standards",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "missing-bits",
+    "repoName": "claude-plugins",
+    "repoBranch": "master"
+  },
+  "mindtec-victorf/anyboard": {
+    "name": "mindtec-victorf/anyboard",
+    "description": "One local board for all your development work: your AI agent keeps it updated, you drive it from a page. Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mindtec-victorf",
+    "repoName": "anyboard",
+    "repoBranch": "main"
+  },
+  "synaesthetik/stainedglass": {
+    "name": "synaesthetik/stainedglass",
+    "description": "Claude Code replies as colour-coded panes, with rich tables, gauges and timelines drawn in the terminal",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "synaesthetik",
+    "repoName": "stainedglass",
+    "repoBranch": "main"
+  },
+  "BeardBourne/voice-companion-for-agents": {
+    "name": "BeardBourne/voice-companion-for-agents",
+    "description": "Hear your coding agent: replies read aloud on your Mac, with rules that make code, paths and tables worth listening to. A Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BeardBourne",
+    "repoName": "voice-companion-for-agents",
+    "repoBranch": "main"
   }
 }

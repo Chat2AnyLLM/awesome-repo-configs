@@ -8290,5 +8290,12 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "modu-ai/moai-adk": {
+    "owner": "modu-ai",
+    "name": "moai-adk",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

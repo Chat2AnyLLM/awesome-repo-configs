@@ -64029,5 +64029,123 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "modu-ai/moai-adk": {
+        "owner": "modu-ai",
+        "name": "moai-adk",
+        "branch": "main",
+        "enabled": true
+    },
+    "sno-ai/agent-skills": {
+        "owner": "sno-ai",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "omkarcloud/amazon-scraper": {
+        "owner": "omkarcloud",
+        "name": "amazon-scraper",
+        "branch": "master",
+        "enabled": true
+    },
+    "JuneYaooo/xhs-writer-skill": {
+        "owner": "JuneYaooo",
+        "name": "xhs-writer-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Simooo45/bottle": {
+        "owner": "Simooo45",
+        "name": "bottle",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "MarianodelRio/swfactory": {
+        "owner": "MarianodelRio",
+        "name": "swfactory",
+        "branch": "main",
+        "enabled": true
+    },
+    "vickhunter/allagio": {
+        "owner": "vickhunter",
+        "name": "allagio",
+        "branch": "main",
+        "enabled": true
+    },
+    "finolabs/vibebiz": {
+        "owner": "finolabs",
+        "name": "vibebiz",
+        "branch": "main",
+        "enabled": true
+    },
+    "IAbhishekJhaI/brain": {
+        "owner": "IAbhishekJhaI",
+        "name": "brain",
+        "branch": "main",
+        "enabled": true
+    },
+    "FlicLabs/awesome-mcp-and-skills": {
+        "owner": "FlicLabs",
+        "name": "awesome-mcp-and-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mb-xq12/lamsaya": {
+        "owner": "mb-xq12",
+        "name": "lamsaya",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "missing-bits/claude-plugins": {
+        "owner": "missing-bits",
+        "name": "claude-plugins",
+        "branch": "master",
+        "enabled": true
+    },
+    "mindtec-victorf/anyboard": {
+        "owner": "mindtec-victorf",
+        "name": "anyboard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "BeardBourne/voice-companion-for-agents": {
+        "owner": "BeardBourne",
+        "name": "voice-companion-for-agents",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "asashades/asa-slides": {
+        "owner": "asashades",
+        "name": "asa-slides",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "PigeonAI-Yang/ymt-ui-style-system": {
+        "owner": "PigeonAI-Yang",
+        "name": "ymt-ui-style-system",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "AdsTurbo/skill-adsturbo": {
+        "owner": "AdsTurbo",
+        "name": "skill-adsturbo",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "lgl127498/frontend-design-spec": {
+        "owner": "lgl127498",
+        "name": "frontend-design-spec",
+        "branch": "main",
+        "enabled": true
     }
 }
