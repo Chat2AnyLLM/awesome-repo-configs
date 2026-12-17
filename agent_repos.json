@@ -8353,5 +8353,12 @@
     "branch": "master",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "jswagger/swag-scan": {
+    "owner": "jswagger",
+    "name": "swag-scan",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

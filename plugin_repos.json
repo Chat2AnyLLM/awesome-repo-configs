@@ -56828,5 +56828,122 @@
     "repoOwner": "necatisozer",
     "repoName": "coding-skills",
     "repoBranch": "master"
+  },
+  "localixai/localix-twin": {
+    "name": "localixai/localix-twin",
+    "description": "Give your AI agent its own screen. Run macOS and Linux VMs, Android emulators and iOS simulators on Apple silicon via CLI or MCP.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "localixai",
+    "repoName": "localix-twin",
+    "repoBranch": "main"
+  },
+  "beelito/engram-mind": {
+    "name": "beelito/engram-mind",
+    "description": "Brain-like memory for AI coding agents via mcp. Uses about 1/12 of the tokens reading full md files would use.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "beelito",
+    "repoName": "engram-mind",
+    "repoBranch": "main"
+  },
+  "kushtrimhyseni/shiplog": {
+    "name": "kushtrimhyseni/shiplog",
+    "description": "Claude Code plugin that writes your end-of-day ticket log from your sessions, git history and notes, posts the entries you approve to a private Work Log page with charts, and writes your standup update.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kushtrimhyseni",
+    "repoName": "shiplog",
+    "repoBranch": "main"
+  },
+  "JZO001/forge-agent-tree": {
+    "name": "JZO001/forge-agent-tree",
+    "description": "Real-time agent monitoring and interactive terminal dashboard for Claude Code. Visualize subagents and workflows, track token usage, context, costs and rate limits, switch models and manage running agents \u2014 all from a...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JZO001",
+    "repoName": "forge-agent-tree",
+    "repoBranch": "main"
+  },
+  "WanessaCelys/claude-google-flow": {
+    "name": "WanessaCelys/claude-google-flow",
+    "description": "Skill para o Claude Code gerar imagens e v\u00eddeos no Google Flow (Nano Banana e Omni) com o seu pr\u00f3prio Chrome. Mostra o custo em cr\u00e9ditos antes de gerar. N\u00e3o afiliado ao Google.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "WanessaCelys",
+    "repoName": "claude-google-flow",
+    "repoBranch": "main"
+  },
+  "Parabolic-Technologies/banzai-claude-plugin": {
+    "name": "Parabolic-Technologies/banzai-claude-plugin",
+    "description": "Claude Code plugin for spec-driven development: a plan before the code, an independent review after it, all kept as Markdown in your repo.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Parabolic-Technologies",
+    "repoName": "banzai-claude-plugin",
+    "repoBranch": "main"
+  },
+  "maximjsx/ultimate-readme-skill": {
+    "name": "maximjsx/ultimate-readme-skill",
+    "description": "Stop shipping AI ahh lookin README's. This is a Claude skill for pages with taste.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "maximjsx",
+    "repoName": "ultimate-readme-skill",
+    "repoBranch": "main"
+  },
+  "itpartypattaya/holographic-memory": {
+    "name": "itpartypattaya/holographic-memory",
+    "description": "Local long-term memory for Claude Code and Codex: SQLite fact store, search in 18 languages, trust scoring, fact history, HRR recall and 23 MCP memory tools. No API key and no network by default.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "itpartypattaya",
+    "repoName": "holographic-memory",
+    "repoBranch": "main"
+  },
+  "abundantbeing/sauce": {
+    "name": "abundantbeing/sauce",
+    "description": "Design skills that make your coding agent build websites and apps like a design studio. 17 skills and 15 styles for Claude Code, Codex and Hermes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abundantbeing",
+    "repoName": "sauce",
+    "repoBranch": "main"
+  },
+  "Sae-l/pagecite": {
+    "name": "Sae-l/pagecite",
+    "description": "PDF-Unterlagen gezielt durchsuchen, Originalseiten pr\u00fcfen und Text sowie Bilder mit Quellenbezug weiterverwenden. Lokales Python-Werkzeug und Agent-Skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sae-l",
+    "repoName": "pagecite",
+    "repoBranch": "main"
+  },
+  "Reanexx/thrift": {
+    "name": "Reanexx/thrift",
+    "description": "Claude Code plugin that saves tokens and shows your usage limit, chat cost and chat size in plain words. English and Turkish.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Reanexx",
+    "repoName": "thrift",
+    "repoBranch": "main"
+  },
+  "evisay/evisay": {
+    "name": "evisay/evisay",
+    "description": "AI QA assistant that runs where you work: tracker stories, local apps, source-cited knowledge, approved tests and runs with evidence.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "evisay",
+    "repoName": "evisay",
+    "repoBranch": "main"
+  },
+  "jswagger/swag-scan": {
+    "name": "jswagger/swag-scan",
+    "description": "Swag Scan: AI agents conducting automated review of your code changes. Works with Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jswagger",
+    "repoName": "swag-scan",
+    "repoBranch": "main"
   }
 }

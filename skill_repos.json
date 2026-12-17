@@ -64454,5 +64454,117 @@
         "branch": "master",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "localixai/localix-twin": {
+        "owner": "localixai",
+        "name": "localix-twin",
+        "branch": "main",
+        "enabled": true
+    },
+    "generativereality/cctabs": {
+        "owner": "generativereality",
+        "name": "cctabs",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nodemode-dev/formskills": {
+        "owner": "nodemode-dev",
+        "name": "formskills",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "Flowerpotqq/Flowrpot-Roblox-Skills": {
+        "owner": "Flowerpotqq",
+        "name": "Flowrpot-Roblox-Skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "beelito/engram-mind": {
+        "owner": "beelito",
+        "name": "engram-mind",
+        "branch": "main",
+        "enabled": true
+    },
+    "kushtrimhyseni/shiplog": {
+        "owner": "kushtrimhyseni",
+        "name": "shiplog",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JZO001/forge-agent-tree": {
+        "owner": "JZO001",
+        "name": "forge-agent-tree",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "WanessaCelys/claude-google-flow": {
+        "owner": "WanessaCelys",
+        "name": "claude-google-flow",
+        "branch": "main",
+        "enabled": true
+    },
+    "Parabolic-Technologies/banzai-claude-plugin": {
+        "owner": "Parabolic-Technologies",
+        "name": "banzai-claude-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "maximjsx/ultimate-readme-skill": {
+        "owner": "maximjsx",
+        "name": "ultimate-readme-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "itpartypattaya/holographic-memory": {
+        "owner": "itpartypattaya",
+        "name": "holographic-memory",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "abundantbeing/sauce": {
+        "owner": "abundantbeing",
+        "name": "sauce",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JinghaoZhao/podcast-agent-skill": {
+        "owner": "JinghaoZhao",
+        "name": "podcast-agent-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Sae-l/pagecite": {
+        "owner": "Sae-l",
+        "name": "pagecite",
+        "branch": "main",
+        "enabled": true
+    },
+    "Reanexx/thrift": {
+        "owner": "Reanexx",
+        "name": "thrift",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "evisay/evisay": {
+        "owner": "evisay",
+        "name": "evisay",
+        "branch": "main",
+        "enabled": true
+    },
+    "jswagger/swag-scan": {
+        "owner": "jswagger",
+        "name": "swag-scan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
