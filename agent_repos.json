@@ -8297,5 +8297,33 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "rrrrrredy/research-toolkit": {
+    "owner": "rrrrrredy",
+    "name": "research-toolkit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "mrbusysky/ecu": {
+    "owner": "mrbusysky",
+    "name": "ecu",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "dong845/paper-figure": {
+    "owner": "dong845",
+    "name": "paper-figure",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "durmazoguzhan/svg-logo-maker": {
+    "owner": "durmazoguzhan",
+    "name": "svg-logo-maker",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

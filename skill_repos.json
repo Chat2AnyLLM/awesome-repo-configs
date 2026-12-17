@@ -64147,5 +64147,103 @@
         "name": "frontend-design-spec",
         "branch": "main",
         "enabled": true
+    },
+    "jackson-cmd/claude-multi-desktop": {
+        "owner": "jackson-cmd",
+        "name": "claude-multi-desktop",
+        "branch": "main",
+        "enabled": true
+    },
+    "rrrrrredy/research-toolkit": {
+        "owner": "rrrrrredy",
+        "name": "research-toolkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "zeikar/iki": {
+        "owner": "zeikar",
+        "name": "iki",
+        "branch": "main",
+        "enabled": true
+    },
+    "94soon/agent-guard": {
+        "owner": "94soon",
+        "name": "agent-guard",
+        "branch": "main",
+        "enabled": true
+    },
+    "mrbusysky/ecu": {
+        "owner": "mrbusysky",
+        "name": "ecu",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "HopLittleBunny/write-like-me": {
+        "owner": "HopLittleBunny",
+        "name": "write-like-me",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "noahatcheckpoint/gtm-skills": {
+        "owner": "noahatcheckpoint",
+        "name": "gtm-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xezpeleta/wazuh-skill": {
+        "owner": "xezpeleta",
+        "name": "wazuh-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "joselblas/hireframe": {
+        "owner": "joselblas",
+        "name": "hireframe",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Nexuss05/legal-platform-skill": {
+        "owner": "Nexuss05",
+        "name": "legal-platform-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dong845/paper-figure": {
+        "owner": "dong845",
+        "name": "paper-figure",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "durmazoguzhan/svg-logo-maker": {
+        "owner": "durmazoguzhan",
+        "name": "svg-logo-maker",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ccheez34/agent-referee-mcp": {
+        "owner": "ccheez34",
+        "name": "agent-referee-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nijkampr/project-scaffold": {
+        "owner": "nijkampr",
+        "name": "project-scaffold",
+        "branch": "main",
+        "enabled": true
+    },
+    "igorsaevets/claude-autopilot-hooks": {
+        "owner": "igorsaevets",
+        "name": "claude-autopilot-hooks",
+        "branch": "main",
+        "enabled": true
     }
 }

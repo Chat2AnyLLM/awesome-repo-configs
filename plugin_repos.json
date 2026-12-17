@@ -56495,5 +56495,104 @@
     "repoOwner": "BeardBourne",
     "repoName": "voice-companion-for-agents",
     "repoBranch": "main"
+  },
+  "jackson-cmd/claude-multi-desktop": {
+    "name": "jackson-cmd/claude-multi-desktop",
+    "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, one shared Claude Code setup, sessions that message across accounts, and a free menu bar item with live usage per account, account switc...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jackson-cmd",
+    "repoName": "claude-multi-desktop",
+    "repoBranch": "main"
+  },
+  "rrrrrredy/research-toolkit": {
+    "name": "rrrrrredy/research-toolkit",
+    "description": "Start from a topic or raw materials: source-backed research, deterministic checks, and independent review for AI agents (Skill, plugin, local CLI).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rrrrrredy",
+    "repoName": "research-toolkit",
+    "repoBranch": "main"
+  },
+  "zeikar/iki": {
+    "name": "zeikar/iki",
+    "description": "Open-source Live2D alternative with AI rigging: turn PNG/PSD layers, one image or AI-drawn parts into a talking 2D VTuber-style model or AI avatar for the web. Auto-rigging, lip sync, WebGL2, MCP server, Claude Code/C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zeikar",
+    "repoName": "iki",
+    "repoBranch": "main"
+  },
+  "94soon/agent-guard": {
+    "name": "94soon/agent-guard",
+    "description": "Real-time secret-leak guardrails for AI coding agents (Claude Code, Codex), Git hooks, and CI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "94soon",
+    "repoName": "agent-guard",
+    "repoBranch": "main"
+  },
+  "mrbusysky/ecu": {
+    "name": "mrbusysky/ecu",
+    "description": "ECU (Engine Control Unit) helps AI coding agents build, test, debug and review C++ plugins and gameplay code for Unreal Engine 5.9. It supports 22 ai agents/clients",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mrbusysky",
+    "repoName": "ecu",
+    "repoBranch": "main"
+  },
+  "Nexuss05/legal-platform-skill": {
+    "name": "Nexuss05/legal-platform-skill",
+    "description": "Agent Skill & Claude Code plugin to make websites, apps, SaaS and CRMs legally publishable: privacy policy, terms, cookie banner, consent, unsubscribe, retention, data rights, accessibility (WCAG 2.2), licences, hones...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Nexuss05",
+    "repoName": "legal-platform-skill",
+    "repoBranch": "main"
+  },
+  "Omer-Arzi/claude-announcer": {
+    "name": "Omer-Arzi/claude-announcer",
+    "description": "A lightweight Claude Code plugin that keeps you informed with concise, real-time updates on progress, decisions, warnings, etc.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Omer-Arzi",
+    "repoName": "claude-announcer",
+    "repoBranch": "main"
+  },
+  "dong845/paper-figure": {
+    "name": "dong845/paper-figure",
+    "description": "Claude Code skill and plugin for AI-paper method figures: an image model drafts three designs, you pick one, and it is rebuilt as native, fully editable draw.io \u2014 every label, line and operator checked against your pa...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dong845",
+    "repoName": "paper-figure",
+    "repoBranch": "main"
+  },
+  "durmazoguzhan/svg-logo-maker": {
+    "name": "durmazoguzhan/svg-logo-maker",
+    "description": "Claude Code plugin that designs original logos and complete brand identities, drawn from scratch as SVG: mockups, business cards, stationery, social images, print files and brand guidelines.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "durmazoguzhan",
+    "repoName": "svg-logo-maker",
+    "repoBranch": "main"
+  },
+  "ccheez34/agent-referee-mcp": {
+    "name": "ccheez34/agent-referee-mcp",
+    "description": "MCP server and Claude Code plugin for Agent Referee: independent sealed reviews of an agent\u2019s work (free daily allowance), tie-breaks between agents, and offline checks of signed receipts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ccheez34",
+    "repoName": "agent-referee-mcp",
+    "repoBranch": "main"
+  },
+  "igorsaevets/claude-autopilot-hooks": {
+    "name": "igorsaevets/claude-autopilot-hooks",
+    "description": "Claude Code plugin that keeps Claude working while you sleep: type /autopilot until 7am and the chat goes on by itself until the deadline. Auto-continue after every reply, survives auto-compact, waits out usage limits...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "igorsaevets",
+    "repoName": "claude-autopilot-hooks",
+    "repoBranch": "main"
   }
 }
