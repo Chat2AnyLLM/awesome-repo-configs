@@ -56711,5 +56711,122 @@
     "repoOwner": "keyvwin",
     "repoName": "b2b-leads-finder",
     "repoBranch": "main"
+  },
+  "faizkhairi/claude-code-blueprint": {
+    "name": "faizkhairi/claude-code-blueprint",
+    "description": "A battle-tested, framework-agnostic reference architecture for Claude Code: ready-to-copy CLAUDE.md, hooks, agents, skills and rules, with the reasoning behind every decision.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "faizkhairi",
+    "repoName": "claude-code-blueprint",
+    "repoBranch": "main"
+  },
+  "genli-ai/market-research-skills": {
+    "name": "genli-ai/market-research-skills",
+    "description": "Turn Claude into a disciplined research analyst \u2014 verify facts against primary sources, brief any topic, draft flagship reports. Standalone or chained; runs across LLM terminals. | \u628a Claude \u53d8\u6210\u8bb2\u7eaa\u5f8b\u7684\u7814\u7a76\u5206\u6790\u5e08\uff1a\u6838\u5b9e\u4e8b\u5b9e\u3001\u4e3b\u9898\u7b80\u62a5\u3001\u65d7\u8230\u7814\u62a5\uff0c...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "genli-ai",
+    "repoName": "market-research-skills",
+    "repoBranch": "main"
+  },
+  "QIUZHI27/AI-Short-Drama-Studio": {
+    "name": "QIUZHI27/AI-Short-Drama-Studio",
+    "description": "\u9762\u5411 Codex\u3001Claude \u7b49 AI \u52a9\u624b\u7684\u77ed\u5267\u4e0e\u77ed\u89c6\u9891\u5de5\u4f5c\u5ba4\u3002\u4ece\u5c0f\u8bf4\u6539\u7f16\u3001\u5206\u96c6\u5267\u672c\u5230\u9010\u955c\u5ba1\u7247\uff0c\u652f\u6301\u8de8\u96c6\u8fde\u7eed\u6027\u68c0\u67e5\u3001Seedance / Wan / LTX \u63d0\u793a\u8bcd\u7f16\u8bd1\u3001\u751f\u6210\u8f93\u5165\u4e0e\u6210\u672c\u8ffd\u8e2a\u3001CUDA \u5b9e\u7247\u8d28\u68c0\u548c\u53cc\u7247\u76f2\u8bc4\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "QIUZHI27",
+    "repoName": "AI-Short-Drama-Studio",
+    "repoBranch": "main"
+  },
+  "luckberonne/rewrite-it-in-rust": {
+    "name": "luckberonne/rewrite-it-in-rust",
+    "description": "\ud83e\udd80 Have you considered rewriting it in Rust? Agent Skills, a Claude Code plugin and a CLI to migrate any codebase (C, C++, Python, JS/TS, Go, Java, \u2026) to Rust incrementally, with parity tests and an honest go/no-go.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "luckberonne",
+    "repoName": "rewrite-it-in-rust",
+    "repoBranch": "main"
+  },
+  "MaxKarasha/ukr-dev-kit": {
+    "name": "MaxKarasha/ukr-dev-kit",
+    "description": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043c\u043e\u0432\u0430 \u0434\u043b\u044f AI-\u0430\u0433\u0435\u043d\u0442\u0456\u0432: \u043e\u0437\u0432\u0443\u0447\u043a\u0430 (Gemini TTS / HolosTTS), \u0432\u0438\u0447\u0438\u0442\u043a\u0430 \u0441\u0443\u0440\u0436\u0438\u043a\u0443 \u0439 \u0442\u0438\u043f\u043e\u0433\u0440\u0430\u0444\u0456\u043a\u0438, \u043b\u043e\u043a\u0430\u043b\u0456\u0437\u0430\u0446\u0456\u044f, \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u0434\u0430\u043d\u0456. \u041f\u043b\u0430\u0433\u0456\u043d Claude Code \u0456 Agent Skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MaxKarasha",
+    "repoName": "ukr-dev-kit",
+    "repoBranch": "main"
+  },
+  "zopdev/mcp": {
+    "name": "zopdev/mcp",
+    "description": "Official remote MCP server for zopdev. Provision infra, deploy apps, cut cloud cost and control AI spend on AWS, GCP, Azure and Kubernetes from Claude, ChatGPT, Cursor and other AI tools; sign in with OAuth 2.1.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zopdev",
+    "repoName": "mcp",
+    "repoBranch": "main"
+  },
+  "ivan-magda/claude-superpowers": {
+    "name": "ivan-magda/claude-superpowers",
+    "description": "Personally curated and maintained collection of Claude Code plugins",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ivan-magda",
+    "repoName": "claude-superpowers",
+    "repoBranch": "main"
+  },
+  "digital-hunch/saas-marketing-os": {
+    "name": "digital-hunch/saas-marketing-os",
+    "description": "Marketing workspace and Claude Code skills for B2B SaaS teams, by Digital Hunch",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "digital-hunch",
+    "repoName": "saas-marketing-os",
+    "repoBranch": "main"
+  },
+  "zdanovichnick/dotnet-pilot": {
+    "name": "zdanovichnick/dotnet-pilot",
+    "description": ".NET development assistant for - Roslyn-backed DI verification, EF Core migration safety, clean-architecture enforcement, convention-aware scaffolders, and project lifecycle commands.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zdanovichnick",
+    "repoName": "dotnet-pilot",
+    "repoBranch": "master"
+  },
+  "TuneyLunes/behance-case-study": {
+    "name": "TuneyLunes/behance-case-study",
+    "description": "Agent skill for Claude Code and Codex: turns a design project into a Behance case study (story, 4:3 frames in code, GIFs, a photo cover, field texts) and uploads it through the Behance editor. By Alexey Borodin, logo-...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TuneyLunes",
+    "repoName": "behance-case-study",
+    "repoBranch": "main"
+  },
+  "tom-ned/seo-cartograph-mcp": {
+    "name": "tom-ned/seo-cartograph-mcp",
+    "description": "SEO MCP server + free SEO skills for Claude. Real-data SEO: crawl, Google Search Console, rank tracking, internal linking, technical audit, content briefs & reports.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tom-ned",
+    "repoName": "seo-cartograph-mcp",
+    "repoBranch": "main"
+  },
+  "oldsixxiaolv/video-annotator": {
+    "name": "oldsixxiaolv/video-annotator",
+    "description": "Draw on video frames, compare v1 vs v2 side by side, and send marked frames to Claude Code, Cursor, Codex, or any MCP coding agent.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "oldsixxiaolv",
+    "repoName": "video-annotator",
+    "repoBranch": "main"
+  },
+  "necatisozer/coding-skills": {
+    "name": "necatisozer/coding-skills",
+    "description": "Claude Code plugin with convention skills for Kotlin, Android and Compose Multiplatform, plus iOS device testing, Gradle and Git",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "necatisozer",
+    "repoName": "coding-skills",
+    "repoBranch": "master"
   }
 }

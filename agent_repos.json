@@ -8325,5 +8325,33 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "faizkhairi/claude-code-blueprint": {
+    "owner": "faizkhairi",
+    "name": "claude-code-blueprint",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "luckberonne/rewrite-it-in-rust": {
+    "owner": "luckberonne",
+    "name": "rewrite-it-in-rust",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zdanovichnick/dotnet-pilot": {
+    "owner": "zdanovichnick",
+    "name": "dotnet-pilot",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "necatisozer/coding-skills": {
+    "owner": "necatisozer",
+    "name": "coding-skills",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

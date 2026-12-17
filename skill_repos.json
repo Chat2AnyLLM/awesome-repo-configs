@@ -64360,5 +64360,99 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "faizkhairi/claude-code-blueprint": {
+        "owner": "faizkhairi",
+        "name": "claude-code-blueprint",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "genli-ai/market-research-skills": {
+        "owner": "genli-ai",
+        "name": "market-research-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "QIUZHI27/AI-Short-Drama-Studio": {
+        "owner": "QIUZHI27",
+        "name": "AI-Short-Drama-Studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "luckberonne/rewrite-it-in-rust": {
+        "owner": "luckberonne",
+        "name": "rewrite-it-in-rust",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MaxKarasha/ukr-dev-kit": {
+        "owner": "MaxKarasha",
+        "name": "ukr-dev-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zopdev/mcp": {
+        "owner": "zopdev",
+        "name": "mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "ivan-magda/claude-superpowers": {
+        "owner": "ivan-magda",
+        "name": "claude-superpowers",
+        "branch": "main",
+        "enabled": true
+    },
+    "digital-hunch/saas-marketing-os": {
+        "owner": "digital-hunch",
+        "name": "saas-marketing-os",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "vaportown/vapor-music": {
+        "owner": "vaportown",
+        "name": "vapor-music",
+        "branch": "main",
+        "enabled": true
+    },
+    "zdanovichnick/dotnet-pilot": {
+        "owner": "zdanovichnick",
+        "name": "dotnet-pilot",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "TuneyLunes/behance-case-study": {
+        "owner": "TuneyLunes",
+        "name": "behance-case-study",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "tom-ned/seo-cartograph-mcp": {
+        "owner": "tom-ned",
+        "name": "seo-cartograph-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "x0c/repomem": {
+        "owner": "x0c",
+        "name": "repomem",
+        "branch": "main",
+        "enabled": true
+    },
+    "necatisozer/coding-skills": {
+        "owner": "necatisozer",
+        "name": "coding-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
