@@ -56594,5 +56594,122 @@
     "repoOwner": "igorsaevets",
     "repoName": "claude-autopilot-hooks",
     "repoBranch": "main"
+  },
+  "data-goblin/claude-code-filetree": {
+    "name": "data-goblin/claude-code-filetree",
+    "description": "IDE-style file tree for Claude Code: a live pane that shows which files Claude reads and edits, with git status, diffs, content search, file previews and guarded paths, in the terminal and the Claude Desktop app.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "data-goblin",
+    "repoName": "claude-code-filetree",
+    "repoBranch": "main"
+  },
+  "LittleChenLiya/teamlead": {
+    "name": "LittleChenLiya/teamlead",
+    "description": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LittleChenLiya",
+    "repoName": "teamlead",
+    "repoBranch": "main"
+  },
+  "dat1368/erl-zen": {
+    "name": "dat1368/erl-zen",
+    "description": "Claude Code plugin with skills and hooks for writing and reviewing Erlang/OTP code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dat1368",
+    "repoName": "erl-zen",
+    "repoBranch": "main"
+  },
+  "deepbluemoon/mneme": {
+    "name": "deepbluemoon/mneme",
+    "description": "AI \uc5d0\uc774\uc804\ud2b8\uac00 \ub0b4 \ub9d0\ud22c\uc640 \uc791\uc5c5\uc758 \ub9e5\ub77d\uc744 \uae30\uc5b5\ud558\ub3c4\ub85d \ub3d5\ub294 \ucd08\uacbd\ub7c9 SQLite \uae30\ubc18 \uc138\ucee8\ub4dc \ube0c\ub808\uc778 \uc2a4\ud0ac",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "deepbluemoon",
+    "repoName": "mneme",
+    "repoBranch": "main"
+  },
+  "GenesisAgentInfra/genesis-edd": {
+    "name": "GenesisAgentInfra/genesis-edd",
+    "description": "Genesis EDD is a Eval-driven development plugin for Claude Code and Codex. Turn OpenSpec scenarios into runnable acceptance tests.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "GenesisAgentInfra",
+    "repoName": "genesis-edd",
+    "repoBranch": "main"
+  },
+  "Manifest-Startup/Manifest": {
+    "name": "Manifest-Startup/Manifest",
+    "description": "Start with a thought. See where it takes you. Find out whether an idea is worth pursuing before you commit real time or money: similar ideas with sources, first drafts and your next step. Free, open source, your own O...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Manifest-Startup",
+    "repoName": "Manifest",
+    "repoBranch": "main"
+  },
+  "matt82198/bndry": {
+    "name": "matt82198/bndry",
+    "description": "bndry: zero-dependency runtime boundaries for Claude Code. Point-of-use tool steering (1.4-3.6 ms tool.describe), ask-by-default permission guards (tool.check), and workspace map discovery. Air-gapped.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "matt82198",
+    "repoName": "bndry",
+    "repoBranch": "main"
+  },
+  "uremot/skills": {
+    "name": "uremot/skills",
+    "description": "Uremot's MCP server and skills for Claude Code, Codex and Gemini CLI: give your AI agent a real computer.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "uremot",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "preetamvr1595/youtube-autopilot": {
+    "name": "preetamvr1595/youtube-autopilot",
+    "description": "Idea to upload-ready YouTube video in one command \u2014 free local-first plugin for Claude (scripts, voiceover, Whisper captions, FFmpeg editing, thumbnails, SEO, Shorts clipper).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "preetamvr1595",
+    "repoName": "youtube-autopilot",
+    "repoBranch": "main"
+  },
+  "asewnandan/ceda-os": {
+    "name": "asewnandan/ceda-os",
+    "description": "AI Assisted Development Kit for building CEDA products. Includes standardized workflows, rules, and tooling.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "asewnandan",
+    "repoName": "ceda-os",
+    "repoBranch": "main"
+  },
+  "hsuhe/claude-seal-theme": {
+    "name": "hsuhe/claude-seal-theme",
+    "description": "Seal theme for Claude Code: an animated polar sea background with icy-mist and deep-sea colors.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hsuhe",
+    "repoName": "claude-seal-theme",
+    "repoBranch": "main"
+  },
+  "Krosebrook/loxihart-ratchet": {
+    "name": "Krosebrook/loxihart-ratchet",
+    "description": "Loxihart Ratchet (Pawl Ledger): Checkpoint-driven AI coding skills with a git evidence ledger",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Krosebrook",
+    "repoName": "loxihart-ratchet",
+    "repoBranch": "main"
+  },
+  "keyvwin/b2b-leads-finder": {
+    "name": "keyvwin/b2b-leads-finder",
+    "description": "B2B Leads Finder for Cursor, Claude Code and Grok Bot: lead lists with emails by title, country, industry and company size",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keyvwin",
+    "repoName": "b2b-leads-finder",
+    "repoBranch": "main"
   }
 }

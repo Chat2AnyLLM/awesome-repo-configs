@@ -64245,5 +64245,120 @@
         "name": "claude-autopilot-hooks",
         "branch": "main",
         "enabled": true
+    },
+    "Aaryan1524/Visualize": {
+        "owner": "Aaryan1524",
+        "name": "Visualize",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "dat1368/erl-zen": {
+        "owner": "dat1368",
+        "name": "erl-zen",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "deepbluemoon/mneme": {
+        "owner": "deepbluemoon",
+        "name": "mneme",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ralstonraphael/oddblock-skills": {
+        "owner": "ralstonraphael",
+        "name": "oddblock-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "GenesisAgentInfra/genesis-edd": {
+        "owner": "GenesisAgentInfra",
+        "name": "genesis-edd",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "fainir/agent-harness": {
+        "owner": "fainir",
+        "name": "agent-harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Manifest-Startup/Manifest": {
+        "owner": "Manifest-Startup",
+        "name": "Manifest",
+        "branch": "main",
+        "enabled": true
+    },
+    "ahmfarisi/zotero-citation-fields": {
+        "owner": "ahmfarisi",
+        "name": "zotero-citation-fields",
+        "branch": "main",
+        "enabled": true
+    },
+    "retreatIsAdvance/ddd-development": {
+        "owner": "retreatIsAdvance",
+        "name": "ddd-development",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "uremot/skills": {
+        "owner": "uremot",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zhuangxin87-create/xingyunxin": {
+        "owner": "zhuangxin87-create",
+        "name": "xingyunxin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JPAO25/JPAODevelopment": {
+        "owner": "JPAO25",
+        "name": "JPAODevelopment",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "invlwz/software-testing-skill": {
+        "owner": "invlwz",
+        "name": "software-testing-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "preetamvr1595/youtube-autopilot": {
+        "owner": "preetamvr1595",
+        "name": "youtube-autopilot",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "asewnandan/ceda-os": {
+        "owner": "asewnandan",
+        "name": "ceda-os",
+        "branch": "main",
+        "enabled": true
+    },
+    "Krosebrook/loxihart-ratchet": {
+        "owner": "Krosebrook",
+        "name": "loxihart-ratchet",
+        "branch": "main",
+        "enabled": true
+    },
+    "keyvwin/b2b-leads-finder": {
+        "owner": "keyvwin",
+        "name": "b2b-leads-finder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
