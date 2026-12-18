@@ -64566,5 +64566,115 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "lynote-ai/ai-study-agent": {
+        "owner": "lynote-ai",
+        "name": "ai-study-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Blackburn-Labs/wiremark": {
+        "owner": "Blackburn-Labs",
+        "name": "wiremark",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sodam-ai/SoDam-RenderBoss": {
+        "owner": "sodam-ai",
+        "name": "SoDam-RenderBoss",
+        "branch": "main",
+        "enabled": true
+    },
+    "weiting-tw/MAGI-System": {
+        "owner": "weiting-tw",
+        "name": "MAGI-System",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sagox/readme-visual-skill": {
+        "owner": "sagox",
+        "name": "readme-visual-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "arpitexplores/super-skills": {
+        "owner": "arpitexplores",
+        "name": "super-skills",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "peredchicago/app-design-md": {
+        "owner": "peredchicago",
+        "name": "app-design-md",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "gozajpeg/gemin": {
+        "owner": "gozajpeg",
+        "name": "gemin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gusfeliciano/kitbag": {
+        "owner": "gusfeliciano",
+        "name": "kitbag",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "oldsixxiaolv/PhysGate": {
+        "owner": "oldsixxiaolv",
+        "name": "PhysGate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "FlintSH/tinderbox": {
+        "owner": "FlintSH",
+        "name": "tinderbox",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iamsamyiok/skillhub": {
+        "owner": "iamsamyiok",
+        "name": "skillhub",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/b2bsearch-plugin": {
+        "owner": "keyvwin",
+        "name": "b2bsearch-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/full-icp-search": {
+        "owner": "keyvwin",
+        "name": "full-icp-search",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/account-signals": {
+        "owner": "keyvwin",
+        "name": "account-signals",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/contact-finder": {
+        "owner": "keyvwin",
+        "name": "contact-finder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

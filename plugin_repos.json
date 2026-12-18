@@ -56945,5 +56945,131 @@
     "repoOwner": "jswagger",
     "repoName": "swag-scan",
     "repoBranch": "main"
+  },
+  "lynote-ai/ai-study-agent": {
+    "name": "lynote-ai/ai-study-agent",
+    "description": "Lynote AI Study Agent is an open-source AI Tutor skill with table-driven permissions. See how 19 models respond when students ask to move an exam, erase their study history, or just give them the answer.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lynote-ai",
+    "repoName": "ai-study-agent",
+    "repoBranch": "main"
+  },
+  "Blackburn-Labs/wiremark": {
+    "name": "Blackburn-Labs/wiremark",
+    "description": "Text-based wireframing format that embeds in markdown like Mermaid. Familiar component names, indented to show containment, rendered in a hand-drawn style. Agent-first \u2014 trivial for LLMs to read and write.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Blackburn-Labs",
+    "repoName": "wiremark",
+    "repoBranch": "main"
+  },
+  "sodam-ai/SoDam-RenderBoss": {
+    "name": "sodam-ai/SoDam-RenderBoss",
+    "description": "\uac74\ubb3c\u00b7\uac74\ucd95\u00b7\uc778\ud14c\ub9ac\uc5b4 \uc774\ubbf8\uc9c0 \uc791\uc5c5\uc6a9 \ud50c\ub7ec\uadf8\uc778(Claude Code\u00b7Codex\u00b7Antigravity \uc138 \ud310). \uc791\uc5c5\uc9c0\uc2dc\uc11c\ub97c \ub9cc\ub4e4\uace0 \uacb0\uacfc \uadf8\ub9bc\uc758 \ud06c\uae30\u00b7\ube44\uc728\uc744 \uac80\uc99d\ud558\uba70, \ub9c8\uc2a4\ud06c\ub97c \uc4f0\uba74 \ub9c8\uc2a4\ud06c \ubc16 \ud53d\uc140\uc740 \uc6d0\ubcf8 \uadf8\ub300\ub85c \uc9c0\ud0b5\ub2c8\ub2e4.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sodam-ai",
+    "repoName": "SoDam-RenderBoss",
+    "repoBranch": "main"
+  },
+  "weiting-tw/MAGI-System": {
+    "name": "weiting-tw/MAGI-System",
+    "description": "MAGI System \u2014 Inspired by Evangelion's MAGI supercomputer. Three AI engines (Claude, Gemini, Codex) analyze tasks in parallel, then reach consensus through voting. A Claude Code skills plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "weiting-tw",
+    "repoName": "MAGI-System",
+    "repoBranch": "main"
+  },
+  "sagox/readme-visual-skill": {
+    "name": "sagox/readme-visual-skill",
+    "description": "Zero-dep Rust + WASM Agent Skill & CLI generating dark/light SVG hero banners, system-flow diagrams, benchmark cards & README anti-slop audits (CLI + WASM + MCP + Action)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sagox",
+    "repoName": "readme-visual-skill",
+    "repoBranch": "main"
+  },
+  "peredchicago/app-design-md": {
+    "name": "peredchicago/app-design-md",
+    "description": "Measure a mobile app's design system (colors, type, spacing) from screenshots or a screen recording. Local, every value traced to pixels.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "peredchicago",
+    "repoName": "app-design-md",
+    "repoBranch": "master"
+  },
+  "gusfeliciano/kitbag": {
+    "name": "gusfeliciano/kitbag",
+    "description": "A project memory bank for Claude Code, with the workflows that read and update it. Works as a plugin or copied into a project.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gusfeliciano",
+    "repoName": "kitbag",
+    "repoBranch": "main"
+  },
+  "oldsixxiaolv/PhysGate": {
+    "name": "oldsixxiaolv/PhysGate",
+    "description": "Physics-gated research micro-task workflow for AI coding agents (/physgate): Socratic alignment, executable physics anchors, git-worktree slicing & cross-family blind review",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "oldsixxiaolv",
+    "repoName": "PhysGate",
+    "repoBranch": "main"
+  },
+  "FlintSH/tinderbox": {
+    "name": "FlintSH/tinderbox",
+    "description": "My agent toolkit, designed to give agents autonomy and hold themselves to a high standard.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FlintSH",
+    "repoName": "tinderbox",
+    "repoBranch": "main"
+  },
+  "iamsamyiok/skillhub": {
+    "name": "iamsamyiok/skillhub",
+    "description": "SkillHub \u2014 \u4e3a\u4eba\u7c7b\u4e0e AI Agent \u63d0\u4f9b\u6280\u80fd(skill)\u6d4f\u89c8/\u68c0\u7d22/\u4e0b\u8f7d\u7684\u7ad9\u70b9\uff1aZIP \u4e0b\u8f7d\u3001llms.txt \u673a\u5668\u7d22\u5f15\u3001\u5bc6\u94a5\u914d\u7f6e\u751f\u6210\u5668\u3002\u96f6\u4f9d\u8d56 Node \u81ea\u6258\u7ba1 + GitHub Pages \u9759\u6001\u955c\u50cf\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "iamsamyiok",
+    "repoName": "skillhub",
+    "repoBranch": "main"
+  },
+  "keyvwin/b2bsearch-plugin": {
+    "name": "keyvwin/b2bsearch-plugin",
+    "description": "b2bsearch plugin hub for Grok Bot, Cursor and Claude Code: B2B people and company data as agent tools, links to the focused plugins",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keyvwin",
+    "repoName": "b2bsearch-plugin",
+    "repoBranch": "main"
+  },
+  "keyvwin/full-icp-search": {
+    "name": "keyvwin/full-icp-search",
+    "description": "Full ICP Search for Cursor, Claude Code and Grok Bot: size an ideal customer profile for free, then pull people and leads with emails, decision makers, company lists",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keyvwin",
+    "repoName": "full-icp-search",
+    "repoBranch": "main"
+  },
+  "keyvwin/account-signals": {
+    "name": "keyvwin/account-signals",
+    "description": "Account Signals for Cursor, Claude Code and Grok Bot: new hires, lookalike companies and email format per account",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keyvwin",
+    "repoName": "account-signals",
+    "repoBranch": "main"
+  },
+  "keyvwin/contact-finder": {
+    "name": "keyvwin/contact-finder",
+    "description": "Contact Finder for Cursor, Claude Code and Grok Bot: email finder, phone lookup and reverse email lookup for people you already have",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keyvwin",
+    "repoName": "contact-finder",
+    "repoBranch": "main"
   }
 }

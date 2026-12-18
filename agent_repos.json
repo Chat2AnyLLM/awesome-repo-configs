@@ -8360,5 +8360,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "sodam-ai/SoDam-RenderBoss": {
+    "owner": "sodam-ai",
+    "name": "SoDam-RenderBoss",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
