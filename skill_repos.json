@@ -64676,5 +64676,124 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "RoDesignerAI/roblox-skills": {
+        "owner": "RoDesignerAI",
+        "name": "roblox-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "nishantawasthi/chanto-claude-code": {
+        "owner": "nishantawasthi",
+        "name": "chanto-claude-code",
+        "branch": "main",
+        "enabled": true
+    },
+    "bpodhalicz/hotkeys-supply-skills": {
+        "owner": "bpodhalicz",
+        "name": "hotkeys-supply-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Newmcpe/ida-reverse-engineering-skill": {
+        "owner": "Newmcpe",
+        "name": "ida-reverse-engineering-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "LoreJob/brutus": {
+        "owner": "LoreJob",
+        "name": "brutus",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ilenkov4you/murrow-podcast-production-skills": {
+        "owner": "ilenkov4you",
+        "name": "murrow-podcast-production-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "17old-org/marketing-skills-with-data": {
+        "owner": "17old-org",
+        "name": "marketing-skills-with-data",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cawcut/vn-design": {
+        "owner": "cawcut",
+        "name": "vn-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "community-distributed-library/community-distributed-library": {
+        "owner": "community-distributed-library",
+        "name": "community-distributed-library",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "jrnxf/kb": {
+        "owner": "jrnxf",
+        "name": "kb",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dbalas/dbalas-skills": {
+        "owner": "dbalas",
+        "name": "dbalas-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "hideewsj-maker/motion-skills": {
+        "owner": "hideewsj-maker",
+        "name": "motion-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Leen15/leen15-claude-marketplace": {
+        "owner": "Leen15",
+        "name": "leen15-claude-marketplace",
+        "branch": "main",
+        "enabled": true
+    },
+    "aijacob/pagelift": {
+        "owner": "aijacob",
+        "name": "pagelift",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mikeleg/skills": {
+        "owner": "mikeleg",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "triwahyu45/ARSENAL": {
+        "owner": "triwahyu45",
+        "name": "ARSENAL",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "majiayu000/skill-checkup": {
+        "owner": "majiayu000",
+        "name": "skill-checkup",
+        "branch": "main",
+        "enabled": true
+    },
+    "augusto-plugins/personal-second-brain": {
+        "owner": "augusto-plugins",
+        "name": "personal-second-brain",
+        "branch": "main",
+        "enabled": true
     }
 }

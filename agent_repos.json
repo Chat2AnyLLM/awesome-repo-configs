@@ -8367,5 +8367,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "ilenkov4you/murrow-podcast-production-skills": {
+    "owner": "ilenkov4you",
+    "name": "murrow-podcast-production-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

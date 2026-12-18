@@ -57071,5 +57071,104 @@
     "repoOwner": "keyvwin",
     "repoName": "contact-finder",
     "repoBranch": "main"
+  },
+  "RoDesignerAI/roblox-skills": {
+    "name": "RoDesignerAI/roblox-skills",
+    "description": "Agent skills for building Roblox games with Claude Code and Codex: game UI, effects, Luau, Blender export, store art, from idea to release.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RoDesignerAI",
+    "repoName": "roblox-skills",
+    "repoBranch": "main"
+  },
+  "nishantawasthi/chanto-claude-code": {
+    "name": "nishantawasthi/chanto-claude-code",
+    "description": "Claude Code plugins: context-guard keeps large script results out of the context, plus coding rules, short replies, a docs layout and session progress.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nishantawasthi",
+    "repoName": "chanto-claude-code",
+    "repoBranch": "main"
+  },
+  "LoreJob/brutus": {
+    "name": "LoreJob/brutus",
+    "description": "A brutally honest, sector-specific CV screener skill for Claude",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LoreJob",
+    "repoName": "brutus",
+    "repoBranch": "main"
+  },
+  "ilenkov4you/murrow-podcast-production-skills": {
+    "name": "ilenkov4you/murrow-podcast-production-skills",
+    "description": "Podcast production skills from guest research to a published episode: guest notes and questions, transcript, cuts, a ready mp3 and release checks. Works in Claude Code, GitHub Copilot and other AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ilenkov4you",
+    "repoName": "murrow-podcast-production-skills",
+    "repoBranch": "main"
+  },
+  "community-distributed-library/community-distributed-library": {
+    "name": "community-distributed-library/community-distributed-library",
+    "description": "A decentralized sharing network: neighbours lend each other what they already own, and items stay in their homes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "community-distributed-library",
+    "repoName": "community-distributed-library",
+    "repoBranch": "main"
+  },
+  "jrnxf/kb": {
+    "name": "jrnxf/kb",
+    "description": "Saved knowledge for Claude Code: notes your agent writes, checks against the code, and loads when they apply",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jrnxf",
+    "repoName": "kb",
+    "repoBranch": "main"
+  },
+  "dbalas/dbalas-skills": {
+    "name": "dbalas/dbalas-skills",
+    "description": "General-purpose skills for coding agents: Claude Code, Codex, Gemini CLI and more. Install the marketplace or one skill at a time.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dbalas",
+    "repoName": "dbalas-skills",
+    "repoBranch": "main"
+  },
+  "Leen15/leen15-claude-marketplace": {
+    "name": "Leen15/leen15-claude-marketplace",
+    "description": "A Claude Code plugin marketplace focused on developer productivity, efficient context management, persistent memory, and cross-agent collaboration with OpenAI Codex.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Leen15",
+    "repoName": "leen15-claude-marketplace",
+    "repoBranch": "main"
+  },
+  "mikeleg/skills": {
+    "name": "mikeleg/skills",
+    "description": "Agent skills installable via skills.sh",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mikeleg",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "ankushKun/skills": {
+    "name": "ankushKun/skills",
+    "description": "Skills I made for AI agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ankushKun",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "augusto-plugins/personal-second-brain": {
+    "name": "augusto-plugins/personal-second-brain",
+    "description": "Build your own second brain and put it to work, with Claude. A free plugin from Augusto Digital, open to everyone.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "augusto-plugins",
+    "repoName": "personal-second-brain",
+    "repoBranch": "main"
   }
 }
