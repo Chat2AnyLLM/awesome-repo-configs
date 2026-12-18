@@ -1,4 +1,13 @@
 {
+  "scrapingrabbit/scrapingrabbit-claude-plugin": {
+    "name": "scrapingrabbit",
+    "description": "The ScrapingRabbit plugin for Claude Code: public web data (video transcripts, social profiles, products, search and SEO data) as JSON.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "scrapingrabbit",
+    "repoName": "scrapingrabbit-claude-plugin",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
