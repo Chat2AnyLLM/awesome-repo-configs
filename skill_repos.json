@@ -64795,5 +64795,111 @@
         "name": "personal-second-brain",
         "branch": "main",
         "enabled": true
+    },
+    "gosuda/The-Dalcom-Skills": {
+        "owner": "gosuda",
+        "name": "The-Dalcom-Skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ccarter01011/traxagent-plugin": {
+        "owner": "ccarter01011",
+        "name": "traxagent-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "pierridotite/web-agent-testers": {
+        "owner": "pierridotite",
+        "name": "web-agent-testers",
+        "branch": "main",
+        "enabled": true
+    },
+    "nimadorostkar/Claude-Skills-collection": {
+        "owner": "nimadorostkar",
+        "name": "Claude-Skills-collection",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DanteboIz420/immersive-section-skill": {
+        "owner": "DanteboIz420",
+        "name": "immersive-section-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "subbieworld/launch-film-skill": {
+        "owner": "subbieworld",
+        "name": "launch-film-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jackpas23/pitstop": {
+        "owner": "jackpas23",
+        "name": "pitstop",
+        "branch": "main",
+        "enabled": true
+    },
+    "SaifMHAlrefay/game-design-studio": {
+        "owner": "SaifMHAlrefay",
+        "name": "game-design-studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mshmsh03/mshmsh-visual-design": {
+        "owner": "mshmsh03",
+        "name": "mshmsh-visual-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sergiudanstan/superboris": {
+        "owner": "sergiudanstan",
+        "name": "superboris",
+        "branch": "main",
+        "enabled": true
+    },
+    "burgaard/pr-autopilot": {
+        "owner": "burgaard",
+        "name": "pr-autopilot",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eticastudio/agents-in-production": {
+        "owner": "eticastudio",
+        "name": "agents-in-production",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AhmadY1998/claude-software-factory": {
+        "owner": "AhmadY1998",
+        "name": "claude-software-factory",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "generativereality/browser-automation": {
+        "owner": "generativereality",
+        "name": "browser-automation",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Perc1k/GroundWork": {
+        "owner": "Perc1k",
+        "name": "GroundWork",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Toilal/cc-tty": {
+        "owner": "Toilal",
+        "name": "cc-tty",
+        "branch": "develop",
+        "enabled": true
     }
 }

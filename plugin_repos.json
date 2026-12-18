@@ -57170,5 +57170,104 @@
     "repoOwner": "augusto-plugins",
     "repoName": "personal-second-brain",
     "repoBranch": "main"
+  },
+  "gosuda/The-Dalcom-Skills": {
+    "name": "gosuda/The-Dalcom-Skills",
+    "description": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gosuda",
+    "repoName": "The-Dalcom-Skills",
+    "repoBranch": "main"
+  },
+  "ccarter01011/traxagent-plugin": {
+    "name": "ccarter01011/traxagent-plugin",
+    "description": "AI spend and agent security for your AI tools: ask Claude, ChatGPT, Cursor or VS Code who spent your AI budget, and scan Claude Code, Cursor and MCP settings for risky access. Read-only MCP server, Claude Code plugin...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ccarter01011",
+    "repoName": "traxagent-plugin",
+    "repoBranch": "main"
+  },
+  "pierridotite/web-agent-testers": {
+    "name": "pierridotite/web-agent-testers",
+    "description": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pierridotite",
+    "repoName": "web-agent-testers",
+    "repoBranch": "main"
+  },
+  "nimadorostkar/Claude-Skills-collection": {
+    "name": "nimadorostkar/Claude-Skills-collection",
+    "description": "Production-grade skills for Claude Code, Codex, Cursor, GitHub Copilot, and other AI agents. Each one changes what the agent does, or it is not included.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nimadorostkar",
+    "repoName": "Claude-Skills-collection",
+    "repoBranch": "main"
+  },
+  "DanteboIz420/immersive-section-skill": {
+    "name": "DanteboIz420/immersive-section-skill",
+    "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DanteboIz420",
+    "repoName": "immersive-section-skill",
+    "repoBranch": "main"
+  },
+  "jackpas23/pitstop": {
+    "name": "jackpas23/pitstop",
+    "description": "Claude Code plugin and CLI for long-running tasks. Pitstop is a /compact alternative with local checkpoints, automatic continuation across context windows and a task queue that starts each job fresh.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jackpas23",
+    "repoName": "pitstop",
+    "repoBranch": "main"
+  },
+  "ModelMancerHQ/ModelMancer": {
+    "name": "ModelMancerHQ/ModelMancer",
+    "description": "Free Claude Code plugin that picks the model and effort for every task and helper agent: best quality at the lowest cost, learning from your outcomes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ModelMancerHQ",
+    "repoName": "ModelMancer",
+    "repoBranch": "main"
+  },
+  "sergiudanstan/superboris": {
+    "name": "sergiudanstan/superboris",
+    "description": "Skill-urile Claude Code graf + superboris: orchestrare de agen\u021bi LLM \u00een herdr",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sergiudanstan",
+    "repoName": "superboris",
+    "repoBranch": "main"
+  },
+  "bobusaurus123123/claude-agent-swarm": {
+    "name": "bobusaurus123123/claude-agent-swarm",
+    "description": "Claude Code mod: 25 specialised agents. On big tasks Claude asks to split the work among them; small ones it does alone.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bobusaurus123123",
+    "repoName": "claude-agent-swarm",
+    "repoBranch": "main"
+  },
+  "Perc1k/GroundWork": {
+    "name": "Perc1k/GroundWork",
+    "description": "Every project starts with a grilling. GroundWork interviews you, writes the brief, picks vetted agent skills, and cuts the slop from your code. Use it on a fresh idea or retrofit a project you're already deep in.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Perc1k",
+    "repoName": "GroundWork",
+    "repoBranch": "main"
+  },
+  "Toilal/cc-tty": {
+    "name": "Toilal/cc-tty",
+    "description": "Your Claude Code sessions, at home in your terminal: every session listed under your prompt, the one that needs you one key away; one session per repository; tabs, panes and dev servers from one prompt; everything bac...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Toilal",
+    "repoName": "cc-tty",
+    "repoBranch": "develop"
   }
 }
