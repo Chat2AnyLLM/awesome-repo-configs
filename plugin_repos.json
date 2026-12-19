@@ -1,4 +1,13 @@
 {
+  "bmacbuilds/aibio-skill": {
+    "name": "aibio",
+    "description": "Your personal brand manager for the AI era: writes your bio from what your AI already knows, suggests knowledge pages, and prepares updates for your AI Bio site at aibio.site, each on your approval. Free, MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bmacbuilds",
+    "repoName": "aibio-skill",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
