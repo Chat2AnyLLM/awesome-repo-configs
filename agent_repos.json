@@ -8430,5 +8430,19 @@
     "branch": "develop",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "abdd8433/claude-code-quality-model-router": {
+    "owner": "abdd8433",
+    "name": "claude-code-quality-model-router",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "LuCazzola/parallax": {
+    "owner": "LuCazzola",
+    "name": "parallax",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

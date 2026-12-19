@@ -57584,5 +57584,131 @@
     "repoOwner": "rezzminator",
     "repoName": "handoff-compaction",
     "repoBranch": "develop"
+  },
+  "khasky/silverback": {
+    "name": "khasky/silverback",
+    "description": "AGENTS.md ruleset for AI coding agents with on-demand rule modules, packaged as a plugin for Claude Code, Codex, Copilot CLI, Gemini CLI, Qwen Code and Kimi Code. Guard hooks block destructive commands, ask before a p...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "khasky",
+    "repoName": "silverback",
+    "repoBranch": "main"
+  },
+  "LilianMLG/revo-flow": {
+    "name": "LilianMLG/revo-flow",
+    "description": "Claude Code mod: one request becomes a plan and a team of sub-agents with live progress, and a verification gate (lint, types, related tests, optional proof in Chrome or on a phone) must pass before the flow is called...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LilianMLG",
+    "repoName": "revo-flow",
+    "repoBranch": "main"
+  },
+  "Ephemeral6/OpenSciLang": {
+    "name": "Ephemeral6/OpenSciLang",
+    "description": "Audit research papers with AI agents in Codex and Claude Code. Test claims in your browser, in Python or via MCP. Find out how many errors a rounded scikit-learn classification report can hide in a confusion matrix.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ephemeral6",
+    "repoName": "OpenSciLang",
+    "repoBranch": "main"
+  },
+  "MomSesImSpcl/Unity-Performance": {
+    "name": "MomSesImSpcl/Unity-Performance",
+    "description": "Claude Code and Codex plugin for Unity / C#: performance and zero-GC rules, code standards and review, content and editor how-to, a Unity package catalog, and a find_helper search that finds existing helpers before ne...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MomSesImSpcl",
+    "repoName": "Unity-Performance",
+    "repoBranch": "main"
+  },
+  "velmlabs/unstuck": {
+    "name": "velmlabs/unstuck",
+    "description": "Human takeover for AI browser agents. When your agent hits a CAPTCHA, login or 2FA, a person solves it from their phone and the agent carries on in the same session. TypeScript, Python and MCP.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "velmlabs",
+    "repoName": "unstuck",
+    "repoBranch": "main"
+  },
+  "Shilo/SimplySay": {
+    "name": "Shilo/SimplySay",
+    "description": "Less to read, everything you need. Always-on instructions that make AI agents reply in short, plain messages, with the answer first and only the details that matter.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Shilo",
+    "repoName": "SimplySay",
+    "repoBranch": "main"
+  },
+  "MaxKarasha/agent-setup": {
+    "name": "MaxKarasha/agent-setup",
+    "description": "Make every Claude Code agent on your team get the same rules: see what loads per start directory, catch lost instructions and guardrails in CI, re-measure on your Claude Code version.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MaxKarasha",
+    "repoName": "agent-setup",
+    "repoBranch": "main"
+  },
+  "abdd8433/claude-code-quality-model-router": {
+    "name": "abdd8433/claude-code-quality-model-router",
+    "description": "Quality-first Claude Code model router for token-efficient Haiku, Sonnet, Opus, and consent-gated Fable subagents; includes local dispatch stats and benchmark guidance.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abdd8433",
+    "repoName": "claude-code-quality-model-router",
+    "repoBranch": "main"
+  },
+  "SoraiaBarroso/clone-website": {
+    "name": "SoraiaBarroso/clone-website",
+    "description": "Agent skill: clone a website from its real code, then measure the build against the live page and fix what differs. For Claude Code, Cursor and Codex. Built on the MiroMiro API.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SoraiaBarroso",
+    "repoName": "clone-website",
+    "repoBranch": "main"
+  },
+  "forjar-dev/skills": {
+    "name": "forjar-dev/skills",
+    "description": "Engineering skills for coding agents: architecture, domain modeling, clean code, testing, infrastructure, frontend, planning, roadmaps, enforceable rules and change review. Claude Code, Codex and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "forjar-dev",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "xStanler/stanler-skills": {
+    "name": "xStanler/stanler-skills",
+    "description": "My agent skill pack: 48 picked skills for Claude Code, Codex, Cursor and Gemini CLI, in groups you choose and modes you switch (project, hackathon, planning, video). One-command installer for Windows, macOS and Linux;...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "xStanler",
+    "repoName": "stanler-skills",
+    "repoBranch": "master"
+  },
+  "amitrintzler/Shnitzel-mode": {
+    "name": "amitrintzler/Shnitzel-mode",
+    "description": "Effort-aware layer for coding agents on top of pstack (poteto-mode): gives each request only as much process as it needs, and records tokens per feature and effort tier. MIT. Claude Code, Codex, Cursor, Gemini CLI, lo...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "amitrintzler",
+    "repoName": "Shnitzel-mode",
+    "repoBranch": "main"
+  },
+  "CTroncoso11/opencode-plugin-cc": {
+    "name": "CTroncoso11/opencode-plugin-cc",
+    "description": "Use OpenCode from inside Claude Code for code reviews or to delegate tasks.  This plugin is for Claude Code users who want an easy way to start using OpenCode from the workflow they already have.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "CTroncoso11",
+    "repoName": "opencode-plugin-cc",
+    "repoBranch": "main"
+  },
+  "LuCazzola/parallax": {
+    "name": "LuCazzola/parallax",
+    "description": "Docs for humans and agents that always follow the code. A Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LuCazzola",
+    "repoName": "parallax",
+    "repoBranch": "main"
   }
 }

@@ -65247,5 +65247,110 @@
         "name": "handoff-compaction",
         "branch": "develop",
         "enabled": true
+    },
+    "Correr-Zhou/code2image-master": {
+        "owner": "Correr-Zhou",
+        "name": "code2image-master",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "linuxchata/ai-playbook": {
+        "owner": "linuxchata",
+        "name": "ai-playbook",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ephemeral6/OpenSciLang": {
+        "owner": "Ephemeral6",
+        "name": "OpenSciLang",
+        "branch": "main",
+        "enabled": true
+    },
+    "MomSesImSpcl/Unity-Performance": {
+        "owner": "MomSesImSpcl",
+        "name": "Unity-Performance",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "velmlabs/unstuck": {
+        "owner": "velmlabs",
+        "name": "unstuck",
+        "branch": "main",
+        "enabled": true
+    },
+    "Shilo/SimplySay": {
+        "owner": "Shilo",
+        "name": "SimplySay",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "EnzoSaretti/ozne-agents-ai": {
+        "owner": "EnzoSaretti",
+        "name": "ozne-agents-ai",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "FilledDown/Codebase-Intelligence": {
+        "owner": "FilledDown",
+        "name": "Codebase-Intelligence",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "MaxKarasha/agent-setup": {
+        "owner": "MaxKarasha",
+        "name": "agent-setup",
+        "branch": "main",
+        "enabled": true
+    },
+    "abdd8433/claude-code-quality-model-router": {
+        "owner": "abdd8433",
+        "name": "claude-code-quality-model-router",
+        "branch": "main",
+        "enabled": true
+    },
+    "SoraiaBarroso/clone-website": {
+        "owner": "SoraiaBarroso",
+        "name": "clone-website",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "forjar-dev/skills": {
+        "owner": "forjar-dev",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xStanler/stanler-skills": {
+        "owner": "xStanler",
+        "name": "stanler-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "amitrintzler/Shnitzel-mode": {
+        "owner": "amitrintzler",
+        "name": "Shnitzel-mode",
+        "branch": "main",
+        "enabled": true
+    },
+    "CTroncoso11/opencode-plugin-cc": {
+        "owner": "CTroncoso11",
+        "name": "opencode-plugin-cc",
+        "branch": "main",
+        "enabled": true
+    },
+    "LuCazzola/parallax": {
+        "owner": "LuCazzola",
+        "name": "parallax",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
