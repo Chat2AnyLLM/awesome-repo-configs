@@ -57072,6 +57072,294 @@
     "repoName": "contact-finder",
     "repoBranch": "main"
   },
+  "RoDesignerAI/roblox-skills": {
+    "name": "RoDesignerAI/roblox-skills",
+    "description": "Agent skills for building Roblox games with Claude Code and Codex: game UI, effects, Luau, Blender export, store art, from idea to release.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RoDesignerAI",
+    "repoName": "roblox-skills",
+    "repoBranch": "main"
+  },
+  "nishantawasthi/chanto-claude-code": {
+    "name": "nishantawasthi/chanto-claude-code",
+    "description": "Claude Code plugins: context-guard keeps large script results out of the context, plus coding rules, short replies, a docs layout and session progress.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nishantawasthi",
+    "repoName": "chanto-claude-code",
+    "repoBranch": "main"
+  },
+  "LoreJob/brutus": {
+    "name": "LoreJob/brutus",
+    "description": "A brutally honest, sector-specific CV screener skill for Claude",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LoreJob",
+    "repoName": "brutus",
+    "repoBranch": "main"
+  },
+  "ilenkov4you/murrow-podcast-production-skills": {
+    "name": "ilenkov4you/murrow-podcast-production-skills",
+    "description": "Podcast production skills from guest research to a published episode: guest notes and questions, transcript, cuts, a ready mp3 and release checks. Works in Claude Code, GitHub Copilot and other AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ilenkov4you",
+    "repoName": "murrow-podcast-production-skills",
+    "repoBranch": "main"
+  },
+  "community-distributed-library/community-distributed-library": {
+    "name": "community-distributed-library/community-distributed-library",
+    "description": "A decentralized sharing network: neighbours lend each other what they already own, and items stay in their homes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "community-distributed-library",
+    "repoName": "community-distributed-library",
+    "repoBranch": "main"
+  },
+  "jrnxf/kb": {
+    "name": "jrnxf/kb",
+    "description": "Saved knowledge for Claude Code: notes your agent writes, checks against the code, and loads when they apply",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jrnxf",
+    "repoName": "kb",
+    "repoBranch": "main"
+  },
+  "dbalas/dbalas-skills": {
+    "name": "dbalas/dbalas-skills",
+    "description": "General-purpose skills for coding agents: Claude Code, Codex, Gemini CLI and more. Install the marketplace or one skill at a time.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dbalas",
+    "repoName": "dbalas-skills",
+    "repoBranch": "main"
+  },
+  "Leen15/leen15-claude-marketplace": {
+    "name": "Leen15/leen15-claude-marketplace",
+    "description": "A Claude Code plugin marketplace focused on developer productivity, efficient context management, persistent memory, and cross-agent collaboration with OpenAI Codex.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Leen15",
+    "repoName": "leen15-claude-marketplace",
+    "repoBranch": "main"
+  },
+  "mikeleg/skills": {
+    "name": "mikeleg/skills",
+    "description": "Agent skills installable via skills.sh",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mikeleg",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "ankushKun/skills": {
+    "name": "ankushKun/skills",
+    "description": "Skills I made for AI agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ankushKun",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "augusto-plugins/personal-second-brain": {
+    "name": "augusto-plugins/personal-second-brain",
+    "description": "Build your own second brain and put it to work, with Claude. A free plugin from Augusto Digital, open to everyone.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "augusto-plugins",
+    "repoName": "personal-second-brain",
+    "repoBranch": "main"
+  },
+  "gosuda/The-Dalcom-Skills": {
+    "name": "gosuda/The-Dalcom-Skills",
+    "description": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gosuda",
+    "repoName": "The-Dalcom-Skills",
+    "repoBranch": "main"
+  },
+  "ccarter01011/traxagent-plugin": {
+    "name": "ccarter01011/traxagent-plugin",
+    "description": "AI spend and agent security for your AI tools: ask Claude, ChatGPT, Cursor or VS Code who spent your AI budget, and scan Claude Code, Cursor and MCP settings for risky access. Read-only MCP server, Claude Code plugin...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ccarter01011",
+    "repoName": "traxagent-plugin",
+    "repoBranch": "main"
+  },
+  "pierridotite/web-agent-testers": {
+    "name": "pierridotite/web-agent-testers",
+    "description": "AI testers use your website like real people, on desktop and phone. Every path becomes a Playwright test.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pierridotite",
+    "repoName": "web-agent-testers",
+    "repoBranch": "main"
+  },
+  "nimadorostkar/Claude-Skills-collection": {
+    "name": "nimadorostkar/Claude-Skills-collection",
+    "description": "Production-grade skills for Claude Code, Codex, Cursor, GitHub Copilot, and other AI agents. Each one changes what the agent does, or it is not included.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nimadorostkar",
+    "repoName": "Claude-Skills-collection",
+    "repoBranch": "main"
+  },
+  "DanteboIz420/immersive-section-skill": {
+    "name": "DanteboIz420/immersive-section-skill",
+    "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DanteboIz420",
+    "repoName": "immersive-section-skill",
+    "repoBranch": "main"
+  },
+  "jackpas23/pitstop": {
+    "name": "jackpas23/pitstop",
+    "description": "Claude Code plugin and CLI for long-running tasks. Pitstop is a /compact alternative with local checkpoints, automatic continuation across context windows and a task queue that starts each job fresh.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jackpas23",
+    "repoName": "pitstop",
+    "repoBranch": "main"
+  },
+  "ModelMancerHQ/ModelMancer": {
+    "name": "ModelMancerHQ/ModelMancer",
+    "description": "Free Claude Code plugin that picks the model and effort for every task and helper agent: best quality at the lowest cost, learning from your outcomes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ModelMancerHQ",
+    "repoName": "ModelMancer",
+    "repoBranch": "main"
+  },
+  "sergiudanstan/superboris": {
+    "name": "sergiudanstan/superboris",
+    "description": "Skill-urile Claude Code graf + superboris: orchestrare de agen\u021bi LLM \u00een herdr",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sergiudanstan",
+    "repoName": "superboris",
+    "repoBranch": "main"
+  },
+  "bobusaurus123123/claude-agent-swarm": {
+    "name": "bobusaurus123123/claude-agent-swarm",
+    "description": "Claude Code mod: 25 specialised agents. On big tasks Claude asks to split the work among them; small ones it does alone.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bobusaurus123123",
+    "repoName": "claude-agent-swarm",
+    "repoBranch": "main"
+  },
+  "Perc1k/GroundWork": {
+    "name": "Perc1k/GroundWork",
+    "description": "Every project starts with a grilling. GroundWork interviews you, writes the brief, picks vetted agent skills, and cuts the slop from your code. Use it on a fresh idea or retrofit a project you're already deep in.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Perc1k",
+    "repoName": "GroundWork",
+    "repoBranch": "main"
+  },
+  "Toilal/cc-tty": {
+    "name": "Toilal/cc-tty",
+    "description": "Your Claude Code sessions, at home in your terminal: every session listed under your prompt, the one that needs you one key away; one session per repository; tabs, panes and dev servers from one prompt; everything bac...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Toilal",
+    "repoName": "cc-tty",
+    "repoBranch": "develop"
+  },
+  "beehexacorp/wp2cf": {
+    "name": "beehexacorp/wp2cf",
+    "description": "Agent Skill: migrate a WordPress site to a static Astro site on Cloudflare Workers - every URL kept, same look, verified and visually diffed before going live.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "beehexacorp",
+    "repoName": "wp2cf",
+    "repoBranch": "main"
+  },
+  "giovani-junior-dev/delega-opencode-tui": {
+    "name": "giovani-junior-dev/delega-opencode-tui",
+    "description": "Skill/plugin do Claude Code: o Claude \u00e9 o dev s\u00eanior e o OpenCode \u00e9 o dev. Abre a TUI do OpenCode j\u00e1 numa sess\u00e3o com nome, delega o ticket, l\u00ea o relat\u00f3rio, grava a rubrica de entrega e revisa at\u00e9 aprovar.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "giovani-junior-dev",
+    "repoName": "delega-opencode-tui",
+    "repoBranch": "main"
+  },
+  "con/skills": {
+    "name": "con/skills",
+    "description": "Agent skills for Claude Code, Codex and other agents, covering code-quality review, PR and CI maintenance, and project setup. From the Center for Open Neuroscience.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "con",
+    "repoName": "skills",
+    "repoBranch": "master"
+  },
+  "mauronofrio/BrowserFetch": {
+    "name": "mauronofrio/BrowserFetch",
+    "description": "Claude Code plugin that replaces WebFetch with real browser TLS/HTTP2 fingerprints (Chrome, Firefox, Safari) via curl-impersonate. No Python or Node required.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mauronofrio",
+    "repoName": "BrowserFetch",
+    "repoBranch": "main"
+  },
+  "alexadams6ix/imagera-skills": {
+    "name": "alexadams6ix/imagera-skills",
+    "description": "MCP server for image and video generation in Claude, Claude Code, Cursor and ChatGPT: the Imagera plugin adds the server plus 37 skills (product photos, ads, UGC, reels, Character IDs) to Claude Code, Codex, Cursor, C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alexadams6ix",
+    "repoName": "imagera-skills",
+    "repoBranch": "main"
+  },
+  "fachriaziz/polishup": {
+    "name": "fachriaziz/polishup",
+    "description": "An agent skill for catching AI slop in writing, UI, and code. Refine generic designs, vague copy, and overengineered implementations.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fachriaziz",
+    "repoName": "polishup",
+    "repoBranch": "main"
+  },
+  "quangapit/dbusvn-memory": {
+    "name": "quangapit/dbusvn-memory",
+    "description": "Long\u2011term memory helps AI hold onto things, learn on its own, and build up experience little by little each time it works. It\u2019s not something that happens all at once, you know, it just slowly adds up over every singl...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "quangapit",
+    "repoName": "dbusvn-memory",
+    "repoBranch": "main"
+  },
+  "nextcorebdofficial/sitewright": {
+    "name": "nextcorebdofficial/sitewright",
+    "description": "AI website builder skill for Claude Code, Codex and Cursor. Plans, designs, builds, tests and launches sites in any stack or CMS. By NextCore BD",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nextcorebdofficial",
+    "repoName": "sitewright",
+    "repoBranch": "main"
+  },
+  "IGModify/phasebar": {
+    "name": "IGModify/phasebar",
+    "description": "Live progress bar for Claude Code: tasks, todo list, subagents and background commands above the prompt. Community mod.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "IGModify",
+    "repoName": "phasebar",
+    "repoBranch": "main"
+  },
+  "joelnicolastorello/rustymem-db": {
+    "name": "joelnicolastorello/rustymem-db",
+    "description": "Token-frugal long-term memory for Claude Code in SQLite: compact session index, full-text search, keychain-backed credentials and autosave reminders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "joelnicolastorello",
+    "repoName": "rustymem-db",
+    "repoBranch": "main"
+  },
   "phnx-labs/rush-mcp": {
     "name": "rush-cloud",
     "description": "Hand a task to a cloud agent from Claude Code: it works in its own sandbox and returns a pull request, report, files or an answer. Six skills plus Rush's hosted MCP server (OAuth sign-in; needs a Rush account, $1 free usage).",
