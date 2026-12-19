@@ -8409,5 +8409,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "mldll/is-it-really-real": {
+    "owner": "mldll",
+    "name": "is-it-really-real",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Aleksander-Siebert/join-medicis-ressources": {
+    "owner": "Aleksander-Siebert",
+    "name": "join-medicis-ressources",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "rezzminator/handoff-compaction": {
+    "owner": "rezzminator",
+    "name": "handoff-compaction",
+    "branch": "develop",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
