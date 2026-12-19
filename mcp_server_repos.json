@@ -1,4 +1,11 @@
 {
+  "mintdotgg/mint-agent-skills": {
+    "owner": "mintdotgg",
+    "name": "mint-agent-skills",
+    "branch": "main",
+    "enabled": true,
+    "note": "Official Mint 3D agent skills and client configuration for the hosted Streamable HTTP MCP server at https://mcp.mint.gg/mcp (gg.mint.mcp/mcp). Generates and revises 3D GLB models from text or images and searches 8,500+ free CC0 3D models."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",
