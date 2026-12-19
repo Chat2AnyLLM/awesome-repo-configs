@@ -65041,5 +65041,112 @@
         "name": "rustymem-db",
         "branch": "main",
         "enabled": true
+    },
+    "OpenOSINT/OpenOSINT": {
+        "owner": "OpenOSINT",
+        "name": "OpenOSINT",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MustacheCase/zanadir": {
+        "owner": "MustacheCase",
+        "name": "zanadir",
+        "branch": "main",
+        "enabled": true
+    },
+    "Kaivian/ui-ux-agent-skills": {
+        "owner": "Kaivian",
+        "name": "ui-ux-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eulercodes/Flatee": {
+        "owner": "eulercodes",
+        "name": "Flatee",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "git-Jimit/fortisoar-playbook-builder": {
+        "owner": "git-Jimit",
+        "name": "fortisoar-playbook-builder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "marcosfariasdevops/claude-dev-skills": {
+        "owner": "marcosfariasdevops",
+        "name": "claude-dev-skills",
+        "branch": "dev",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mahdy-gribkov/arcana": {
+        "owner": "mahdy-gribkov",
+        "name": "arcana",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mrjeeves/AllMyStuff": {
+        "owner": "mrjeeves",
+        "name": "AllMyStuff",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "NEOWORLD-maker/portfolio": {
+        "owner": "NEOWORLD-maker",
+        "name": "portfolio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Kaiser0733/receipts": {
+        "owner": "Kaiser0733",
+        "name": "receipts",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "carnoba/cutflow": {
+        "owner": "carnoba",
+        "name": "cutflow",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Meerkatia/de-arsenal": {
+        "owner": "Meerkatia",
+        "name": "de-arsenal",
+        "branch": "main",
+        "enabled": true
+    },
+    "shopwareLabs/github-agent-tools": {
+        "owner": "shopwareLabs",
+        "name": "github-agent-tools",
+        "branch": "main",
+        "enabled": true
+    },
+    "niksavis/SWARM-IT": {
+        "owner": "niksavis",
+        "name": "SWARM-IT",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "artysan-code/kedalio": {
+        "owner": "artysan-code",
+        "name": "kedalio",
+        "branch": "release",
+        "enabled": true
+    },
+    "UsamaSarwar/mcp": {
+        "owner": "UsamaSarwar",
+        "name": "mcp",
+        "branch": "main",
+        "enabled": true
     }
 }
