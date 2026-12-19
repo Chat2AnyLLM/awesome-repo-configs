@@ -57360,6 +57360,114 @@
     "repoName": "rustymem-db",
     "repoBranch": "main"
   },
+  "OpenOSINT/OpenOSINT": {
+    "name": "OpenOSINT/OpenOSINT",
+    "description": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "OpenOSINT",
+    "repoName": "OpenOSINT",
+    "repoBranch": "main"
+  },
+  "MustacheCase/zanadir": {
+    "name": "MustacheCase/zanadir",
+    "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MustacheCase",
+    "repoName": "zanadir",
+    "repoBranch": "main"
+  },
+  "Kaivian/ui-ux-agent-skills": {
+    "name": "Kaivian/ui-ux-agent-skills",
+    "description": "Universal UI/UX Design Skills & Agent Plugin for Claude Code, Cursor, OpenAI Codex, Antigravity & Gemini CLI \u2014 Design Systems, Accessibility (WCAG), UX Audit, Responsive Layout & Motion.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Kaivian",
+    "repoName": "ui-ux-agent-skills",
+    "repoBranch": "main"
+  },
+  "git-Jimit/fortisoar-playbook-builder": {
+    "name": "git-Jimit/fortisoar-playbook-builder",
+    "description": "FortiSOAR Playbook Builder: Claude AI skill that generates importable FortiSOAR playbook JSON for SOC automation, incident response, phishing triage, IOC enrichment and FortiSIEM queries.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "git-Jimit",
+    "repoName": "fortisoar-playbook-builder",
+    "repoBranch": "main"
+  },
+  "marcosfariasdevops/claude-dev-skills": {
+    "name": "marcosfariasdevops/claude-dev-skills",
+    "description": "Claude Code skills for developers: UI compliance (KDE, GNOME, Material 3), Flatpak and native Linux packaging, and repo workflow (parallel issues, cleanup, setup)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "marcosfariasdevops",
+    "repoName": "claude-dev-skills",
+    "repoBranch": "dev"
+  },
+  "mahdy-gribkov/arcana": {
+    "name": "mahdy-gribkov/arcana",
+    "description": "SporeSec's open-source agent toolkit: 22 focused, tested skills for Claude Code, Cursor, Codex and Gemini, plus a CLI for budget-aware context curation.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mahdy-gribkov",
+    "repoName": "arcana",
+    "repoBranch": "master"
+  },
+  "mrjeeves/AllMyStuff": {
+    "name": "mrjeeves/AllMyStuff",
+    "description": "AllMyStuff.works, does yours?",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mrjeeves",
+    "repoName": "AllMyStuff",
+    "repoBranch": "main"
+  },
+  "Meerkatia/de-arsenal": {
+    "name": "Meerkatia/de-arsenal",
+    "description": "Your pipeline failed halfway. Pick up where it stopped. Data pipelines that resume after a crash and diff SQL changes before they publish. For Claude Code and Codex.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Meerkatia",
+    "repoName": "de-arsenal",
+    "repoBranch": "main"
+  },
+  "shopwareLabs/github-agent-tools": {
+    "name": "shopwareLabs/github-agent-tools",
+    "description": "GitHub CLI tools for AI coding agents, served over MCP. A read server and an opt-in write server for PRs, issues, CI runs, jobs, commits, search, labels, projects, releases, and repo files, plus hooks that redirect ra...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shopwareLabs",
+    "repoName": "github-agent-tools",
+    "repoBranch": "main"
+  },
+  "niksavis/SWARM-IT": {
+    "name": "niksavis/SWARM-IT",
+    "description": "The best plugin for professional rageprompting \ud83d\ude21",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "niksavis",
+    "repoName": "SWARM-IT",
+    "repoBranch": "main"
+  },
+  "artysan-code/kedalio": {
+    "name": "artysan-code/kedalio",
+    "description": "A self-hosted memory and task list for your AI assistants: one Go program, one encrypted SQLite database, one MCP connector.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "artysan-code",
+    "repoName": "kedalio",
+    "repoBranch": "release"
+  },
+  "UsamaSarwar/mcp": {
+    "name": "UsamaSarwar/mcp",
+    "description": "MCP Marketplace by Usama Sarwar: MCP servers, plugins and agent skills for any AI app (Claude, ChatGPT, Cursor and more), one folder per tool.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "UsamaSarwar",
+    "repoName": "mcp",
+    "repoBranch": "main"
+  },
   "phnx-labs/rush-mcp": {
     "name": "rush-cloud",
     "description": "Hand a task to a cloud agent from Claude Code: it works in its own sandbox and returns a pull request, report, files or an answer. Six skills plus Rush's hosted MCP server (OAuth sign-in; needs a Rush account, $1 free usage).",
