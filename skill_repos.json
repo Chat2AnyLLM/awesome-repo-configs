@@ -64901,5 +64901,11 @@
         "name": "cc-tty",
         "branch": "develop",
         "enabled": true
+    },
+    "giantpt/claude-migration": {
+        "owner": "giantpt",
+        "name": "claude-migration",
+        "branch": "main",
+        "enabled": true
     }
 }
