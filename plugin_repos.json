@@ -57269,5 +57269,95 @@
     "repoOwner": "Toilal",
     "repoName": "cc-tty",
     "repoBranch": "develop"
+  },
+  "beehexacorp/wp2cf": {
+    "name": "beehexacorp/wp2cf",
+    "description": "Agent Skill: migrate a WordPress site to a static Astro site on Cloudflare Workers - every URL kept, same look, verified and visually diffed before going live.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "beehexacorp",
+    "repoName": "wp2cf",
+    "repoBranch": "main"
+  },
+  "giovani-junior-dev/delega-opencode-tui": {
+    "name": "giovani-junior-dev/delega-opencode-tui",
+    "description": "Skill/plugin do Claude Code: o Claude \u00e9 o dev s\u00eanior e o OpenCode \u00e9 o dev. Abre a TUI do OpenCode j\u00e1 numa sess\u00e3o com nome, delega o ticket, l\u00ea o relat\u00f3rio, grava a rubrica de entrega e revisa at\u00e9 aprovar.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "giovani-junior-dev",
+    "repoName": "delega-opencode-tui",
+    "repoBranch": "main"
+  },
+  "con/skills": {
+    "name": "con/skills",
+    "description": "Agent skills for Claude Code, Codex and other agents, covering code-quality review, PR and CI maintenance, and project setup. From the Center for Open Neuroscience.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "con",
+    "repoName": "skills",
+    "repoBranch": "master"
+  },
+  "mauronofrio/BrowserFetch": {
+    "name": "mauronofrio/BrowserFetch",
+    "description": "Claude Code plugin that replaces WebFetch with real browser TLS/HTTP2 fingerprints (Chrome, Firefox, Safari) via curl-impersonate. No Python or Node required.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mauronofrio",
+    "repoName": "BrowserFetch",
+    "repoBranch": "main"
+  },
+  "alexadams6ix/imagera-skills": {
+    "name": "alexadams6ix/imagera-skills",
+    "description": "MCP server for image and video generation in Claude, Claude Code, Cursor and ChatGPT: the Imagera plugin adds the server plus 37 skills (product photos, ads, UGC, reels, Character IDs) to Claude Code, Codex, Cursor, C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alexadams6ix",
+    "repoName": "imagera-skills",
+    "repoBranch": "main"
+  },
+  "fachriaziz/polishup": {
+    "name": "fachriaziz/polishup",
+    "description": "An agent skill for catching AI slop in writing, UI, and code. Refine generic designs, vague copy, and overengineered implementations.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fachriaziz",
+    "repoName": "polishup",
+    "repoBranch": "main"
+  },
+  "quangapit/dbusvn-memory": {
+    "name": "quangapit/dbusvn-memory",
+    "description": "Long\u2011term memory helps AI hold onto things, learn on its own, and build up experience little by little each time it works. It\u2019s not something that happens all at once, you know, it just slowly adds up over every singl...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "quangapit",
+    "repoName": "dbusvn-memory",
+    "repoBranch": "main"
+  },
+  "nextcorebdofficial/sitewright": {
+    "name": "nextcorebdofficial/sitewright",
+    "description": "AI website builder skill for Claude Code, Codex and Cursor. Plans, designs, builds, tests and launches sites in any stack or CMS. By NextCore BD",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nextcorebdofficial",
+    "repoName": "sitewright",
+    "repoBranch": "main"
+  },
+  "IGModify/phasebar": {
+    "name": "IGModify/phasebar",
+    "description": "Live progress bar for Claude Code: tasks, todo list, subagents and background commands above the prompt. Community mod.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "IGModify",
+    "repoName": "phasebar",
+    "repoBranch": "main"
+  },
+  "joelnicolastorello/rustymem-db": {
+    "name": "joelnicolastorello/rustymem-db",
+    "description": "Token-frugal long-term memory for Claude Code in SQLite: compact session index, full-text search, keychain-backed credentials and autosave reminders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "joelnicolastorello",
+    "repoName": "rustymem-db",
+    "repoBranch": "main"
   }
 }

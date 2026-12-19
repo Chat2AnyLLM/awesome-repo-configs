@@ -64901,5 +64901,145 @@
         "name": "cc-tty",
         "branch": "develop",
         "enabled": true
+    },
+    "AlphaMao1/AlphaMao_Skills": {
+        "owner": "AlphaMao1",
+        "name": "AlphaMao_Skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "indie-dev-kevin/build-software": {
+        "owner": "indie-dev-kevin",
+        "name": "build-software",
+        "branch": "main",
+        "enabled": true
+    },
+    "beehexacorp/wp2cf": {
+        "owner": "beehexacorp",
+        "name": "wp2cf",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gupilleveldesigner/set-orchestration": {
+        "owner": "gupilleveldesigner",
+        "name": "set-orchestration",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "white-sand-grand/study-flow-skills": {
+        "owner": "white-sand-grand",
+        "name": "study-flow-skills",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "JardiniTsai/spider-web": {
+        "owner": "JardiniTsai",
+        "name": "spider-web",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "giovani-junior-dev/delega-opencode-tui": {
+        "owner": "giovani-junior-dev",
+        "name": "delega-opencode-tui",
+        "branch": "main",
+        "enabled": true
+    },
+    "zhamann/skills": {
+        "owner": "zhamann",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "con/skills": {
+        "owner": "con",
+        "name": "skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Visdenda/skills": {
+        "owner": "Visdenda",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mauronofrio/BrowserFetch": {
+        "owner": "mauronofrio",
+        "name": "BrowserFetch",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kubed-io/quick-mcp": {
+        "owner": "kubed-io",
+        "name": "quick-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "alexadams6ix/imagera-skills": {
+        "owner": "alexadams6ix",
+        "name": "imagera-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "fonewspyy/senior-engineer-skills": {
+        "owner": "fonewspyy",
+        "name": "senior-engineer-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xezom-labs/xezom-web-accessibility": {
+        "owner": "xezom-labs",
+        "name": "xezom-web-accessibility",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "fachriaziz/polishup": {
+        "owner": "fachriaziz",
+        "name": "polishup",
+        "branch": "main",
+        "enabled": true
+    },
+    "KTommy-star/survey-repo-builder": {
+        "owner": "KTommy-star",
+        "name": "survey-repo-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wildaxiang/wild-designer": {
+        "owner": "wildaxiang",
+        "name": "wild-designer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "quangapit/dbusvn-memory": {
+        "owner": "quangapit",
+        "name": "dbusvn-memory",
+        "branch": "main",
+        "enabled": true
+    },
+    "nextcorebdofficial/sitewright": {
+        "owner": "nextcorebdofficial",
+        "name": "sitewright",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "joelnicolastorello/rustymem-db": {
+        "owner": "joelnicolastorello",
+        "name": "rustymem-db",
+        "branch": "main",
+        "enabled": true
     }
 }
