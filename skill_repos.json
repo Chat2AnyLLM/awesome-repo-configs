@@ -65148,5 +65148,104 @@
         "name": "mcp",
         "branch": "main",
         "enabled": true
+    },
+    "mvanhorn/last30days-skill": {
+        "owner": "mvanhorn",
+        "name": "last30days-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "skillland-io/skills": {
+        "owner": "skillland-io",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "muyang520/MuReverse-AI-Agent": {
+        "owner": "muyang520",
+        "name": "MuReverse-AI-Agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nmayp/carpool": {
+        "owner": "nmayp",
+        "name": "carpool",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vaddisrinivas/framecraft": {
+        "owner": "vaddisrinivas",
+        "name": "framecraft",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Devilkil/social-media-ad-design-skill": {
+        "owner": "Devilkil",
+        "name": "social-media-ad-design-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sx4im/resultseal": {
+        "owner": "sx4im",
+        "name": "resultseal",
+        "branch": "master",
+        "enabled": true
+    },
+    "luckynee/memento": {
+        "owner": "luckynee",
+        "name": "memento",
+        "branch": "main",
+        "enabled": true
+    },
+    "rehancodes-web/rwrapper": {
+        "owner": "rehancodes-web",
+        "name": "rwrapper",
+        "branch": "main",
+        "enabled": true
+    },
+    "mldll/is-it-really-real": {
+        "owner": "mldll",
+        "name": "is-it-really-real",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "betterwia-byte/DeepThinkAI": {
+        "owner": "betterwia-byte",
+        "name": "DeepThinkAI",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Aleksander-Siebert/join-medicis-ressources": {
+        "owner": "Aleksander-Siebert",
+        "name": "join-medicis-ressources",
+        "branch": "main",
+        "enabled": true
+    },
+    "keel-trade/keel-trade": {
+        "owner": "keel-trade",
+        "name": "keel-trade",
+        "branch": "main",
+        "enabled": true
+    },
+    "mshmsh03/mshmsh-code": {
+        "owner": "mshmsh03",
+        "name": "mshmsh-code",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rezzminator/handoff-compaction": {
+        "owner": "rezzminator",
+        "name": "handoff-compaction",
+        "branch": "develop",
+        "enabled": true
     }
 }

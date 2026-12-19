@@ -57468,6 +57468,123 @@
     "repoName": "mcp",
     "repoBranch": "main"
   },
+  "mvanhorn/last30days-skill": {
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mvanhorn",
+    "repoName": "last30days-skill",
+    "repoBranch": "main"
+  },
+  "skillland-io/skills": {
+    "name": "skillland-io/skills",
+    "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "skillland-io",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "muyang520/MuReverse-AI-Agent": {
+    "name": "muyang520/MuReverse-AI-Agent",
+    "description": "AI-Native Mobile Reverse Engineering Agent Workbench (Rust + Tauri v2 + Go MuProxy MITM + C/SDL2 60FPS iOS/Android Mirroring + Multi-Engine AI Agent + 9 RE Skills & 50+ MCPs) | AI \u771f\u673a\u540c\u5c4f\u79fb\u52a8\u9006\u5411\u5de5\u4f5c\u53f0",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "muyang520",
+    "repoName": "MuReverse-AI-Agent",
+    "repoBranch": "main"
+  },
+  "nmayp/carpool": {
+    "name": "nmayp/carpool",
+    "description": "trying to make LLM calls cheaper while preserving quality (especially in Claude Code) :)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nmayp",
+    "repoName": "carpool",
+    "repoBranch": "main"
+  },
+  "vaddisrinivas/framecraft": {
+    "name": "vaddisrinivas/framecraft",
+    "description": "Claude skill + MCP config for demo video creation. Stitches playwright, ffmpeg, and edge-tts together. Not a framework \u2014 a recipe.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vaddisrinivas",
+    "repoName": "framecraft",
+    "repoBranch": "master"
+  },
+  "Devilkil/social-media-ad-design-skill": {
+    "name": "Devilkil/social-media-ad-design-skill",
+    "description": "Social media ad design skill for Claude Code and Codex. AI graphic design, creative direction and advertising: brief to finished Instagram ads, with Figma and Photoshop support and 2,900 studied references.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Devilkil",
+    "repoName": "social-media-ad-design-skill",
+    "repoBranch": "main"
+  },
+  "sx4im/resultseal": {
+    "name": "sx4im/resultseal",
+    "description": "Deterministic Python validation for AI-agent & MCP tool results. Block empty [], HTTP 200 errors, stale cache & partial outputs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sx4im",
+    "repoName": "resultseal",
+    "repoBranch": "master"
+  },
+  "luckynee/memento": {
+    "name": "luckynee/memento",
+    "description": "Local, searchable session memory for coding agents: OpenCode, Claude Code, Codex and Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "luckynee",
+    "repoName": "memento",
+    "repoBranch": "main"
+  },
+  "rehancodes-web/rwrapper": {
+    "name": "rehancodes-web/rwrapper",
+    "description": "a skill tree for Claude Code, so the right skill gets used when you have hundreds or thousands installed",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rehancodes-web",
+    "repoName": "rwrapper",
+    "repoBranch": "main"
+  },
+  "betterwia-byte/DeepThinkAI": {
+    "name": "betterwia-byte/DeepThinkAI",
+    "description": "Claude Code plugin that checks what Claude says it did against what it actually did: auditor, prohibition gate, repository probes. Local, no extra model calls.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "betterwia-byte",
+    "repoName": "DeepThinkAI",
+    "repoBranch": "main"
+  },
+  "Aleksander-Siebert/join-medicis-ressources": {
+    "name": "Aleksander-Siebert/join-medicis-ressources",
+    "description": "Join M\u00e9dicis, la plateforme gratuite et open source de ressources IA pour les marketeurs francophones. Retrouvez des Skills, MCP, workflows et agents IA pour Claude, ChatGPT, Gemini, Mistral, Dust, Grok bot, etc...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Aleksander-Siebert",
+    "repoName": "join-medicis-ressources",
+    "repoBranch": "main"
+  },
+  "keel-trade/keel-trade": {
+    "name": "keel-trade/keel-trade",
+    "description": "Keel: MCP server, CLI, skills and Claude/Codex plugins to research, backtest and paper-trade Hyperliquid strategies with AI agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "keel-trade",
+    "repoName": "keel-trade",
+    "repoBranch": "main"
+  },
+  "rezzminator/handoff-compaction": {
+    "name": "rezzminator/handoff-compaction",
+    "description": "Compaction for Claude Code where the model writes its own frontier: the main chat and every sub-agent compact through one tool, and the newest messages after the call stay verbatim.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rezzminator",
+    "repoName": "handoff-compaction",
+    "repoBranch": "develop"
+  },
   "phnx-labs/rush-mcp": {
     "name": "rush-cloud",
     "description": "Hand a task to a cloud agent from Claude Code: it works in its own sandbox and returns a pull request, report, files or an answer. Six skills plus Rush's hosted MCP server (OAuth sign-in; needs a Rush account, $1 free usage).",
