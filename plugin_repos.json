@@ -1,4 +1,13 @@
 {
+  "francis-lhj1994/eu-einvoice-skill": {
+    "name": "eu-einvoice-skill",
+    "description": "European EN 16931 e-invoicing (XRechnung 3.0, Factur-X 1.07 ISO 19005-3 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF FA(3)), TypeCode 381 credit notes, EU VAT / GoBD SHA-256 audit archives, DATEV EXTF / French FEC, and ISO 20022 SEPA pain.001 / pain.008 / camt.053 skill + keyless 12-tool Remote MCP (https://levelpdf.com/mcp). MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "francis-lhj1994",
+    "repoName": "eu-einvoice-skill",
+    "repoBranch": "master"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",

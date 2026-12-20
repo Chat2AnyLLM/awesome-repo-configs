@@ -1,4 +1,12 @@
 {
+  "francis-lhj1994/levelpdf-mcp": {
+    "owner": "francis-lhj1994",
+    "name": "levelpdf-mcp",
+    "branch": "master",
+    "enabled": true,
+    "serverName": "io.github.francis-lhj1994/levelpdf-mcp",
+    "note": "Zero-dependency local stdio / GHCR Docker MCP server and stateless Streamable HTTP Remote MCP at https://levelpdf.com/mcp (12 tools, no API key required): European EN 16931 e-invoice validation & auto-fix, TypeCode 381 credit notes, EU VAT return (UStVA/CA3/BTW/ZM) & GoBD GDPdU SHA-256 manifests, DATEV EXTF / French FEC accounting export, ISO 20022 SEPA pain.001 / pain.008 / camt.053, and offline 9-country EU VAT / Peppol EAS check-digit math. MIT."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",

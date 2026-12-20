@@ -1,4 +1,11 @@
 {
+    "francis-lhj1994/eu-einvoice-skill": {
+        "owner": "francis-lhj1994",
+        "name": "eu-einvoice-skill",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
