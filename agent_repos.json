@@ -8458,5 +8458,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "zeikar/dotomata": {
+    "owner": "zeikar",
+    "name": "dotomata",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
