@@ -65463,5 +65463,126 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "doorlessai/explainer-video": {
+        "owner": "doorlessai",
+        "name": "explainer-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zouchenzhen/thesis-defense-pptx-skill": {
+        "owner": "zouchenzhen",
+        "name": "thesis-defense-pptx-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gokalpgecekusu/artcraft-skills": {
+        "owner": "gokalpgecekusu",
+        "name": "artcraft-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "37degree-studio/linejig": {
+        "owner": "37degree-studio",
+        "name": "linejig",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zeikar/dotomata": {
+        "owner": "zeikar",
+        "name": "dotomata",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "adidacta/pmf-detective": {
+        "owner": "adidacta",
+        "name": "pmf-detective",
+        "branch": "main",
+        "enabled": true
+    },
+    "memoryplugin/agent-skills": {
+        "owner": "memoryplugin",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "intiquesoftware/vet-this": {
+        "owner": "intiquesoftware",
+        "name": "vet-this",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "imnayakshubham/clean-engineering": {
+        "owner": "imnayakshubham",
+        "name": "clean-engineering",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zaffre001/woora": {
+        "owner": "zaffre001",
+        "name": "woora",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "chen9965/skillblock": {
+        "owner": "chen9965",
+        "name": "skillblock",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mjie159357-svg/car-poster-studio": {
+        "owner": "mjie159357-svg",
+        "name": "car-poster-studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Dani-Devlop/Auto_Trade_Skill": {
+        "owner": "Dani-Devlop",
+        "name": "Auto_Trade_Skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "nankotsu1/my-claude-toolkit": {
+        "owner": "nankotsu1",
+        "name": "my-claude-toolkit",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "wesleysmyth/receipts": {
+        "owner": "wesleysmyth",
+        "name": "receipts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mmgh900/crewcall": {
+        "owner": "mmgh900",
+        "name": "crewcall",
+        "branch": "main",
+        "enabled": true
+    },
+    "target1m/golviva-mcp": {
+        "owner": "target1m",
+        "name": "golviva-mcp",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "frqnkcommerciale-ops/team-workflow": {
+        "owner": "frqnkcommerciale-ops",
+        "name": "team-workflow",
+        "branch": "main",
+        "enabled": true
     }
 }

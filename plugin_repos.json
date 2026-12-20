@@ -57810,6 +57810,105 @@
     "repoName": "substance",
     "repoBranch": "main"
   },
+  "doorlessai/explainer-video": {
+    "name": "doorlessai/explainer-video",
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "doorlessai",
+    "repoName": "explainer-video",
+    "repoBranch": "main"
+  },
+  "37degree-studio/linejig": {
+    "name": "37degree-studio/linejig",
+    "description": "Interactive 3D line illustrations for your product site or app: an open-source agent skill, engine and styles for three.js. Tested in Claude Code and Codex CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "37degree-studio",
+    "repoName": "linejig",
+    "repoBranch": "main"
+  },
+  "zeikar/dotomata": {
+    "name": "zeikar/dotomata",
+    "description": "AI pixel art sprite generator for 2D games. Turn a character description or concept art into a validated, animated sprite sheet with the Codex plugin, Claude Code plugin or Python CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zeikar",
+    "repoName": "dotomata",
+    "repoBranch": "main"
+  },
+  "adidacta/pmf-detective": {
+    "name": "adidacta/pmf-detective",
+    "description": "Map your market assumptions and test the riskiest first: who it is for, why they would care, the offer, and the experiment. A Claude Code plugin with a visual playground.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "adidacta",
+    "repoName": "pmf-detective",
+    "repoBranch": "main"
+  },
+  "memoryplugin/agent-skills": {
+    "name": "memoryplugin/agent-skills",
+    "description": "One memory. Every AI. Agent skill + Claude Code plugin that teaches AI agents to use the user's MemoryPlugin long-term memory automatically.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "memoryplugin",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
+  },
+  "krishansubudhi/ratchet": {
+    "name": "krishansubudhi/ratchet",
+    "description": "Keeps coding agents from bloating your repo.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "krishansubudhi",
+    "repoName": "ratchet",
+    "repoBranch": "main"
+  },
+  "zaffre001/woora": {
+    "name": "zaffre001/woora",
+    "description": "2D skeletal animation for AI agents and Unity. Rig a layered PSD/PNG character from one text file: hair physics, head turns, IK, outfits. Open-source alternative to Spine and Live2D workflows.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zaffre001",
+    "repoName": "woora",
+    "repoBranch": "main"
+  },
+  "wesleysmyth/receipts": {
+    "name": "wesleysmyth/receipts",
+    "description": "Claude Code skills that make agents show their receipts: stop hooks on red tests, CI waiters, eval-driven skill tuning.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wesleysmyth",
+    "repoName": "receipts",
+    "repoBranch": "main"
+  },
+  "mmgh900/crewcall": {
+    "name": "mmgh900/crewcall",
+    "description": "Know what your Claude Code sessions did, decided, and need from you. One command, no model, no tokens. Plus live standups in your browser.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mmgh900",
+    "repoName": "crewcall",
+    "repoBranch": "main"
+  },
+  "target1m/golviva-mcp": {
+    "name": "target1m/golviva-mcp",
+    "description": "Football match predictions, player valuations, live scores, league tables, stat leaders and transfer news for Claude, ChatGPT and any MCP client.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "target1m",
+    "repoName": "golviva-mcp",
+    "repoBranch": "master"
+  },
+  "frqnkcommerciale-ops/team-workflow": {
+    "name": "frqnkcommerciale-ops/team-workflow",
+    "description": "Plugin globale di workflow aziendale per Claude CLI e OpenCode CLI: pianificazione, verifica e pull request pulite su ogni progetto.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "frqnkcommerciale-ops",
+    "repoName": "team-workflow",
+    "repoBranch": "main"
+  },
   "phnx-labs/rush-mcp": {
     "name": "rush-cloud",
     "description": "Hand a task to a cloud agent from Claude Code: it works in its own sandbox and returns a pull request, report, files or an answer. Six skills plus Rush's hosted MCP server (OAuth sign-in; needs a Rush account, $1 free usage).",
