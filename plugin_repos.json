@@ -58016,5 +58016,14 @@
     "repoOwner": "elizadoltu",
     "repoName": "keelwright",
     "repoBranch": "main"
+  },
+  "phnx-labs/rush-mcp": {
+    "name": "rush-cloud",
+    "description": "Hand a task to a cloud agent from Claude Code: it works in its own sandbox and returns a pull request, report, files or an answer. Six skills plus Rush's hosted MCP server (OAuth sign-in; needs a Rush account, $1 free usage).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "phnx-labs",
+    "repoName": "rush-mcp",
+    "repoBranch": "main"
   }
 }
