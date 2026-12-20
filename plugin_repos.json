@@ -57710,5 +57710,104 @@
     "repoOwner": "LuCazzola",
     "repoName": "parallax",
     "repoBranch": "main"
+  },
+  "Dipeshpal/dipesh-skills": {
+    "name": "Dipeshpal/dipesh-skills",
+    "description": "General-purpose agent skills for software delivery (Claude Code, Codex, any SKILL.md agent).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Dipeshpal",
+    "repoName": "dipesh-skills",
+    "repoBranch": "main"
+  },
+  "malenaaza/video-editor-skill": {
+    "name": "malenaaza/video-editor-skill",
+    "description": "Claude Code plugin that edits talking-head Reels, TikToks, Shorts and YouTube videos on your own computer: cuts, captions, graphics, voice cleanup, retouch, ready-to-post pack",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "malenaaza",
+    "repoName": "video-editor-skill",
+    "repoBranch": "main"
+  },
+  "kyroco/masthead": {
+    "name": "kyroco/masthead",
+    "description": "A Claude Code plugin: hand it a list of GitHub or Linear issues and it builds, reviews and lands them, with a foreman, workers, blind reviewers and gates that keep the rules.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kyroco",
+    "repoName": "masthead",
+    "repoBranch": "main"
+  },
+  "viamindev/cgPilot": {
+    "name": "viamindev/cgPilot",
+    "description": "A Blender skill for Codex and Claude Code. Artists direct the shot in an editable 3D scene. AI helps with asset searches, file setup and render checks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "viamindev",
+    "repoName": "cgPilot",
+    "repoBranch": "main"
+  },
+  "whereisdw/ward": {
+    "name": "whereisdw/ward",
+    "description": "See what your AI coding agents (Claude Code, Codex) already did on your Mac \u2014 secret files, leaked keys, rm -rf, network calls. Read-only, single Rust binary.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "whereisdw",
+    "repoName": "ward",
+    "repoBranch": "main"
+  },
+  "JoshuaOliphant/compost": {
+    "name": "JoshuaOliphant/compost",
+    "description": "One software-engineering workflow for Claude Code: spec, slice, implement, finish. Rebuilt from public skill collections, upstreams tracked.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JoshuaOliphant",
+    "repoName": "compost",
+    "repoBranch": "main"
+  },
+  "ccLuckysun/justplan": {
+    "name": "ccLuckysun/justplan",
+    "description": "Plan-first, step-by-step AI coding workflow: recursive splitting, human-in-the-loop acceptance, and local Git isolation. 5 zero-dependency SKILL.md skills for Claude Code, Codex, Cursor & Antigravity (EN/ZH).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ccLuckysun",
+    "repoName": "justplan",
+    "repoBranch": "main"
+  },
+  "lucas-gonzales-dev/pkgpls": {
+    "name": "lucas-gonzales-dev/pkgpls",
+    "description": "Your AI agent stops guessing Linux packages: when a command fails for a missing library, it gets the real package, checked against the distro's signed repositories. Claude Code plugin, MCP server and CLI, 22 distro re...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lucas-gonzales-dev",
+    "repoName": "pkgpls",
+    "repoBranch": "main"
+  },
+  "2millerhenry/anvil-for-claude-code": {
+    "name": "2millerhenry/anvil-for-claude-code",
+    "description": "Let Claude Code run. Your rules hold. Anvil checks every action Claude Code takes before it runs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "2millerhenry",
+    "repoName": "anvil-for-claude-code",
+    "repoBranch": "main"
+  },
+  "vuldin/yapa": {
+    "name": "vuldin/yapa",
+    "description": "Yet Another Personal Assistant",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vuldin",
+    "repoName": "yapa",
+    "repoBranch": "main"
+  },
+  "satoseino/substance": {
+    "name": "satoseino/substance",
+    "description": "Personal dotfiles and Claude Code skills for AI-assisted work.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "satoseino",
+    "repoName": "substance",
+    "repoBranch": "main"
   }
 }

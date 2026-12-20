@@ -8444,5 +8444,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "kyroco/masthead": {
+    "owner": "kyroco",
+    "name": "masthead",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "viamindev/cgPilot": {
+    "owner": "viamindev",
+    "name": "cgPilot",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
