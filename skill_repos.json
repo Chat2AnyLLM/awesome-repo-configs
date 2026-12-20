@@ -65463,5 +65463,12 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "wesleysmyth/receipts": {
+        "owner": "wesleysmyth",
+        "name": "receipts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
