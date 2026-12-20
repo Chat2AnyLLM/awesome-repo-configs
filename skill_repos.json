@@ -65352,5 +65352,116 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "LearnPrompt/carl-design": {
+        "owner": "LearnPrompt",
+        "name": "carl-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Dipeshpal/dipesh-skills": {
+        "owner": "Dipeshpal",
+        "name": "dipesh-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "malenaaza/video-editor-skill": {
+        "owner": "malenaaza",
+        "name": "video-editor-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "kyroco/masthead": {
+        "owner": "kyroco",
+        "name": "masthead",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JS-banana/jkk-skills": {
+        "owner": "JS-banana",
+        "name": "jkk-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "viamindev/cgPilot": {
+        "owner": "viamindev",
+        "name": "cgPilot",
+        "branch": "main",
+        "enabled": true
+    },
+    "JoshuaOliphant/compost": {
+        "owner": "JoshuaOliphant",
+        "name": "compost",
+        "branch": "main",
+        "enabled": true
+    },
+    "ccLuckysun/justplan": {
+        "owner": "ccLuckysun",
+        "name": "justplan",
+        "branch": "main",
+        "enabled": true
+    },
+    "tokensflow/tasteux": {
+        "owner": "tokensflow",
+        "name": "tasteux",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "posttab/posttab-mcp": {
+        "owner": "posttab",
+        "name": "posttab-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vuldin/yapa": {
+        "owner": "vuldin",
+        "name": "yapa",
+        "branch": "main",
+        "enabled": true
+    },
+    "MrErov/idea-gatekeeper": {
+        "owner": "MrErov",
+        "name": "idea-gatekeeper",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "kichoi37-byte/fathom-coach": {
+        "owner": "kichoi37-byte",
+        "name": "fathom-coach",
+        "branch": "main",
+        "enabled": true
+    },
+    "SunVerdir/atsunari-sugano-skill": {
+        "owner": "SunVerdir",
+        "name": "atsunari-sugano-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "satoseino/substance": {
+        "owner": "satoseino",
+        "name": "substance",
+        "branch": "main",
+        "enabled": true
+    },
+    "lalawgwg99/seo-audit-skill": {
+        "owner": "lalawgwg99",
+        "name": "seo-audit-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JS-banana/native-mac-kit": {
+        "owner": "JS-banana",
+        "name": "native-mac-kit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
