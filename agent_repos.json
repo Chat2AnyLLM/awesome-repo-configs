@@ -8465,5 +8465,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "cbeeswax/karkhana": {
+    "owner": "cbeeswax",
+    "name": "karkhana",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "itailiors/donewell": {
+    "owner": "itailiors",
+    "name": "donewell",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "elizadoltu/keelwright": {
+    "owner": "elizadoltu",
+    "name": "keelwright",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

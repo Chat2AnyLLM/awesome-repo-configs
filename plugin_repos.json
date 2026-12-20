@@ -57908,5 +57908,113 @@
     "repoOwner": "frqnkcommerciale-ops",
     "repoName": "team-workflow",
     "repoBranch": "main"
+  },
+  "cbeeswax/karkhana": {
+    "name": "cbeeswax/karkhana",
+    "description": "Karkhana, the software factory for Claude Code: GitHub issues in, reviewed pull requests out.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cbeeswax",
+    "repoName": "karkhana",
+    "repoBranch": "main"
+  },
+  "msr2604/readytoship": {
+    "name": "msr2604/readytoship",
+    "description": "Lists what in your Android or iOS app breaks under the app stores' current rules.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "msr2604",
+    "repoName": "readytoship",
+    "repoBranch": "main"
+  },
+  "Harrypatria/proof-cv": {
+    "name": "Harrypatria/proof-cv",
+    "description": "A cross-platform AI career and academic application skill. It combines specialised subskills, evidence-based workflows, and practical templates to help create credible, tailored CVs, compelling applications, and inter...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Harrypatria",
+    "repoName": "proof-cv",
+    "repoBranch": "main"
+  },
+  "itailiors/donewell": {
+    "name": "itailiors/donewell",
+    "description": "A Claude Code setup that won't say done until it has checked: a short brief before edits, proof before \"done\", handoffs for long sessions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "itailiors",
+    "repoName": "donewell",
+    "repoBranch": "main"
+  },
+  "UltimaPhoenix/dev-coach": {
+    "name": "UltimaPhoenix/dev-coach",
+    "description": "Learn what you don't know yet from the code your AI agent writes. Free and secure by design, for Claude Code, Claude Desktop, Gemini CLI & Codex \u2014 one lesson at a time.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "UltimaPhoenix",
+    "repoName": "dev-coach",
+    "repoBranch": "main"
+  },
+  "Sparkey-AI/sparkey-reflect": {
+    "name": "Sparkey-AI/sparkey-reflect",
+    "description": "Local analysis of your Claude Code sessions: scores 7 dimensions of how you work with the assistant (prompts, context, conversation flow, tools, rule files, session patterns, outcomes) and turns them into coaching ins...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sparkey-AI",
+    "repoName": "sparkey-reflect",
+    "repoBranch": "main"
+  },
+  "Leon24k/caveman-indonesia": {
+    "name": "Leon24k/caveman-indonesia",
+    "description": "irit is a caveman-inspired agent skill that makes your AI coding agent reply in terse Indonesian. Three modes: singkat (plain dense Indonesian), jaksel (South Jakarta Indonesian-English mix), and sunda (Bandung Sundan...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Leon24k",
+    "repoName": "caveman-indonesia",
+    "repoBranch": "main"
+  },
+  "gusgordon/ignav-skill": {
+    "name": "gusgordon/ignav-skill",
+    "description": "Official Ignav agent skill and MCP examples for live flight prices and booking links",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gusgordon",
+    "repoName": "ignav-skill",
+    "repoBranch": "main"
+  },
+  "arpinivieira/canada-stem-jobs": {
+    "name": "arpinivieira/canada-stem-jobs",
+    "description": "A free list of science and engineering jobs in Canada, updated every morning from Job Bank and employer career sites. Software and IT jobs are left out. It also has an AI skill that matches your resume to the jobs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "arpinivieira",
+    "repoName": "canada-stem-jobs",
+    "repoBranch": "main"
+  },
+  "yes-this-app/dsh-plugin-tongkuan": {
+    "name": "yes-this-app/dsh-plugin-tongkuan",
+    "description": "\u540c\u6b3e YesThis \u00b7 DeepSeek Harness (DSH) \u63d2\u4ef6\uff0c\u652f\u6301 Claude Code \u548c Codex\u3002\u641c 1,000+ \u4e2a\u521b\u4f5c\u6848\u4f8b\uff0c\u6362\u4e3b\u9898\u5199\u6d77\u62a5\u63d0\u793a\u8bcd\u3001PPT \u5927\u7eb2\u548c\u77ed\u89c6\u9891\u811a\u672c\uff0c\u4e5f\u80fd\u67e5 AI \u5de5\u5177\u3001\u63d0\u793a\u8bcd\u4e0e\u6280\u80fd\u3002Agent skill for creative briefs, poster prompts, slide decks and video storyboards. Build a bilingua...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yes-this-app",
+    "repoName": "dsh-plugin-tongkuan",
+    "repoBranch": "main"
+  },
+  "tmerrien/swe-assistant": {
+    "name": "tmerrien/swe-assistant",
+    "description": "Claude Code plugin: 50 skills from the software engineering literature, brought in at decision points.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tmerrien",
+    "repoName": "swe-assistant",
+    "repoBranch": "main"
+  },
+  "elizadoltu/keelwright": {
+    "name": "elizadoltu/keelwright",
+    "description": "A Claude Code plugin that takes a project from idea or specs to project documents, a scaffolded repository and a project-specific Claude setup, with review gates where you edit the documents before the pipeline contin...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "elizadoltu",
+    "repoName": "keelwright",
+    "repoBranch": "main"
   }
 }
