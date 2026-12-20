@@ -1,4 +1,20 @@
 {
+  "Aturio/pasal-id-mcp": {
+    "owner": "Aturio",
+    "name": "pasal-id-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.Aturio/pasal-id-mcp",
+    "note": "Hosted OAuth 2.1 Streamable HTTP MCP server (https://mcp.pasal.id/mcp) for grounded Indonesian legislation and Constitutional Court (MK) decisions with source-linked citations."
+  },
+  "Aturio/aturio-readers": {
+    "owner": "Aturio",
+    "name": "aturio-readers",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.Aturio/laws-sg",
+    "note": "Hosted OAuth 2.1 Streamable HTTP MCP servers and plugin marketplace for Singapore (laws.sg/mcp), Malaysia (mylaw.my/mcp), Brunei (bruneilaws.com/mcp), and Sri Lanka (srilaws.com/mcp)."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",

@@ -1,4 +1,11 @@
 {
+    "Aturio/pasal-id-mcp": {
+        "owner": "Aturio",
+        "name": "pasal-id-mcp",
+        "branch": "main",
+        "skillsPath": "plugins/claude-code/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
