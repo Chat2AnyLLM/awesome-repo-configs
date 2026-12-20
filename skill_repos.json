@@ -65584,5 +65584,111 @@
         "name": "team-workflow",
         "branch": "main",
         "enabled": true
+    },
+    "cbeeswax/karkhana": {
+        "owner": "cbeeswax",
+        "name": "karkhana",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "msr2604/readytoship": {
+        "owner": "msr2604",
+        "name": "readytoship",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LeanOS-Technologies/strategy": {
+        "owner": "LeanOS-Technologies",
+        "name": "strategy",
+        "branch": "main",
+        "enabled": true
+    },
+    "HeiGeAi/HeiGe-Resume": {
+        "owner": "HeiGeAi",
+        "name": "HeiGe-Resume",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Harrypatria/proof-cv": {
+        "owner": "Harrypatria",
+        "name": "proof-cv",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "itailiors/donewell": {
+        "owner": "itailiors",
+        "name": "donewell",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "UltimaPhoenix/dev-coach": {
+        "owner": "UltimaPhoenix",
+        "name": "dev-coach",
+        "branch": "main",
+        "enabled": true
+    },
+    "Leon24k/caveman-indonesia": {
+        "owner": "Leon24k",
+        "name": "caveman-indonesia",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "epic-coder97/no-sidequests": {
+        "owner": "epic-coder97",
+        "name": "no-sidequests",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "gusgordon/ignav-skill": {
+        "owner": "gusgordon",
+        "name": "ignav-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arpinivieira/canada-stem-jobs": {
+        "owner": "arpinivieira",
+        "name": "canada-stem-jobs",
+        "branch": "main",
+        "enabled": true
+    },
+    "yes-this-app/dsh-plugin-tongkuan": {
+        "owner": "yes-this-app",
+        "name": "dsh-plugin-tongkuan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Abhay557/skills": {
+        "owner": "Abhay557",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "saymi313/cartoon-story-reel": {
+        "owner": "saymi313",
+        "name": "cartoon-story-reel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "tmerrien/swe-assistant": {
+        "owner": "tmerrien",
+        "name": "swe-assistant",
+        "branch": "main",
+        "enabled": true
+    },
+    "elizadoltu/keelwright": {
+        "owner": "elizadoltu",
+        "name": "keelwright",
+        "branch": "main",
+        "enabled": true
     }
 }
