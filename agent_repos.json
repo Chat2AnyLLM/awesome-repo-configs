@@ -8486,5 +8486,47 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "rohitg00/awesome-claude-code-toolkit": {
+    "owner": "rohitg00",
+    "name": "awesome-claude-code-toolkit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "primeline-ai/evolving-lite": {
+    "owner": "primeline-ai",
+    "name": "evolving-lite",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "tbogdan/llm-orchestrator": {
+    "owner": "tbogdan",
+    "name": "llm-orchestrator",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "xmejkal/spark": {
+    "owner": "xmejkal",
+    "name": "spark",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "JoDi-SDD/JoDi-SDD": {
+    "owner": "JoDi-SDD",
+    "name": "JoDi-SDD",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Aliquanto3/agent-cost-kit": {
+    "owner": "Aliquanto3",
+    "name": "agent-cost-kit",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

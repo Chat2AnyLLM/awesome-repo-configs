@@ -65690,5 +65690,86 @@
         "name": "keelwright",
         "branch": "main",
         "enabled": true
+    },
+    "rohitg00/awesome-claude-code-toolkit": {
+        "owner": "rohitg00",
+        "name": "awesome-claude-code-toolkit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "goul4rt/lgpd-skills": {
+        "owner": "goul4rt",
+        "name": "lgpd-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "primeline-ai/evolving-lite": {
+        "owner": "primeline-ai",
+        "name": "evolving-lite",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ilkemerol/foreman": {
+        "owner": "ilkemerol",
+        "name": "foreman",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "subhi229/self-updating-model-router": {
+        "owner": "subhi229",
+        "name": "self-updating-model-router",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "tbogdan/llm-orchestrator": {
+        "owner": "tbogdan",
+        "name": "llm-orchestrator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ibennani/wear-os-watch-builder": {
+        "owner": "ibennani",
+        "name": "wear-os-watch-builder",
+        "branch": "main",
+        "enabled": true
+    },
+    "pawelmamcarz/neuroscience-design": {
+        "owner": "pawelmamcarz",
+        "name": "neuroscience-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xmejkal/spark": {
+        "owner": "xmejkal",
+        "name": "spark",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JoDi-SDD/JoDi-SDD": {
+        "owner": "JoDi-SDD",
+        "name": "JoDi-SDD",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "miraifi/mirai": {
+        "owner": "miraifi",
+        "name": "mirai",
+        "branch": "main",
+        "enabled": true
+    },
+    "Aliquanto3/agent-cost-kit": {
+        "owner": "Aliquanto3",
+        "name": "agent-cost-kit",
+        "branch": "master",
+        "enabled": true
     }
 }

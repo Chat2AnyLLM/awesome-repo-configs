@@ -58016,5 +58016,122 @@
     "repoOwner": "elizadoltu",
     "repoName": "keelwright",
     "repoBranch": "main"
+  },
+  "rohitg00/awesome-claude-code-toolkit": {
+    "name": "rohitg00/awesome-claude-code-toolkit",
+    "description": "A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rohitg00",
+    "repoName": "awesome-claude-code-toolkit",
+    "repoBranch": "main"
+  },
+  "goul4rt/lgpd-skills": {
+    "name": "goul4rt/lgpd-skills",
+    "description": "Agent Skills de conformidade LGPD (Lei 13.709/2018), resolu\u00e7\u00f5es ANPD e ECA Digital (Lei 15.211/2025) \u2014 instal\u00e1veis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "goul4rt",
+    "repoName": "lgpd-skills",
+    "repoBranch": "main"
+  },
+  "ilkemerol/foreman": {
+    "name": "ilkemerol/foreman",
+    "description": "Orchestrator mode for Claude Code: the main session plans and delegates the work to subagents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ilkemerol",
+    "repoName": "foreman",
+    "repoBranch": "main"
+  },
+  "Rare-Works/game-assets": {
+    "name": "Rare-Works/game-assets",
+    "description": "MCP server and Claude Code plugin: AI agents find, preview and place free CC0 game art that fits your game, with the license checked and recorded",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Rare-Works",
+    "repoName": "game-assets",
+    "repoBranch": "main"
+  },
+  "tbogdan/llm-orchestrator": {
+    "name": "tbogdan/llm-orchestrator",
+    "description": "Write /task once \u2014 it plans the work, shards it across parallel subagents, gates every phase and verifies before claiming done. Claude Code, Codex, OpenCode, Kilo.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tbogdan",
+    "repoName": "llm-orchestrator",
+    "repoBranch": "main"
+  },
+  "ibennani/wear-os-watch-builder": {
+    "name": "ibennani/wear-os-watch-builder",
+    "description": "Claude skill: describe a Wear OS watch face or small app in plain words, and Claude designs, builds and installs it on your watch over Wi-Fi. No Android Studio, no Gradle.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ibennani",
+    "repoName": "wear-os-watch-builder",
+    "repoBranch": "main"
+  },
+  "pawelmamcarz/neuroscience-design": {
+    "name": "pawelmamcarz/neuroscience-design",
+    "description": "Why did they tap twice? A UX review skill for coding agents. Catch confusing choices, silent waits and misleading feedback before you ship.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "pawelmamcarz",
+    "repoName": "neuroscience-design",
+    "repoBranch": "main"
+  },
+  "xmejkal/spark": {
+    "name": "xmejkal/spark",
+    "description": "Claude Code plugin: from a list of modules to a checked board, for gadgets built from an ESP32 dev board \u2014 refusing rather than guessing",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "xmejkal",
+    "repoName": "spark",
+    "repoBranch": "main"
+  },
+  "JoDi-SDD/JoDi-SDD": {
+    "name": "JoDi-SDD/JoDi-SDD",
+    "description": "Spec-driven development for Claude Code, as a plugin: specs, plans, checked tasks, spikes as interviews, parallel-session claims, and requirement traceability.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JoDi-SDD",
+    "repoName": "JoDi-SDD",
+    "repoBranch": "main"
+  },
+  "parasxos/claude-plugins": {
+    "name": "parasxos/claude-plugins",
+    "description": "Personal Claude Code plugin marketplace",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "parasxos",
+    "repoName": "claude-plugins",
+    "repoBranch": "main"
+  },
+  "miraifi/mirai": {
+    "name": "miraifi/mirai",
+    "description": "Credit for AI agents on Robinhood Chain. ERC-8004 agents borrow USDG, every repayment lays a public block.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "miraifi",
+    "repoName": "mirai",
+    "repoBranch": "main"
+  },
+  "zyx1121/secret-mod": {
+    "name": "zyx1121/secret-mod",
+    "description": "Claude Code mod: credentials in the macOS keychain that Claude uses without seeing",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zyx1121",
+    "repoName": "secret-mod",
+    "repoBranch": "main"
+  },
+  "Aliquanto3/agent-cost-kit": {
+    "name": "Aliquanto3/agent-cost-kit",
+    "description": "Plugin Claude Code pour d\u00e9velopper par agents sans faire exploser la facture : agents rout\u00e9s par r\u00f4le, contr\u00f4le rapide, mesure du co\u00fbt r\u00e9el depuis les transcriptions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Aliquanto3",
+    "repoName": "agent-cost-kit",
+    "repoBranch": "master"
   }
 }
