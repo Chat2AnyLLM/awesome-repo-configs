@@ -65894,5 +65894,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "healthvietnam/healthvietnam.com": {
+        "owner": "healthvietnam",
+        "name": "healthvietnam.com",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

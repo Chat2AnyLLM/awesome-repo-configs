@@ -742,5 +742,12 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "healthvietnam/healthvietnam.com": {
+    "owner": "healthvietnam",
+    "name": "healthvietnam.com",
+    "branch": "main",
+    "enabled": true,
+    "note": "Zero-auth remote Streamable HTTP MCP server (https://healthvietnam.com/mcp) providing 12 read-only multilingual medical search, 60 validated clinical calculators, 52 health quiz methodologies, knowledge graph, and 134,700+ Vietnam facility directory tools across 8 languages. Educational reference only; do not send identifiable patient health information."
   }
 }
