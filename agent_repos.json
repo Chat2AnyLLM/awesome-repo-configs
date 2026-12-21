@@ -8528,5 +8528,12 @@
     "branch": "master",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Yash-Koladiya30/App-Screenshot-Maker": {
+    "owner": "Yash-Koladiya30",
+    "name": "App-Screenshot-Maker",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

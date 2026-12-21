@@ -65771,5 +65771,128 @@
         "name": "agent-cost-kit",
         "branch": "master",
         "enabled": true
+    },
+    "mdpsec/bug-bounty-hunting-prompts": {
+        "owner": "mdpsec",
+        "name": "bug-bounty-hunting-prompts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arpitg1304/robotics-agent-skills": {
+        "owner": "arpitg1304",
+        "name": "robotics-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "A7s-AI/a7s": {
+        "owner": "A7s-AI",
+        "name": "a7s",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ashishkaloge/map-design": {
+        "owner": "ashishkaloge",
+        "name": "map-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "forgent3d/forgent3d-skills": {
+        "owner": "forgent3d",
+        "name": "forgent3d-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ashishkaloge/coding-agent-guidelines": {
+        "owner": "ashishkaloge",
+        "name": "coding-agent-guidelines",
+        "branch": "main",
+        "enabled": true
+    },
+    "mrvishal2k2/ats-job-hunter": {
+        "owner": "mrvishal2k2",
+        "name": "ats-job-hunter",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Greatbeing/SkillsEco": {
+        "owner": "Greatbeing",
+        "name": "SkillsEco",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "flzzwan1123-ai/bingjian-lab-skills": {
+        "owner": "flzzwan1123-ai",
+        "name": "bingjian-lab-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Freedy-FA/software-copyright-pipeline": {
+        "owner": "Freedy-FA",
+        "name": "software-copyright-pipeline",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ShivaRajBadu/logo-maker": {
+        "owner": "ShivaRajBadu",
+        "name": "logo-maker",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Nexis-ai-tech/nexis-scan-skill": {
+        "owner": "Nexis-ai-tech",
+        "name": "nexis-scan-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zhimsel/agentic-project-manager": {
+        "owner": "zhimsel",
+        "name": "agentic-project-manager",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "aphoristicartist/stackpaca": {
+        "owner": "aphoristicartist",
+        "name": "stackpaca",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arthurcavallari/agy-plugin-porter": {
+        "owner": "arthurcavallari",
+        "name": "agy-plugin-porter",
+        "branch": "main",
+        "enabled": true
+    },
+    "freeorbit/freeorbit-workflow": {
+        "owner": "freeorbit",
+        "name": "freeorbit-workflow",
+        "branch": "main",
+        "enabled": true
+    },
+    "coordinatordb/agent-skills": {
+        "owner": "coordinatordb",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Yash-Koladiya30/App-Screenshot-Maker": {
+        "owner": "Yash-Koladiya30",
+        "name": "App-Screenshot-Maker",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

@@ -58133,5 +58133,104 @@
     "repoOwner": "Aliquanto3",
     "repoName": "agent-cost-kit",
     "repoBranch": "master"
+  },
+  "mdpsec/bug-bounty-hunting-prompts": {
+    "name": "mdpsec/bug-bounty-hunting-prompts",
+    "description": "Legacy Phase 0-10 bug bounty hunting prompts (reference only). Rebuilt into private BBHunt - see README for the write-up, BB Arena, and HuntDeck.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mdpsec",
+    "repoName": "bug-bounty-hunting-prompts",
+    "repoBranch": "main"
+  },
+  "arpitg1304/robotics-agent-skills": {
+    "name": "arpitg1304/robotics-agent-skills",
+    "description": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a ha...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "arpitg1304",
+    "repoName": "robotics-agent-skills",
+    "repoBranch": "main"
+  },
+  "A7s-AI/a7s": {
+    "name": "A7s-AI/a7s",
+    "description": "Official documentation (8 languages, images & videos) and community issue tracker for A7s \u2014 Web analytics for the AI agent era.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "A7s-AI",
+    "repoName": "a7s",
+    "repoBranch": "main"
+  },
+  "ashishkaloge/map-design": {
+    "name": "ashishkaloge/map-design",
+    "description": "Make OpenStreetMap city map posters and turn CSV or GeoJSON data into choropleth maps with Claude Code, Codex or Node.js. Export HTML, SVG and PNG.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ashishkaloge",
+    "repoName": "map-design",
+    "repoBranch": "main"
+  },
+  "ashishkaloge/coding-agent-guidelines": {
+    "name": "ashishkaloge/coding-agent-guidelines",
+    "description": "Short CLAUDE.md, AGENTS.md and Cursor rules that help Claude Code, Codex and Cursor understand first, change less and verify.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ashishkaloge",
+    "repoName": "coding-agent-guidelines",
+    "repoBranch": "main"
+  },
+  "ShivaRajBadu/logo-maker": {
+    "name": "ShivaRajBadu/logo-maker",
+    "description": "AI logo design skill for Claude Code and Codex: original logos without AI slop, plus verified SVG, favicon, app icon and brand guideline kits.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ShivaRajBadu",
+    "repoName": "logo-maker",
+    "repoBranch": "main"
+  },
+  "zhimsel/agentic-project-manager": {
+    "name": "zhimsel/agentic-project-manager",
+    "description": "Plugin for LLM agents to manage long-running, complex, multi-repo projects in a token-efficient and human-friendly way",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zhimsel",
+    "repoName": "agentic-project-manager",
+    "repoBranch": "main"
+  },
+  "arthurcavallari/agy-plugin-porter": {
+    "name": "arthurcavallari/agy-plugin-porter",
+    "description": "Ports Claude Code, Gemini CLI, Cursor, Roo/Kilo and Codex plugins to native Google Antigravity plugins: hook compiler and runtime shim, MCP/rules/skills/agents compilers, static audit, and honest port reports.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "arthurcavallari",
+    "repoName": "agy-plugin-porter",
+    "repoBranch": "main"
+  },
+  "freeorbit/freeorbit-workflow": {
+    "name": "freeorbit/freeorbit-workflow",
+    "description": "The Freeorbit agent workflow: Claude Code and OpenCode plugins, and the scripts they run.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "freeorbit",
+    "repoName": "freeorbit-workflow",
+    "repoBranch": "main"
+  },
+  "coordinatordb/agent-skills": {
+    "name": "coordinatordb/agent-skills",
+    "description": "Agent Skills for CoordinatorDB. Teach Claude Code, Cursor & Codex to build sub-ms analytics, BM25 + HNSW hybrid search & Parquet pipelines on one single binary.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "coordinatordb",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
+  },
+  "Yash-Koladiya30/App-Screenshot-Maker": {
+    "name": "Yash-Koladiya30/App-Screenshot-Maker",
+    "description": "Free Claude Code plugin that creates App Store and Google Play screenshots from one prompt. It runs your iOS, Android, Flutter or React Native app, captures real screens, designs them in your app's own colours with AS...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Yash-Koladiya30",
+    "repoName": "App-Screenshot-Maker",
+    "repoBranch": "main"
   }
 }
