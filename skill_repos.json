@@ -65894,5 +65894,132 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "taskade/mcp": {
+        "owner": "taskade",
+        "name": "mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "Wood7949/claude-code-subagents-claude-code-mcp-config-kit": {
+        "owner": "Wood7949",
+        "name": "claude-code-subagents-claude-code-mcp-config-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Peaky8linders/antifragile-harness": {
+        "owner": "Peaky8linders",
+        "name": "antifragile-harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "avivgerz-hue/MarketingAgent": {
+        "owner": "avivgerz-hue",
+        "name": "MarketingAgent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "skillnest-dev/awesome-safe-claude-skills": {
+        "owner": "skillnest-dev",
+        "name": "awesome-safe-claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ARTTonyTone/Persona5-Style": {
+        "owner": "ARTTonyTone",
+        "name": "Persona5-Style",
+        "branch": "main",
+        "enabled": true
+    },
+    "quantiio/quanti-playbooks": {
+        "owner": "quantiio",
+        "name": "quanti-playbooks",
+        "branch": "main",
+        "enabled": true
+    },
+    "gnldnd11/haetae": {
+        "owner": "gnldnd11",
+        "name": "haetae",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AJambla/agent-migrations": {
+        "owner": "AJambla",
+        "name": "agent-migrations",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arfin-parween/tests-that-bite": {
+        "owner": "arfin-parween",
+        "name": "tests-that-bite",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "dimakaig/ai-integrator": {
+        "owner": "dimakaig",
+        "name": "ai-integrator",
+        "branch": "main",
+        "enabled": true
+    },
+    "everyinfra/analysis-skills": {
+        "owner": "everyinfra",
+        "name": "analysis-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pySilver/lem": {
+        "owner": "pySilver",
+        "name": "lem",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "PhyLiusir/mathkit": {
+        "owner": "PhyLiusir",
+        "name": "mathkit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Artvarna/holdnote": {
+        "owner": "Artvarna",
+        "name": "holdnote",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Olib-AI/owl-browser-claude-plugin": {
+        "owner": "Olib-AI",
+        "name": "owl-browser-claude-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "agentskillspro/pruf": {
+        "owner": "agentskillspro",
+        "name": "pruf",
+        "branch": "main",
+        "enabled": true
+    },
+    "nemesis398/ai-memory": {
+        "owner": "nemesis398",
+        "name": "ai-memory",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "congminh-nguyen/micro-theory-slides-beamer": {
+        "owner": "congminh-nguyen",
+        "name": "micro-theory-slides-beamer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

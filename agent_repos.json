@@ -8535,5 +8535,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "gnldnd11/haetae": {
+    "owner": "gnldnd11",
+    "name": "haetae",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "pySilver/lem": {
+    "owner": "pySilver",
+    "name": "lem",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
