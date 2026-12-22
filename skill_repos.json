@@ -66120,5 +66120,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "traxy-ai/traxy-plugin": {
+        "owner": "traxy-ai",
+        "name": "traxy-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
