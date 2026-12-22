@@ -58538,5 +58538,104 @@
     "repoOwner": "RobbeHeynderickx",
     "repoName": "Leads-generator-agent",
     "repoBranch": "main"
+  },
+  "stepanowon/zcar-statusline": {
+    "name": "stepanowon/zcar-statusline",
+    "description": "A Claude Code statusline plugin that puts KITT's red scanner from Knight Rider in your terminal. The more tokens you burn, the faster it sweeps. Shows session tokens and cost, with a campfire or candle mode for fire-g...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "stepanowon",
+    "repoName": "zcar-statusline",
+    "repoBranch": "main"
+  },
+  "SameerKhan/model-crosscheck": {
+    "name": "SameerKhan/model-crosscheck",
+    "description": "LLM council for Claude Code. Multi-model AI code review: Claude and OpenAI Codex (plus Google Gemini if you want it) check your code, plans and decisions separately, then you get one checked report. A plugin with 7 sk...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SameerKhan",
+    "repoName": "model-crosscheck",
+    "repoBranch": "master"
+  },
+  "Piheros/product-skills": {
+    "name": "Piheros/product-skills",
+    "description": "30 open-source Claude skills for product managers: discovery, BRD/PRD, RICE, roadmaps, OKRs, Jira stories, Figma prototypes, UX review, KPIs and launch plans. Claude Code plugin marketplace.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Piheros",
+    "repoName": "product-skills",
+    "repoBranch": "main"
+  },
+  "BackTrackCo/everjobs": {
+    "name": "BackTrackCo/everjobs",
+    "description": "AI job search agent for Claude Code. Find matching jobs, write personalized applications, and apply with your approval.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BackTrackCo",
+    "repoName": "everjobs",
+    "repoBranch": "main"
+  },
+  "BrianArfi/gdoc-surgical": {
+    "name": "BrianArfi/gdoc-surgical",
+    "description": "Edit a shared Google Doc without wiping your teammates' edits and comments",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BrianArfi",
+    "repoName": "gdoc-surgical",
+    "repoBranch": "main"
+  },
+  "QidarSarhan/ddlgate": {
+    "name": "QidarSarhan/ddlgate",
+    "description": "Lock-risk linter for Laravel and PostgreSQL migrations. Agent Skill + plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "QidarSarhan",
+    "repoName": "ddlgate",
+    "repoBranch": "main"
+  },
+  "alexherrero/crickets": {
+    "name": "alexherrero/crickets",
+    "description": "A loud little toolkit for your coding agents: thirteen plugins for Claude Code and Antigravity that review your changes, work through plans, guard your sessions and catch personal data before a push. Works alone or wi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "alexherrero",
+    "repoName": "crickets",
+    "repoBranch": "main"
+  },
+  "Benjaminnnnnn/physics-anything": {
+    "name": "Benjaminnnnnn/physics-anything",
+    "description": "Turn real-world physics into UI motion your coding agent can ship. Website, CLI, MCP server and agent skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Benjaminnnnnn",
+    "repoName": "physics-anything",
+    "repoBranch": "main"
+  },
+  "jedbjorn/ai-plugins": {
+    "name": "jedbjorn/ai-plugins",
+    "description": "Open-source plugins for Claude Code, ChatGPT and Codex. Edit video by transcript, build offline presentations and get a second agent to review changes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jedbjorn",
+    "repoName": "ai-plugins",
+    "repoBranch": "main"
+  },
+  "postory-io/postory-agent": {
+    "name": "postory-io/postory-agent",
+    "description": "Your AI social media studio: create posts, images and short videos, then schedule and publish them to X, Threads, Bluesky, LinkedIn, Instagram, Facebook, TikTok, YouTube, Pinterest, Mastodon, Telegram and Discord, ans...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "postory-io",
+    "repoName": "postory-agent",
+    "repoBranch": "main"
+  },
+  "DanielLambo/fintech-doctor-skill": {
+    "name": "DanielLambo/fintech-doctor-skill",
+    "description": "Read-only compliance doctor for fintech codebases, built as a Claude Code skill. Flags money-transmission, Reg E/Z, OFAC, BSA/AML, UDAAP, PCI and GDPR risk with file:line evidence, the governing law and a fix plan. Cl...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DanielLambo",
+    "repoName": "fintech-doctor-skill",
+    "repoBranch": "main"
   }
 }

@@ -66231,5 +66231,131 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "StarKnightt/world-taste": {
+        "owner": "StarKnightt",
+        "name": "world-taste",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude": {
+        "owner": "Byrgenwerth-Labs",
+        "name": "Game-Decompilation-Skill-For-Claude",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "SameerKhan/model-crosscheck": {
+        "owner": "SameerKhan",
+        "name": "model-crosscheck",
+        "branch": "master",
+        "enabled": true
+    },
+    "Piheros/product-skills": {
+        "owner": "Piheros",
+        "name": "product-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "BackTrackCo/everjobs": {
+        "owner": "BackTrackCo",
+        "name": "everjobs",
+        "branch": "main",
+        "enabled": true
+    },
+    "umerfarok/depthsmith": {
+        "owner": "umerfarok",
+        "name": "depthsmith",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "BrianArfi/gdoc-surgical": {
+        "owner": "BrianArfi",
+        "name": "gdoc-surgical",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "QidarSarhan/ddlgate": {
+        "owner": "QidarSarhan",
+        "name": "ddlgate",
+        "branch": "main",
+        "enabled": true
+    },
+    "alexherrero/crickets": {
+        "owner": "alexherrero",
+        "name": "crickets",
+        "branch": "main",
+        "enabled": true
+    },
+    "quotor/home-auto-insurance-quotes": {
+        "owner": "quotor",
+        "name": "home-auto-insurance-quotes",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "bernhardbrugger/claude-skill-data-transform": {
+        "owner": "bernhardbrugger",
+        "name": "claude-skill-data-transform",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "indie-dev-kevin/ai-practice": {
+        "owner": "indie-dev-kevin",
+        "name": "ai-practice",
+        "branch": "main",
+        "enabled": true
+    },
+    "Benjaminnnnnn/physics-anything": {
+        "owner": "Benjaminnnnnn",
+        "name": "physics-anything",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "platform-blocks/skills": {
+        "owner": "platform-blocks",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "haiderfarooq3/physics-reel": {
+        "owner": "haiderfarooq3",
+        "name": "physics-reel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jedbjorn/ai-plugins": {
+        "owner": "jedbjorn",
+        "name": "ai-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "postory-io/postory-agent": {
+        "owner": "postory-io",
+        "name": "postory-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DanielLambo/fintech-doctor-skill": {
+        "owner": "DanielLambo",
+        "name": "fintech-doctor-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "emrealmaa/source-check": {
+        "owner": "emrealmaa",
+        "name": "source-check",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
