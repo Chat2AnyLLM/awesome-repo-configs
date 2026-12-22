@@ -58232,5 +58232,14 @@
     "repoOwner": "Yash-Koladiya30",
     "repoName": "App-Screenshot-Maker",
     "repoBranch": "main"
+  },
+  "traxy-ai/traxy-plugin": {
+    "name": "traxy",
+    "description": "AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell. Find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn & email outbound via OAuth remote MCP (https://api.traxy.ai/api/v1/mcp).",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "traxy-ai",
+    "repoName": "traxy-plugin",
+    "repoBranch": "main"
   }
 }

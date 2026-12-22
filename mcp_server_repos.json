@@ -742,5 +742,12 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "traxy-ai/traxy-plugin": {
+    "owner": "traxy-ai",
+    "name": "traxy-plugin",
+    "branch": "main",
+    "enabled": true,
+    "note": "AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell. Find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn & email outbound via OAuth remote MCP (https://api.traxy.ai/api/v1/mcp)."
   }
 }
