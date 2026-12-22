@@ -66120,5 +66120,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "pixgt-ai/pixgt-skills": {
+        "owner": "pixgt-ai",
+        "name": "pixgt-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
