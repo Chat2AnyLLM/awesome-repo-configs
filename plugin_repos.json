@@ -58430,5 +58430,113 @@
     "repoOwner": "Latona-Labs",
     "repoName": "postship",
     "repoBranch": "main"
+  },
+  "CalQuity/rung": {
+    "name": "CalQuity/rung",
+    "description": "Stop coding agents from faking green builds. Zero-config shortcut & dep checks, bug-fix proofs, byte-bound verdicts, browser evidence, TLA+ and Lean.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "CalQuity",
+    "repoName": "rung",
+    "repoBranch": "main"
+  },
+  "Richicinschi/awesome-agent-workflows": {
+    "name": "Richicinschi/awesome-agent-workflows",
+    "description": "How one person runs up to ten coding agents at once, what broke, and the checks that catch it now. Workflow cards and a Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Richicinschi",
+    "repoName": "awesome-agent-workflows",
+    "repoBranch": "main"
+  },
+  "felipe-diniz/keel": {
+    "name": "felipe-diniz/keel",
+    "description": "Claude Code plugin: explore, implement, test, research and review agents, a single pre-commit gate for critical risk, background-session coordination, per-developer versioned memory, and web, SEO and LGPD skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "felipe-diniz",
+    "repoName": "keel",
+    "repoBranch": "main"
+  },
+  "ahmedosama181/cv-builder": {
+    "name": "ahmedosama181/cv-builder",
+    "description": "An honest, ATS-friendly CV built with Claude from your own material. A Claude Code skill: every line has a source.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ahmedosama181",
+    "repoName": "cv-builder",
+    "repoBranch": "main"
+  },
+  "shkey/claude-code-mods": {
+    "name": "shkey/claude-code-mods",
+    "description": "Claude Code terminal plugins and marketplace: a statusline for context, tokens, tool activity, and Git; a prompt timeline for jumping to messages; and hover previews for pasted images.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "shkey",
+    "repoName": "claude-code-mods",
+    "repoBranch": "main"
+  },
+  "8bitgfx/drip": {
+    "name": "8bitgfx/drip",
+    "description": "Taste for your coding agent. A real designer's process for Claude Code, Codex, Cursor and any MCP agent: references, directions, a harsh critic and fit checks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "8bitgfx",
+    "repoName": "drip",
+    "repoBranch": "main"
+  },
+  "LuCazzola/skills": {
+    "name": "LuCazzola/skills",
+    "description": "My agent skills for Claude Code. Parallax: agent-friendly, human-readable docs that strictly follow the code; the code is the oracle, docs follow. Azimuth: a rulebook enforced by checks, not memory. Pulsar: scheduled...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LuCazzola",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "geemalfernando/recreate-website": {
+    "name": "geemalfernando/recreate-website",
+    "description": "Free Claude skill that turns a website or screenshot into clean code you can edit. It measures the real design, writes new HTML, React or Tailwind, and compares both pages.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "geemalfernando",
+    "repoName": "recreate-website",
+    "repoBranch": "main"
+  },
+  "javadzareei/overfit-audit": {
+    "name": "javadzareei/overfit-audit",
+    "description": "How much of your best backtest is luck? Deflated Sharpe, PBO, Reality Check, SPA/StepM, look-ahead checks and purged walk-forward in Python.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "javadzareei",
+    "repoName": "overfit-audit",
+    "repoBranch": "main"
+  },
+  "dbr0vskyi/tempergraph": {
+    "name": "dbr0vskyi/tempergraph",
+    "description": "Tempered rails for AI workflows: state the good outcome first, check every step against it, and temper the workflow over repeated runs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dbr0vskyi",
+    "repoName": "tempergraph",
+    "repoBranch": "main"
+  },
+  "LeoBernazzoli/co-op": {
+    "name": "LeoBernazzoli/co-op",
+    "description": "A Claude Code plugin that lets teammates' coding agents see each other's work live, before it becomes a merge conflict.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LeoBernazzoli",
+    "repoName": "co-op",
+    "repoBranch": "main"
+  },
+  "RobbeHeynderickx/Leads-generator-agent": {
+    "name": "RobbeHeynderickx/Leads-generator-agent",
+    "description": "Claude Code plugin that finds the local businesses most likely to buy what you sell. Scores Google Maps listings against your ideal customer, checks their websites and public company registers, and writes an Excel cal...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RobbeHeynderickx",
+    "repoName": "Leads-generator-agent",
+    "repoBranch": "main"
   }
 }

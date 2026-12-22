@@ -66120,5 +66120,116 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "xingkongliang/skills-manager": {
+        "owner": "xingkongliang",
+        "name": "skills-manager",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "filtalgo/Filtmall-Shopping-Skill": {
+        "owner": "filtalgo",
+        "name": "Filtmall-Shopping-Skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "CalQuity/rung": {
+        "owner": "CalQuity",
+        "name": "rung",
+        "branch": "main",
+        "enabled": true
+    },
+    "Richicinschi/awesome-agent-workflows": {
+        "owner": "Richicinschi",
+        "name": "awesome-agent-workflows",
+        "branch": "main",
+        "enabled": true
+    },
+    "millennialdreamer/millen-prism": {
+        "owner": "millennialdreamer",
+        "name": "millen-prism",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "felipe-diniz/keel": {
+        "owner": "felipe-diniz",
+        "name": "keel",
+        "branch": "main",
+        "enabled": true
+    },
+    "ahmedosama181/cv-builder": {
+        "owner": "ahmedosama181",
+        "name": "cv-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "8bitgfx/drip": {
+        "owner": "8bitgfx",
+        "name": "drip",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "syydaniel/duihua-bian-jineng": {
+        "owner": "syydaniel",
+        "name": "duihua-bian-jineng",
+        "branch": "main",
+        "enabled": true
+    },
+    "infinitegameplayer/sovereign-ecosystem": {
+        "owner": "infinitegameplayer",
+        "name": "sovereign-ecosystem",
+        "branch": "master",
+        "enabled": true
+    },
+    "LuCazzola/skills": {
+        "owner": "LuCazzola",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "geemalfernando/recreate-website": {
+        "owner": "geemalfernando",
+        "name": "recreate-website",
+        "branch": "main",
+        "enabled": true
+    },
+    "javadzareei/overfit-audit": {
+        "owner": "javadzareei",
+        "name": "overfit-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dbr0vskyi/tempergraph": {
+        "owner": "dbr0vskyi",
+        "name": "tempergraph",
+        "branch": "main",
+        "enabled": true
+    },
+    "LeoBernazzoli/co-op": {
+        "owner": "LeoBernazzoli",
+        "name": "co-op",
+        "branch": "main",
+        "enabled": true
+    },
+    "WenyuChiou/reply-like-me": {
+        "owner": "WenyuChiou",
+        "name": "reply-like-me",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "RobbeHeynderickx/Leads-generator-agent": {
+        "owner": "RobbeHeynderickx",
+        "name": "Leads-generator-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
