@@ -58313,5 +58313,122 @@
     "repoOwner": "nemesis398",
     "repoName": "ai-memory",
     "repoBranch": "main"
+  },
+  "centminmod/claude-plugins": {
+    "name": "centminmod/claude-plugins",
+    "description": "Personal Claude Code plugin marketplace \u2014 session-metrics, more to come.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "centminmod",
+    "repoName": "claude-plugins",
+    "repoBranch": "master"
+  },
+  "viewgum/in-this-town-story-skill": {
+    "name": "viewgum/in-this-town-story-skill",
+    "description": "An agent skill that writes In this town and In this world story scripts for vertical shorts: the rule test, the eleven measured beats, seven twist kinds and a pace and line checker",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "viewgum",
+    "repoName": "in-this-town-story-skill",
+    "repoBranch": "main"
+  },
+  "cyanxxy/nl-tax-agent-skills": {
+    "name": "cyanxxy/nl-tax-agent-skills",
+    "description": "Claude & ChatGPT plugin that turns Dutch tax paperwork into a source-cited workpack and entry checklist for Mijn Belastingdienst: IB 2025, voorlopige aanslag 2026/2027, ZZP winst, btw, ICP, OSS and 2025 M/C-biljet. Ne...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cyanxxy",
+    "repoName": "nl-tax-agent-skills",
+    "repoBranch": "main"
+  },
+  "zagrosi-code/nicodeen": {
+    "name": "zagrosi-code/nicodeen",
+    "description": "Claude Code and Codex plugin that takes a task from brief to tested, reviewed change: plans first, builds test-first, resumes from disk. Highly habit-forming.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zagrosi-code",
+    "repoName": "nicodeen",
+    "repoBranch": "main"
+  },
+  "m4bwav/roblox-agent": {
+    "name": "m4bwav/roblox-agent",
+    "description": "Evergreen skills for building Roblox games with AI coding agents (Claude Code, Codex, Cursor, Copilot): Studio MCP done safely, code on disk, Luau checks without Studio, Open Cloud, secure-code rules",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "m4bwav",
+    "repoName": "roblox-agent",
+    "repoBranch": "main"
+  },
+  "juntossomosmais/pommel": {
+    "name": "juntossomosmais/pommel",
+    "description": "Context-aware development rules for Claude Code, injected deterministically",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "juntossomosmais",
+    "repoName": "pommel",
+    "repoBranch": "main"
+  },
+  "Natiq-studio/natiq-darija": {
+    "name": "Natiq-studio/natiq-darija",
+    "description": "Open-source Algerian Darija writer, humanizer skill, prompt & lexicon for Claude Code, ChatGPT, Gemini, Codex & Cursor \u2014 e-commerce ads, Arabizi, code-switching & TTS.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Natiq-studio",
+    "repoName": "natiq-darija",
+    "repoBranch": "main"
+  },
+  "itsmahmoodfathi/plugins": {
+    "name": "itsmahmoodfathi/plugins",
+    "description": "Free plugins for any AI tool: job search in Egypt and the Gulf, a content studio, and project memory. Claude, Codex, Gemini CLI, Cursor, Copilot.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "itsmahmoodfathi",
+    "repoName": "plugins",
+    "repoBranch": "main"
+  },
+  "cedricfarinazzo/agile-skills": {
+    "name": "cedricfarinazzo/agile-skills",
+    "description": "\ud83d\ude34 Stop babysitting your sprint. The full agile cycle for Claude Code: Vision \u2192 PRD \u2192 roadmap \ud83d\uddfa\ufe0f, every Jira ticket built into a self-reviewed PR \ud83e\udd16, merged with independent review and fresh CI \u2705, then retro \ud83d\udd01. Install...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cedricfarinazzo",
+    "repoName": "agile-skills",
+    "repoBranch": "master"
+  },
+  "Extinxi/vestigium": {
+    "name": "Extinxi/vestigium",
+    "description": "Claude Code plugin and Obsidian vault template: agents, skills and model routing that keep AI costs down. Install all of it or one of four skill packs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Extinxi",
+    "repoName": "vestigium",
+    "repoBranch": "main"
+  },
+  "DattaDhebe/ape": {
+    "name": "DattaDhebe/ape",
+    "description": "APE - Agent Prompt Engineer. Set up any coding agent once, ask for changes in plain language, and measure token cost per correct result.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DattaDhebe",
+    "repoName": "ape",
+    "repoBranch": "main"
+  },
+  "werlen-nevio/claude-setup": {
+    "name": "werlen-nevio/claude-setup",
+    "description": "My Claude Code setup: 119 skills, plugins, subagents, hooks and settings in one manifest, installable on Windows, macOS and Linux with one command.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "werlen-nevio",
+    "repoName": "claude-setup",
+    "repoBranch": "main"
+  },
+  "Latona-Labs/postship": {
+    "name": "Latona-Labs/postship",
+    "description": "You shipped your app. Now put the marketing on autopilot: a free Claude Code plugin for your website, SEO, AI search, emails and analytics.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Latona-Labs",
+    "repoName": "postship",
+    "repoBranch": "main"
   }
 }

@@ -66021,5 +66021,104 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "deenukhan/animation-styles": {
+        "owner": "deenukhan",
+        "name": "animation-styles",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "centminmod/claude-plugins": {
+        "owner": "centminmod",
+        "name": "claude-plugins",
+        "branch": "master",
+        "enabled": true
+    },
+    "viewgum/in-this-town-story-skill": {
+        "owner": "viewgum",
+        "name": "in-this-town-story-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cyanxxy/nl-tax-agent-skills": {
+        "owner": "cyanxxy",
+        "name": "nl-tax-agent-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "zagrosi-code/nicodeen": {
+        "owner": "zagrosi-code",
+        "name": "nicodeen",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "m4bwav/roblox-agent": {
+        "owner": "m4bwav",
+        "name": "roblox-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Natiq-studio/natiq-darija": {
+        "owner": "Natiq-studio",
+        "name": "natiq-darija",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cedricfarinazzo/agile-skills": {
+        "owner": "cedricfarinazzo",
+        "name": "agile-skills",
+        "branch": "master",
+        "enabled": true
+    },
+    "Aymendjmax/Resol-ui-motion-sound-skill": {
+        "owner": "Aymendjmax",
+        "name": "Resol-ui-motion-sound-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Extinxi/vestigium": {
+        "owner": "Extinxi",
+        "name": "vestigium",
+        "branch": "main",
+        "enabled": true
+    },
+    "8323rr4/deidara": {
+        "owner": "8323rr4",
+        "name": "deidara",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jpease/raven": {
+        "owner": "jpease",
+        "name": "raven",
+        "branch": "main",
+        "enabled": true
+    },
+    "DattaDhebe/ape": {
+        "owner": "DattaDhebe",
+        "name": "ape",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "f-tiger/verified-ai-free-tiers": {
+        "owner": "f-tiger",
+        "name": "verified-ai-free-tiers",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Latona-Labs/postship": {
+        "owner": "Latona-Labs",
+        "name": "postship",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
