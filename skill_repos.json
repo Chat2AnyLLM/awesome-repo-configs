@@ -64567,6 +64567,1671 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "lynote-ai/ai-study-agent": {
+        "owner": "lynote-ai",
+        "name": "ai-study-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Blackburn-Labs/wiremark": {
+        "owner": "Blackburn-Labs",
+        "name": "wiremark",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sodam-ai/SoDam-RenderBoss": {
+        "owner": "sodam-ai",
+        "name": "SoDam-RenderBoss",
+        "branch": "main",
+        "enabled": true
+    },
+    "weiting-tw/MAGI-System": {
+        "owner": "weiting-tw",
+        "name": "MAGI-System",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sagox/readme-visual-skill": {
+        "owner": "sagox",
+        "name": "readme-visual-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "arpitexplores/super-skills": {
+        "owner": "arpitexplores",
+        "name": "super-skills",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "peredchicago/app-design-md": {
+        "owner": "peredchicago",
+        "name": "app-design-md",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "gozajpeg/gemin": {
+        "owner": "gozajpeg",
+        "name": "gemin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gusfeliciano/kitbag": {
+        "owner": "gusfeliciano",
+        "name": "kitbag",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "oldsixxiaolv/PhysGate": {
+        "owner": "oldsixxiaolv",
+        "name": "PhysGate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "FlintSH/tinderbox": {
+        "owner": "FlintSH",
+        "name": "tinderbox",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "iamsamyiok/skillhub": {
+        "owner": "iamsamyiok",
+        "name": "skillhub",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/b2bsearch-plugin": {
+        "owner": "keyvwin",
+        "name": "b2bsearch-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/full-icp-search": {
+        "owner": "keyvwin",
+        "name": "full-icp-search",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/account-signals": {
+        "owner": "keyvwin",
+        "name": "account-signals",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "keyvwin/contact-finder": {
+        "owner": "keyvwin",
+        "name": "contact-finder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "RoDesignerAI/roblox-skills": {
+        "owner": "RoDesignerAI",
+        "name": "roblox-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "nishantawasthi/chanto-claude-code": {
+        "owner": "nishantawasthi",
+        "name": "chanto-claude-code",
+        "branch": "main",
+        "enabled": true
+    },
+    "bpodhalicz/hotkeys-supply-skills": {
+        "owner": "bpodhalicz",
+        "name": "hotkeys-supply-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Newmcpe/ida-reverse-engineering-skill": {
+        "owner": "Newmcpe",
+        "name": "ida-reverse-engineering-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "LoreJob/brutus": {
+        "owner": "LoreJob",
+        "name": "brutus",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ilenkov4you/murrow-podcast-production-skills": {
+        "owner": "ilenkov4you",
+        "name": "murrow-podcast-production-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "17old-org/marketing-skills-with-data": {
+        "owner": "17old-org",
+        "name": "marketing-skills-with-data",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cawcut/vn-design": {
+        "owner": "cawcut",
+        "name": "vn-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "community-distributed-library/community-distributed-library": {
+        "owner": "community-distributed-library",
+        "name": "community-distributed-library",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "jrnxf/kb": {
+        "owner": "jrnxf",
+        "name": "kb",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dbalas/dbalas-skills": {
+        "owner": "dbalas",
+        "name": "dbalas-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "hideewsj-maker/motion-skills": {
+        "owner": "hideewsj-maker",
+        "name": "motion-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Leen15/leen15-claude-marketplace": {
+        "owner": "Leen15",
+        "name": "leen15-claude-marketplace",
+        "branch": "main",
+        "enabled": true
+    },
+    "aijacob/pagelift": {
+        "owner": "aijacob",
+        "name": "pagelift",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mikeleg/skills": {
+        "owner": "mikeleg",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "triwahyu45/ARSENAL": {
+        "owner": "triwahyu45",
+        "name": "ARSENAL",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "majiayu000/skill-checkup": {
+        "owner": "majiayu000",
+        "name": "skill-checkup",
+        "branch": "main",
+        "enabled": true
+    },
+    "augusto-plugins/personal-second-brain": {
+        "owner": "augusto-plugins",
+        "name": "personal-second-brain",
+        "branch": "main",
+        "enabled": true
+    },
+    "gosuda/The-Dalcom-Skills": {
+        "owner": "gosuda",
+        "name": "The-Dalcom-Skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ccarter01011/traxagent-plugin": {
+        "owner": "ccarter01011",
+        "name": "traxagent-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "pierridotite/web-agent-testers": {
+        "owner": "pierridotite",
+        "name": "web-agent-testers",
+        "branch": "main",
+        "enabled": true
+    },
+    "nimadorostkar/Claude-Skills-collection": {
+        "owner": "nimadorostkar",
+        "name": "Claude-Skills-collection",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DanteboIz420/immersive-section-skill": {
+        "owner": "DanteboIz420",
+        "name": "immersive-section-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "subbieworld/launch-film-skill": {
+        "owner": "subbieworld",
+        "name": "launch-film-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jackpas23/pitstop": {
+        "owner": "jackpas23",
+        "name": "pitstop",
+        "branch": "main",
+        "enabled": true
+    },
+    "SaifMHAlrefay/game-design-studio": {
+        "owner": "SaifMHAlrefay",
+        "name": "game-design-studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mshmsh03/mshmsh-visual-design": {
+        "owner": "mshmsh03",
+        "name": "mshmsh-visual-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sergiudanstan/superboris": {
+        "owner": "sergiudanstan",
+        "name": "superboris",
+        "branch": "main",
+        "enabled": true
+    },
+    "burgaard/pr-autopilot": {
+        "owner": "burgaard",
+        "name": "pr-autopilot",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eticastudio/agents-in-production": {
+        "owner": "eticastudio",
+        "name": "agents-in-production",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AhmadY1998/claude-software-factory": {
+        "owner": "AhmadY1998",
+        "name": "claude-software-factory",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "generativereality/browser-automation": {
+        "owner": "generativereality",
+        "name": "browser-automation",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Perc1k/GroundWork": {
+        "owner": "Perc1k",
+        "name": "GroundWork",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Toilal/cc-tty": {
+        "owner": "Toilal",
+        "name": "cc-tty",
+        "branch": "develop",
+        "enabled": true
+    },
+    "AlphaMao1/AlphaMao_Skills": {
+        "owner": "AlphaMao1",
+        "name": "AlphaMao_Skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "indie-dev-kevin/build-software": {
+        "owner": "indie-dev-kevin",
+        "name": "build-software",
+        "branch": "main",
+        "enabled": true
+    },
+    "beehexacorp/wp2cf": {
+        "owner": "beehexacorp",
+        "name": "wp2cf",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gupilleveldesigner/set-orchestration": {
+        "owner": "gupilleveldesigner",
+        "name": "set-orchestration",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "white-sand-grand/study-flow-skills": {
+        "owner": "white-sand-grand",
+        "name": "study-flow-skills",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "JardiniTsai/spider-web": {
+        "owner": "JardiniTsai",
+        "name": "spider-web",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "giovani-junior-dev/delega-opencode-tui": {
+        "owner": "giovani-junior-dev",
+        "name": "delega-opencode-tui",
+        "branch": "main",
+        "enabled": true
+    },
+    "zhamann/skills": {
+        "owner": "zhamann",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "con/skills": {
+        "owner": "con",
+        "name": "skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Visdenda/skills": {
+        "owner": "Visdenda",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mauronofrio/BrowserFetch": {
+        "owner": "mauronofrio",
+        "name": "BrowserFetch",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kubed-io/quick-mcp": {
+        "owner": "kubed-io",
+        "name": "quick-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "alexadams6ix/imagera-skills": {
+        "owner": "alexadams6ix",
+        "name": "imagera-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "fonewspyy/senior-engineer-skills": {
+        "owner": "fonewspyy",
+        "name": "senior-engineer-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xezom-labs/xezom-web-accessibility": {
+        "owner": "xezom-labs",
+        "name": "xezom-web-accessibility",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "fachriaziz/polishup": {
+        "owner": "fachriaziz",
+        "name": "polishup",
+        "branch": "main",
+        "enabled": true
+    },
+    "KTommy-star/survey-repo-builder": {
+        "owner": "KTommy-star",
+        "name": "survey-repo-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wildaxiang/wild-designer": {
+        "owner": "wildaxiang",
+        "name": "wild-designer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "quangapit/dbusvn-memory": {
+        "owner": "quangapit",
+        "name": "dbusvn-memory",
+        "branch": "main",
+        "enabled": true
+    },
+    "nextcorebdofficial/sitewright": {
+        "owner": "nextcorebdofficial",
+        "name": "sitewright",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "joelnicolastorello/rustymem-db": {
+        "owner": "joelnicolastorello",
+        "name": "rustymem-db",
+        "branch": "main",
+        "enabled": true
+    },
+    "OpenOSINT/OpenOSINT": {
+        "owner": "OpenOSINT",
+        "name": "OpenOSINT",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MustacheCase/zanadir": {
+        "owner": "MustacheCase",
+        "name": "zanadir",
+        "branch": "main",
+        "enabled": true
+    },
+    "Kaivian/ui-ux-agent-skills": {
+        "owner": "Kaivian",
+        "name": "ui-ux-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eulercodes/Flatee": {
+        "owner": "eulercodes",
+        "name": "Flatee",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "git-Jimit/fortisoar-playbook-builder": {
+        "owner": "git-Jimit",
+        "name": "fortisoar-playbook-builder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "marcosfariasdevops/claude-dev-skills": {
+        "owner": "marcosfariasdevops",
+        "name": "claude-dev-skills",
+        "branch": "dev",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mahdy-gribkov/arcana": {
+        "owner": "mahdy-gribkov",
+        "name": "arcana",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mrjeeves/AllMyStuff": {
+        "owner": "mrjeeves",
+        "name": "AllMyStuff",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "NEOWORLD-maker/portfolio": {
+        "owner": "NEOWORLD-maker",
+        "name": "portfolio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Kaiser0733/receipts": {
+        "owner": "Kaiser0733",
+        "name": "receipts",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "carnoba/cutflow": {
+        "owner": "carnoba",
+        "name": "cutflow",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Meerkatia/de-arsenal": {
+        "owner": "Meerkatia",
+        "name": "de-arsenal",
+        "branch": "main",
+        "enabled": true
+    },
+    "shopwareLabs/github-agent-tools": {
+        "owner": "shopwareLabs",
+        "name": "github-agent-tools",
+        "branch": "main",
+        "enabled": true
+    },
+    "niksavis/SWARM-IT": {
+        "owner": "niksavis",
+        "name": "SWARM-IT",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "artysan-code/kedalio": {
+        "owner": "artysan-code",
+        "name": "kedalio",
+        "branch": "release",
+        "enabled": true
+    },
+    "UsamaSarwar/mcp": {
+        "owner": "UsamaSarwar",
+        "name": "mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "mvanhorn/last30days-skill": {
+        "owner": "mvanhorn",
+        "name": "last30days-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "skillland-io/skills": {
+        "owner": "skillland-io",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "muyang520/MuReverse-AI-Agent": {
+        "owner": "muyang520",
+        "name": "MuReverse-AI-Agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nmayp/carpool": {
+        "owner": "nmayp",
+        "name": "carpool",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vaddisrinivas/framecraft": {
+        "owner": "vaddisrinivas",
+        "name": "framecraft",
+        "branch": "master",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Devilkil/social-media-ad-design-skill": {
+        "owner": "Devilkil",
+        "name": "social-media-ad-design-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sx4im/resultseal": {
+        "owner": "sx4im",
+        "name": "resultseal",
+        "branch": "master",
+        "enabled": true
+    },
+    "luckynee/memento": {
+        "owner": "luckynee",
+        "name": "memento",
+        "branch": "main",
+        "enabled": true
+    },
+    "rehancodes-web/rwrapper": {
+        "owner": "rehancodes-web",
+        "name": "rwrapper",
+        "branch": "main",
+        "enabled": true
+    },
+    "mldll/is-it-really-real": {
+        "owner": "mldll",
+        "name": "is-it-really-real",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "betterwia-byte/DeepThinkAI": {
+        "owner": "betterwia-byte",
+        "name": "DeepThinkAI",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Aleksander-Siebert/join-medicis-ressources": {
+        "owner": "Aleksander-Siebert",
+        "name": "join-medicis-ressources",
+        "branch": "main",
+        "enabled": true
+    },
+    "keel-trade/keel-trade": {
+        "owner": "keel-trade",
+        "name": "keel-trade",
+        "branch": "main",
+        "enabled": true
+    },
+    "mshmsh03/mshmsh-code": {
+        "owner": "mshmsh03",
+        "name": "mshmsh-code",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rezzminator/handoff-compaction": {
+        "owner": "rezzminator",
+        "name": "handoff-compaction",
+        "branch": "develop",
+        "enabled": true
+    },
+    "Correr-Zhou/code2image-master": {
+        "owner": "Correr-Zhou",
+        "name": "code2image-master",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "linuxchata/ai-playbook": {
+        "owner": "linuxchata",
+        "name": "ai-playbook",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ephemeral6/OpenSciLang": {
+        "owner": "Ephemeral6",
+        "name": "OpenSciLang",
+        "branch": "main",
+        "enabled": true
+    },
+    "MomSesImSpcl/Unity-Performance": {
+        "owner": "MomSesImSpcl",
+        "name": "Unity-Performance",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "velmlabs/unstuck": {
+        "owner": "velmlabs",
+        "name": "unstuck",
+        "branch": "main",
+        "enabled": true
+    },
+    "Shilo/SimplySay": {
+        "owner": "Shilo",
+        "name": "SimplySay",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "EnzoSaretti/ozne-agents-ai": {
+        "owner": "EnzoSaretti",
+        "name": "ozne-agents-ai",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "FilledDown/Codebase-Intelligence": {
+        "owner": "FilledDown",
+        "name": "Codebase-Intelligence",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "MaxKarasha/agent-setup": {
+        "owner": "MaxKarasha",
+        "name": "agent-setup",
+        "branch": "main",
+        "enabled": true
+    },
+    "abdd8433/claude-code-quality-model-router": {
+        "owner": "abdd8433",
+        "name": "claude-code-quality-model-router",
+        "branch": "main",
+        "enabled": true
+    },
+    "SoraiaBarroso/clone-website": {
+        "owner": "SoraiaBarroso",
+        "name": "clone-website",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "forjar-dev/skills": {
+        "owner": "forjar-dev",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xStanler/stanler-skills": {
+        "owner": "xStanler",
+        "name": "stanler-skills",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "amitrintzler/Shnitzel-mode": {
+        "owner": "amitrintzler",
+        "name": "Shnitzel-mode",
+        "branch": "main",
+        "enabled": true
+    },
+    "CTroncoso11/opencode-plugin-cc": {
+        "owner": "CTroncoso11",
+        "name": "opencode-plugin-cc",
+        "branch": "main",
+        "enabled": true
+    },
+    "LuCazzola/parallax": {
+        "owner": "LuCazzola",
+        "name": "parallax",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LearnPrompt/carl-design": {
+        "owner": "LearnPrompt",
+        "name": "carl-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Dipeshpal/dipesh-skills": {
+        "owner": "Dipeshpal",
+        "name": "dipesh-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "malenaaza/video-editor-skill": {
+        "owner": "malenaaza",
+        "name": "video-editor-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "kyroco/masthead": {
+        "owner": "kyroco",
+        "name": "masthead",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JS-banana/jkk-skills": {
+        "owner": "JS-banana",
+        "name": "jkk-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "viamindev/cgPilot": {
+        "owner": "viamindev",
+        "name": "cgPilot",
+        "branch": "main",
+        "enabled": true
+    },
+    "JoshuaOliphant/compost": {
+        "owner": "JoshuaOliphant",
+        "name": "compost",
+        "branch": "main",
+        "enabled": true
+    },
+    "ccLuckysun/justplan": {
+        "owner": "ccLuckysun",
+        "name": "justplan",
+        "branch": "main",
+        "enabled": true
+    },
+    "tokensflow/tasteux": {
+        "owner": "tokensflow",
+        "name": "tasteux",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "posttab/posttab-mcp": {
+        "owner": "posttab",
+        "name": "posttab-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vuldin/yapa": {
+        "owner": "vuldin",
+        "name": "yapa",
+        "branch": "main",
+        "enabled": true
+    },
+    "MrErov/idea-gatekeeper": {
+        "owner": "MrErov",
+        "name": "idea-gatekeeper",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "kichoi37-byte/fathom-coach": {
+        "owner": "kichoi37-byte",
+        "name": "fathom-coach",
+        "branch": "main",
+        "enabled": true
+    },
+    "SunVerdir/atsunari-sugano-skill": {
+        "owner": "SunVerdir",
+        "name": "atsunari-sugano-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "satoseino/substance": {
+        "owner": "satoseino",
+        "name": "substance",
+        "branch": "main",
+        "enabled": true
+    },
+    "lalawgwg99/seo-audit-skill": {
+        "owner": "lalawgwg99",
+        "name": "seo-audit-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JS-banana/native-mac-kit": {
+        "owner": "JS-banana",
+        "name": "native-mac-kit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "doorlessai/explainer-video": {
+        "owner": "doorlessai",
+        "name": "explainer-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zouchenzhen/thesis-defense-pptx-skill": {
+        "owner": "zouchenzhen",
+        "name": "thesis-defense-pptx-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gokalpgecekusu/artcraft-skills": {
+        "owner": "gokalpgecekusu",
+        "name": "artcraft-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "37degree-studio/linejig": {
+        "owner": "37degree-studio",
+        "name": "linejig",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zeikar/dotomata": {
+        "owner": "zeikar",
+        "name": "dotomata",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "adidacta/pmf-detective": {
+        "owner": "adidacta",
+        "name": "pmf-detective",
+        "branch": "main",
+        "enabled": true
+    },
+    "memoryplugin/agent-skills": {
+        "owner": "memoryplugin",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "intiquesoftware/vet-this": {
+        "owner": "intiquesoftware",
+        "name": "vet-this",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "imnayakshubham/clean-engineering": {
+        "owner": "imnayakshubham",
+        "name": "clean-engineering",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zaffre001/woora": {
+        "owner": "zaffre001",
+        "name": "woora",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "chen9965/skillblock": {
+        "owner": "chen9965",
+        "name": "skillblock",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mjie159357-svg/car-poster-studio": {
+        "owner": "mjie159357-svg",
+        "name": "car-poster-studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Dani-Devlop/Auto_Trade_Skill": {
+        "owner": "Dani-Devlop",
+        "name": "Auto_Trade_Skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "nankotsu1/my-claude-toolkit": {
+        "owner": "nankotsu1",
+        "name": "my-claude-toolkit",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "wesleysmyth/receipts": {
+        "owner": "wesleysmyth",
+        "name": "receipts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mmgh900/crewcall": {
+        "owner": "mmgh900",
+        "name": "crewcall",
+        "branch": "main",
+        "enabled": true
+    },
+    "target1m/golviva-mcp": {
+        "owner": "target1m",
+        "name": "golviva-mcp",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "frqnkcommerciale-ops/team-workflow": {
+        "owner": "frqnkcommerciale-ops",
+        "name": "team-workflow",
+        "branch": "main",
+        "enabled": true
+    },
+    "cbeeswax/karkhana": {
+        "owner": "cbeeswax",
+        "name": "karkhana",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "msr2604/readytoship": {
+        "owner": "msr2604",
+        "name": "readytoship",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LeanOS-Technologies/strategy": {
+        "owner": "LeanOS-Technologies",
+        "name": "strategy",
+        "branch": "main",
+        "enabled": true
+    },
+    "HeiGeAi/HeiGe-Resume": {
+        "owner": "HeiGeAi",
+        "name": "HeiGe-Resume",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Harrypatria/proof-cv": {
+        "owner": "Harrypatria",
+        "name": "proof-cv",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "itailiors/donewell": {
+        "owner": "itailiors",
+        "name": "donewell",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "UltimaPhoenix/dev-coach": {
+        "owner": "UltimaPhoenix",
+        "name": "dev-coach",
+        "branch": "main",
+        "enabled": true
+    },
+    "Leon24k/caveman-indonesia": {
+        "owner": "Leon24k",
+        "name": "caveman-indonesia",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "epic-coder97/no-sidequests": {
+        "owner": "epic-coder97",
+        "name": "no-sidequests",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "gusgordon/ignav-skill": {
+        "owner": "gusgordon",
+        "name": "ignav-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arpinivieira/canada-stem-jobs": {
+        "owner": "arpinivieira",
+        "name": "canada-stem-jobs",
+        "branch": "main",
+        "enabled": true
+    },
+    "yes-this-app/dsh-plugin-tongkuan": {
+        "owner": "yes-this-app",
+        "name": "dsh-plugin-tongkuan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Abhay557/skills": {
+        "owner": "Abhay557",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "saymi313/cartoon-story-reel": {
+        "owner": "saymi313",
+        "name": "cartoon-story-reel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "tmerrien/swe-assistant": {
+        "owner": "tmerrien",
+        "name": "swe-assistant",
+        "branch": "main",
+        "enabled": true
+    },
+    "elizadoltu/keelwright": {
+        "owner": "elizadoltu",
+        "name": "keelwright",
+        "branch": "main",
+        "enabled": true
+    },
+    "rohitg00/awesome-claude-code-toolkit": {
+        "owner": "rohitg00",
+        "name": "awesome-claude-code-toolkit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "goul4rt/lgpd-skills": {
+        "owner": "goul4rt",
+        "name": "lgpd-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "primeline-ai/evolving-lite": {
+        "owner": "primeline-ai",
+        "name": "evolving-lite",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ilkemerol/foreman": {
+        "owner": "ilkemerol",
+        "name": "foreman",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "subhi229/self-updating-model-router": {
+        "owner": "subhi229",
+        "name": "self-updating-model-router",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "tbogdan/llm-orchestrator": {
+        "owner": "tbogdan",
+        "name": "llm-orchestrator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ibennani/wear-os-watch-builder": {
+        "owner": "ibennani",
+        "name": "wear-os-watch-builder",
+        "branch": "main",
+        "enabled": true
+    },
+    "pawelmamcarz/neuroscience-design": {
+        "owner": "pawelmamcarz",
+        "name": "neuroscience-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xmejkal/spark": {
+        "owner": "xmejkal",
+        "name": "spark",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JoDi-SDD/JoDi-SDD": {
+        "owner": "JoDi-SDD",
+        "name": "JoDi-SDD",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "miraifi/mirai": {
+        "owner": "miraifi",
+        "name": "mirai",
+        "branch": "main",
+        "enabled": true
+    },
+    "Aliquanto3/agent-cost-kit": {
+        "owner": "Aliquanto3",
+        "name": "agent-cost-kit",
+        "branch": "master",
+        "enabled": true
+    },
+    "mdpsec/bug-bounty-hunting-prompts": {
+        "owner": "mdpsec",
+        "name": "bug-bounty-hunting-prompts",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arpitg1304/robotics-agent-skills": {
+        "owner": "arpitg1304",
+        "name": "robotics-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "A7s-AI/a7s": {
+        "owner": "A7s-AI",
+        "name": "a7s",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ashishkaloge/map-design": {
+        "owner": "ashishkaloge",
+        "name": "map-design",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "forgent3d/forgent3d-skills": {
+        "owner": "forgent3d",
+        "name": "forgent3d-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ashishkaloge/coding-agent-guidelines": {
+        "owner": "ashishkaloge",
+        "name": "coding-agent-guidelines",
+        "branch": "main",
+        "enabled": true
+    },
+    "mrvishal2k2/ats-job-hunter": {
+        "owner": "mrvishal2k2",
+        "name": "ats-job-hunter",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Greatbeing/SkillsEco": {
+        "owner": "Greatbeing",
+        "name": "SkillsEco",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "flzzwan1123-ai/bingjian-lab-skills": {
+        "owner": "flzzwan1123-ai",
+        "name": "bingjian-lab-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Freedy-FA/software-copyright-pipeline": {
+        "owner": "Freedy-FA",
+        "name": "software-copyright-pipeline",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ShivaRajBadu/logo-maker": {
+        "owner": "ShivaRajBadu",
+        "name": "logo-maker",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Nexis-ai-tech/nexis-scan-skill": {
+        "owner": "Nexis-ai-tech",
+        "name": "nexis-scan-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zhimsel/agentic-project-manager": {
+        "owner": "zhimsel",
+        "name": "agentic-project-manager",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "aphoristicartist/stackpaca": {
+        "owner": "aphoristicartist",
+        "name": "stackpaca",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arthurcavallari/agy-plugin-porter": {
+        "owner": "arthurcavallari",
+        "name": "agy-plugin-porter",
+        "branch": "main",
+        "enabled": true
+    },
+    "freeorbit/freeorbit-workflow": {
+        "owner": "freeorbit",
+        "name": "freeorbit-workflow",
+        "branch": "main",
+        "enabled": true
+    },
+    "coordinatordb/agent-skills": {
+        "owner": "coordinatordb",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Yash-Koladiya30/App-Screenshot-Maker": {
+        "owner": "Yash-Koladiya30",
+        "name": "App-Screenshot-Maker",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "taskade/mcp": {
+        "owner": "taskade",
+        "name": "mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "Wood7949/claude-code-subagents-claude-code-mcp-config-kit": {
+        "owner": "Wood7949",
+        "name": "claude-code-subagents-claude-code-mcp-config-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Peaky8linders/antifragile-harness": {
+        "owner": "Peaky8linders",
+        "name": "antifragile-harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "avivgerz-hue/MarketingAgent": {
+        "owner": "avivgerz-hue",
+        "name": "MarketingAgent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "skillnest-dev/awesome-safe-claude-skills": {
+        "owner": "skillnest-dev",
+        "name": "awesome-safe-claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ARTTonyTone/Persona5-Style": {
+        "owner": "ARTTonyTone",
+        "name": "Persona5-Style",
+        "branch": "main",
+        "enabled": true
+    },
+    "quantiio/quanti-playbooks": {
+        "owner": "quantiio",
+        "name": "quanti-playbooks",
+        "branch": "main",
+        "enabled": true
+    },
+    "gnldnd11/haetae": {
+        "owner": "gnldnd11",
+        "name": "haetae",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "AJambla/agent-migrations": {
+        "owner": "AJambla",
+        "name": "agent-migrations",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arfin-parween/tests-that-bite": {
+        "owner": "arfin-parween",
+        "name": "tests-that-bite",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "dimakaig/ai-integrator": {
+        "owner": "dimakaig",
+        "name": "ai-integrator",
+        "branch": "main",
+        "enabled": true
+    },
+    "everyinfra/analysis-skills": {
+        "owner": "everyinfra",
+        "name": "analysis-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "pySilver/lem": {
+        "owner": "pySilver",
+        "name": "lem",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "PhyLiusir/mathkit": {
+        "owner": "PhyLiusir",
+        "name": "mathkit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Artvarna/holdnote": {
+        "owner": "Artvarna",
+        "name": "holdnote",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Olib-AI/owl-browser-claude-plugin": {
+        "owner": "Olib-AI",
+        "name": "owl-browser-claude-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "agentskillspro/pruf": {
+        "owner": "agentskillspro",
+        "name": "pruf",
+        "branch": "main",
+        "enabled": true
+    },
+    "nemesis398/ai-memory": {
+        "owner": "nemesis398",
+        "name": "ai-memory",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "congminh-nguyen/micro-theory-slides-beamer": {
+        "owner": "congminh-nguyen",
+        "name": "micro-theory-slides-beamer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "deenukhan/animation-styles": {
+        "owner": "deenukhan",
+        "name": "animation-styles",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "centminmod/claude-plugins": {
+        "owner": "centminmod",
+        "name": "claude-plugins",
+        "branch": "master",
+        "enabled": true
+    },
+    "viewgum/in-this-town-story-skill": {
+        "owner": "viewgum",
+        "name": "in-this-town-story-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cyanxxy/nl-tax-agent-skills": {
+        "owner": "cyanxxy",
+        "name": "nl-tax-agent-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "zagrosi-code/nicodeen": {
+        "owner": "zagrosi-code",
+        "name": "nicodeen",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "m4bwav/roblox-agent": {
+        "owner": "m4bwav",
+        "name": "roblox-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Natiq-studio/natiq-darija": {
+        "owner": "Natiq-studio",
+        "name": "natiq-darija",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cedricfarinazzo/agile-skills": {
+        "owner": "cedricfarinazzo",
+        "name": "agile-skills",
+        "branch": "master",
+        "enabled": true
+    },
+    "Aymendjmax/Resol-ui-motion-sound-skill": {
+        "owner": "Aymendjmax",
+        "name": "Resol-ui-motion-sound-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Extinxi/vestigium": {
+        "owner": "Extinxi",
+        "name": "vestigium",
+        "branch": "main",
+        "enabled": true
+    },
+    "8323rr4/deidara": {
+        "owner": "8323rr4",
+        "name": "deidara",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jpease/raven": {
+        "owner": "jpease",
+        "name": "raven",
+        "branch": "main",
+        "enabled": true
+    },
+    "DattaDhebe/ape": {
+        "owner": "DattaDhebe",
+        "name": "ape",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "f-tiger/verified-ai-free-tiers": {
+        "owner": "f-tiger",
+        "name": "verified-ai-free-tiers",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Latona-Labs/postship": {
+        "owner": "Latona-Labs",
+        "name": "postship",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xingkongliang/skills-manager": {
+        "owner": "xingkongliang",
+        "name": "skills-manager",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "filtalgo/Filtmall-Shopping-Skill": {
+        "owner": "filtalgo",
+        "name": "Filtmall-Shopping-Skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "CalQuity/rung": {
+        "owner": "CalQuity",
+        "name": "rung",
+        "branch": "main",
+        "enabled": true
+    },
+    "Richicinschi/awesome-agent-workflows": {
+        "owner": "Richicinschi",
+        "name": "awesome-agent-workflows",
+        "branch": "main",
+        "enabled": true
+    },
+    "millennialdreamer/millen-prism": {
+        "owner": "millennialdreamer",
+        "name": "millen-prism",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "felipe-diniz/keel": {
+        "owner": "felipe-diniz",
+        "name": "keel",
+        "branch": "main",
+        "enabled": true
+    },
+    "ahmedosama181/cv-builder": {
+        "owner": "ahmedosama181",
+        "name": "cv-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "8bitgfx/drip": {
+        "owner": "8bitgfx",
+        "name": "drip",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "syydaniel/duihua-bian-jineng": {
+        "owner": "syydaniel",
+        "name": "duihua-bian-jineng",
+        "branch": "main",
+        "enabled": true
+    },
+    "infinitegameplayer/sovereign-ecosystem": {
+        "owner": "infinitegameplayer",
+        "name": "sovereign-ecosystem",
+        "branch": "master",
+        "enabled": true
+    },
+    "LuCazzola/skills": {
+        "owner": "LuCazzola",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "geemalfernando/recreate-website": {
+        "owner": "geemalfernando",
+        "name": "recreate-website",
+        "branch": "main",
+        "enabled": true
+    },
+    "javadzareei/overfit-audit": {
+        "owner": "javadzareei",
+        "name": "overfit-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dbr0vskyi/tempergraph": {
+        "owner": "dbr0vskyi",
+        "name": "tempergraph",
+        "branch": "main",
+        "enabled": true
+    },
+    "LeoBernazzoli/co-op": {
+        "owner": "LeoBernazzoli",
+        "name": "co-op",
+        "branch": "main",
+        "enabled": true
+    },
+    "WenyuChiou/reply-like-me": {
+        "owner": "WenyuChiou",
+        "name": "reply-like-me",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "RobbeHeynderickx/Leads-generator-agent": {
+        "owner": "RobbeHeynderickx",
+        "name": "Leads-generator-agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "magichourhq/skills": {
         "owner": "magichourhq",
         "name": "skills",

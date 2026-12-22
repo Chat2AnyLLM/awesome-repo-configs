@@ -8360,5 +8360,215 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "sodam-ai/SoDam-RenderBoss": {
+    "owner": "sodam-ai",
+    "name": "SoDam-RenderBoss",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ilenkov4you/murrow-podcast-production-skills": {
+    "owner": "ilenkov4you",
+    "name": "murrow-podcast-production-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "manishsingh0/software-factory-kit": {
+    "owner": "manishsingh0",
+    "name": "software-factory-kit",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "eticastudio/agents-in-production": {
+    "owner": "eticastudio",
+    "name": "agents-in-production",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "AhmadY1998/claude-software-factory": {
+    "owner": "AhmadY1998",
+    "name": "claude-software-factory",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Kaivian/ui-ux-agent-skills": {
+    "owner": "Kaivian",
+    "name": "ui-ux-agent-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "niksavis/SWARM-IT": {
+    "owner": "niksavis",
+    "name": "SWARM-IT",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "mldll/is-it-really-real": {
+    "owner": "mldll",
+    "name": "is-it-really-real",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Aleksander-Siebert/join-medicis-ressources": {
+    "owner": "Aleksander-Siebert",
+    "name": "join-medicis-ressources",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "rezzminator/handoff-compaction": {
+    "owner": "rezzminator",
+    "name": "handoff-compaction",
+    "branch": "develop",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "abdd8433/claude-code-quality-model-router": {
+    "owner": "abdd8433",
+    "name": "claude-code-quality-model-router",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "LuCazzola/parallax": {
+    "owner": "LuCazzola",
+    "name": "parallax",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kyroco/masthead": {
+    "owner": "kyroco",
+    "name": "masthead",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "viamindev/cgPilot": {
+    "owner": "viamindev",
+    "name": "cgPilot",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zeikar/dotomata": {
+    "owner": "zeikar",
+    "name": "dotomata",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "cbeeswax/karkhana": {
+    "owner": "cbeeswax",
+    "name": "karkhana",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "itailiors/donewell": {
+    "owner": "itailiors",
+    "name": "donewell",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "elizadoltu/keelwright": {
+    "owner": "elizadoltu",
+    "name": "keelwright",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "rohitg00/awesome-claude-code-toolkit": {
+    "owner": "rohitg00",
+    "name": "awesome-claude-code-toolkit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "primeline-ai/evolving-lite": {
+    "owner": "primeline-ai",
+    "name": "evolving-lite",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "tbogdan/llm-orchestrator": {
+    "owner": "tbogdan",
+    "name": "llm-orchestrator",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "xmejkal/spark": {
+    "owner": "xmejkal",
+    "name": "spark",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "JoDi-SDD/JoDi-SDD": {
+    "owner": "JoDi-SDD",
+    "name": "JoDi-SDD",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Aliquanto3/agent-cost-kit": {
+    "owner": "Aliquanto3",
+    "name": "agent-cost-kit",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Yash-Koladiya30/App-Screenshot-Maker": {
+    "owner": "Yash-Koladiya30",
+    "name": "App-Screenshot-Maker",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "gnldnd11/haetae": {
+    "owner": "gnldnd11",
+    "name": "haetae",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "pySilver/lem": {
+    "owner": "pySilver",
+    "name": "lem",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "zagrosi-code/nicodeen": {
+    "owner": "zagrosi-code",
+    "name": "nicodeen",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "jpease/raven": {
+    "owner": "jpease",
+    "name": "raven",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "8bitgfx/drip": {
+    "owner": "8bitgfx",
+    "name": "drip",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
