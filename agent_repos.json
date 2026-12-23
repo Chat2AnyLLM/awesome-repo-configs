@@ -8605,5 +8605,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "athola/night-market-flow": {
+    "owner": "athola",
+    "name": "night-market-flow",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "daycry/custom-agents": {
+    "owner": "daycry",
+    "name": "custom-agents",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

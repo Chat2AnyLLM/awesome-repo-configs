@@ -58835,5 +58835,122 @@
     "repoOwner": "Magistairs",
     "repoName": "The-Game-Making-Agent-Art",
     "repoBranch": "main"
+  },
+  "athola/night-market-flow": {
+    "name": "athola/night-market-flow",
+    "description": "23 workflow plugins: TDD enforcement hooks, git/PR workflows, spec-driven development, code review, documentation and AI-slop detection, project lifecycle, fix-from-error, maintenance automation, context optimization,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "athola",
+    "repoName": "night-market-flow",
+    "repoBranch": "master"
+  },
+  "j3lte/dutch-data": {
+    "name": "j3lte/dutch-data",
+    "description": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "j3lte",
+    "repoName": "dutch-data",
+    "repoBranch": "main"
+  },
+  "0xpratzyy/dissect": {
+    "name": "0xpratzyy/dissect",
+    "description": "Let Claude watch and analyze any video (YouTube, TikTok, Reels, X): get a frame-accurate blueprint you can rebuild from. A free Claude Code skill.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "0xpratzyy",
+    "repoName": "dissect",
+    "repoBranch": "main"
+  },
+  "Skynettheone/claude-themes": {
+    "name": "Skynettheone/claude-themes",
+    "description": "Claude Code themes for the desktop app and terminal: 908 color themes like Catppuccin, Dracula, Tokyo Night and Nord, plus a gallery of animated themes by other creators.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Skynettheone",
+    "repoName": "claude-themes",
+    "repoBranch": "main"
+  },
+  "eduardoghi/reverse-engineering-skills": {
+    "name": "eduardoghi/reverse-engineering-skills",
+    "description": "An AI-assisted reverse engineering toolkit with skills for Codex and Claude Code, specialized binary analysis utilities, decompilation workflows, and reproducible tests.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eduardoghi",
+    "repoName": "reverse-engineering-skills",
+    "repoBranch": "main"
+  },
+  "email-marketing-skills-hub/bluesky-posts-skills": {
+    "name": "email-marketing-skills-hub/bluesky-posts-skills",
+    "description": "Bluesky Posts Skills - Automations.app | 12 original agent skills for Bluesky organic posts, threads, AT Protocol, accessibility and analysis.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "email-marketing-skills-hub",
+    "repoName": "bluesky-posts-skills",
+    "repoBranch": "main"
+  },
+  "rootnull-dev/ghostscan": {
+    "name": "rootnull-dev/ghostscan",
+    "description": "Look inside a skill or repo before your AI installs it. Local, read-only checks for hidden instructions and risky code. Automatic in Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rootnull-dev",
+    "repoName": "ghostscan",
+    "repoBranch": "main"
+  },
+  "Cassiiopeia/ProKaTalk": {
+    "name": "Cassiiopeia/ProKaTalk",
+    "description": "ProKaTalk (\ud504\ub85c \uce74\ud1a1 \u00b7 \ud504\ub85c\uce74\ud1a1): KakaoTalk skill and CLI for AI agents, \uce74\uce74\uc624\ud1a1 \uc2a4\ud0ac. Read, search, export and send on macOS and Windows",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Cassiiopeia",
+    "repoName": "ProKaTalk",
+    "repoBranch": "develop"
+  },
+  "joboyx/my-creative-studio": {
+    "name": "joboyx/my-creative-studio",
+    "description": "Agent skill and CLI: run a creative media job the way a studio runs one, with user gates, a budget, checks on every output and a live studio page.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "joboyx",
+    "repoName": "my-creative-studio",
+    "repoBranch": "main"
+  },
+  "daycry/custom-agents": {
+    "name": "daycry/custom-agents",
+    "description": "Spec-driven development workflows for Claude Code, Codex, and OpenCode. Define requirements, estimate effort and cost, approve a plan, then track implementation, review, and test evidence in a project ledger.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "daycry",
+    "repoName": "custom-agents",
+    "repoBranch": "master"
+  },
+  "Stayfinmatch/skdatalabs-b2b-scrapers-mcp": {
+    "name": "Stayfinmatch/skdatalabs-b2b-scrapers-mcp",
+    "description": "Official MCP server for 46 government & regulated B2B registries (SEC EDGAR, USDOT FMCSA, CMS NPI, EU VIES, GLEIF) & 9-chain stablecoin/OFAC KYB preflight",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Stayfinmatch",
+    "repoName": "skdatalabs-b2b-scrapers-mcp",
+    "repoBranch": "main"
+  },
+  "Stayfinmatch/polymarket-kalshi-arbitrage-bot-template": {
+    "name": "Stayfinmatch/polymarket-kalshi-arbitrage-bot-template",
+    "description": "SKArbitra MCP \u2014 Zero-custody Polymarket CLOB V2 (pUSD) unsigned order templates, NegRisk cross-venue spread scanner & router-allowlist EVM DEX quotes",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Stayfinmatch",
+    "repoName": "polymarket-kalshi-arbitrage-bot-template",
+    "repoBranch": "main"
+  },
+  "workbench-agents/workbench": {
+    "name": "workbench-agents/workbench",
+    "description": "dima-lurie's Claude Code plugin marketplace: Blueprint and caliper.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "workbench-agents",
+    "repoName": "workbench",
+    "repoBranch": "main"
   }
 }

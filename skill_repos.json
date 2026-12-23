@@ -66592,5 +66592,106 @@
         "name": "The-Game-Making-Agent-Art",
         "branch": "main",
         "enabled": true
+    },
+    "athola/night-market-flow": {
+        "owner": "athola",
+        "name": "night-market-flow",
+        "branch": "master",
+        "enabled": true
+    },
+    "j3lte/dutch-data": {
+        "owner": "j3lte",
+        "name": "dutch-data",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "0xpratzyy/dissect": {
+        "owner": "0xpratzyy",
+        "name": "dissect",
+        "branch": "main",
+        "enabled": true
+    },
+    "eduardoghi/reverse-engineering-skills": {
+        "owner": "eduardoghi",
+        "name": "reverse-engineering-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "QidarSarhan/archiveproof": {
+        "owner": "QidarSarhan",
+        "name": "archiveproof",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "drkostas/3d-review": {
+        "owner": "drkostas",
+        "name": "3d-review",
+        "branch": "main",
+        "enabled": true
+    },
+    "effe-exe/ghost-studio": {
+        "owner": "effe-exe",
+        "name": "ghost-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "email-marketing-skills-hub/bluesky-posts-skills": {
+        "owner": "email-marketing-skills-hub",
+        "name": "bluesky-posts-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rootnull-dev/ghostscan": {
+        "owner": "rootnull-dev",
+        "name": "ghostscan",
+        "branch": "main",
+        "enabled": true
+    },
+    "Cassiiopeia/ProKaTalk": {
+        "owner": "Cassiiopeia",
+        "name": "ProKaTalk",
+        "branch": "develop",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jeoncwcw/paper-logic": {
+        "owner": "jeoncwcw",
+        "name": "paper-logic",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "joboyx/my-creative-studio": {
+        "owner": "joboyx",
+        "name": "my-creative-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "daycry/custom-agents": {
+        "owner": "daycry",
+        "name": "custom-agents",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Stayfinmatch/skdatalabs-b2b-scrapers-mcp": {
+        "owner": "Stayfinmatch",
+        "name": "skdatalabs-b2b-scrapers-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Stayfinmatch/polymarket-kalshi-arbitrage-bot-template": {
+        "owner": "Stayfinmatch",
+        "name": "polymarket-kalshi-arbitrage-bot-template",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
