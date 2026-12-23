@@ -66472,5 +66472,125 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "zenstory-ai/oh-story": {
+        "owner": "zenstory-ai",
+        "name": "oh-story",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "openonion/connectonion": {
+        "owner": "openonion",
+        "name": "connectonion",
+        "branch": "main",
+        "enabled": true
+    },
+    "nanafy/memhole": {
+        "owner": "nanafy",
+        "name": "memhole",
+        "branch": "master",
+        "enabled": true
+    },
+    "arpitnath/claude-capsule-kit": {
+        "owner": "arpitnath",
+        "name": "claude-capsule-kit",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "PetrHula/unslop-cs": {
+        "owner": "PetrHula",
+        "name": "unslop-cs",
+        "branch": "main",
+        "enabled": true
+    },
+    "lein-goedbloed/claude-orchestration-setup": {
+        "owner": "lein-goedbloed",
+        "name": "claude-orchestration-setup",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "verosecurity/agent-security-plugins": {
+        "owner": "verosecurity",
+        "name": "agent-security-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "adidotai/liarliar": {
+        "owner": "adidotai",
+        "name": "liarliar",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kims6305-bjk/cinematic-html-deck": {
+        "owner": "kims6305-bjk",
+        "name": "cinematic-html-deck",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "openonion/handoff": {
+        "owner": "openonion",
+        "name": "handoff",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "oil-oil/oil-video": {
+        "owner": "oil-oil",
+        "name": "oil-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cxc1344/taste-engine": {
+        "owner": "cxc1344",
+        "name": "taste-engine",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "rebelytics/sistrix-mcp": {
+        "owner": "rebelytics",
+        "name": "sistrix-mcp",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "rebelytics/ai-citation-outreach": {
+        "owner": "rebelytics",
+        "name": "ai-citation-outreach",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Kfir56/cockpit": {
+        "owner": "Kfir56",
+        "name": "cockpit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "roberthevesi/skills": {
+        "owner": "roberthevesi",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "docutray/devflow-skill": {
+        "owner": "docutray",
+        "name": "devflow-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Magistairs/The-Game-Making-Agent-Art": {
+        "owner": "Magistairs",
+        "name": "The-Game-Making-Agent-Art",
+        "branch": "main",
+        "enabled": true
     }
 }

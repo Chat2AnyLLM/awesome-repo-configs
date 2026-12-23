@@ -58736,5 +58736,104 @@
     "repoOwner": "Bin0917",
     "repoName": "your-call",
     "repoBranch": "main"
+  },
+  "zenstory-ai/oh-story": {
+    "name": "zenstory-ai/oh-story",
+    "description": "\u7f51\u6587\u5199\u4f5c Agent \u6280\u80fd\u5305\uff1a\u626b\u699c\u3001\u62c6\u6587\u3001\u5927\u7eb2\u7ec6\u7eb2\u3001\u957f\u77ed\u7bc7\u8fde\u8f7d\u3001\u4f0f\u7b14\u8ffd\u8e2a\u3001\u53bbAI\u5473\u4e0e\u5c01\u9762\u751f\u6210\uff0c\u9002\u914d Claude Code / Codex \u7b49 \uff5c Agent skills for writing web novels",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zenstory-ai",
+    "repoName": "oh-story",
+    "repoBranch": "main"
+  },
+  "nanafy/memhole": {
+    "name": "nanafy/memhole",
+    "description": "Stop writing handoff notes. Your coding agents search past chats with receipts, scoring 97.4% on LongMemEval-S, the highest of 8 tools compared. See mem \u2713 in your footer, sit back and relax. Works in Claude Code, Code...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nanafy",
+    "repoName": "memhole",
+    "repoBranch": "master"
+  },
+  "PetrHula/unslop-cs": {
+    "name": "PetrHula/unslop-cs",
+    "description": "Redaktor pro \u010desk\u00e9 texty psan\u00e9 s AI: najde a oprav\u00ed AI vzorce, nic si nevymysl\u00ed, lidsk\u00fd text nech\u00e1 b\u00fdt. Skill pro Claude a dal\u0161\u00ed agenty.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PetrHula",
+    "repoName": "unslop-cs",
+    "repoBranch": "main"
+  },
+  "lein-goedbloed/claude-orchestration-setup": {
+    "name": "lein-goedbloed/claude-orchestration-setup",
+    "description": "One chat you talk to, a team of Claude Code agents that builds. Rules, agents, skills and scripts for an orchestrator setup: parallel Sonnet builders, fresh Opus reviewers, a memory-safe job queue and weekly token mea...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lein-goedbloed",
+    "repoName": "claude-orchestration-setup",
+    "repoBranch": "main"
+  },
+  "verosecurity/agent-security-plugins": {
+    "name": "verosecurity/agent-security-plugins",
+    "description": "Security plugins for AI coding agents (Claude Code, Cursor, Codex, GitHub Copilot) from Vero Security.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "verosecurity",
+    "repoName": "agent-security-plugins",
+    "repoBranch": "main"
+  },
+  "adidotai/liarliar": {
+    "name": "adidotai/liarliar",
+    "description": "Claude Code hook and agent skill that stops false \"done\" claims. Every coding agent turn that changes files ends with a verification receipt, checked against the commands that really ran. No dependencies, no network.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "adidotai",
+    "repoName": "liarliar",
+    "repoBranch": "main"
+  },
+  "cxc1344/taste-engine": {
+    "name": "cxc1344/taste-engine",
+    "description": "Anti-slop design & motion taste OS for AI coding agents \u2014 20 style worlds with runnable specimens, tactile motion physics, bundled offline fonts, originality gate, real-browser QA. Stop shipping purple-gradient AI slop.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cxc1344",
+    "repoName": "taste-engine",
+    "repoBranch": "main"
+  },
+  "Kfir56/cockpit": {
+    "name": "Kfir56/cockpit",
+    "description": "A slim band above the Claude Code prompt: usage meters, model switch, mode toggles, prompt suggestions",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Kfir56",
+    "repoName": "cockpit",
+    "repoBranch": "main"
+  },
+  "roberthevesi/skills": {
+    "name": "roberthevesi/skills",
+    "description": "Commands for coding agents that take work from idea to production, one session at a time. Works with Claude Code, Codex, Copilot, Cursor and other Agent Skills agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "roberthevesi",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "docutray/devflow-skill": {
+    "name": "docutray/devflow-skill",
+    "description": "Complete agile development workflow commands for Claude Code. Framework-agnostic slash commands for GitHub-based development: research, epic planning, feature specs, implementation, validation, and PR review.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "docutray",
+    "repoName": "devflow-skill",
+    "repoBranch": "main"
+  },
+  "Magistairs/The-Game-Making-Agent-Art": {
+    "name": "Magistairs/The-Game-Making-Agent-Art",
+    "description": "The Game Making Agent: Art \u2014 replayable processes to make simple 2D game art, each with a declaration tgma can read.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Magistairs",
+    "repoName": "The-Game-Making-Agent-Art",
+    "repoBranch": "main"
   }
 }

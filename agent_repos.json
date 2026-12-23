@@ -8591,5 +8591,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "arpitnath/claude-capsule-kit": {
+    "owner": "arpitnath",
+    "name": "claude-capsule-kit",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "lein-goedbloed/claude-orchestration-setup": {
+    "owner": "lein-goedbloed",
+    "name": "claude-orchestration-setup",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
