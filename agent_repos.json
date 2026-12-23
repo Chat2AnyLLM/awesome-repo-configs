@@ -8570,5 +8570,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "jubscodes/harness": {
+    "owner": "jubscodes",
+    "name": "harness",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "bop-clocktower/canary": {
+    "owner": "bop-clocktower",
+    "name": "canary",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "albert0703/swarm-fits-the-bill": {
+    "owner": "albert0703",
+    "name": "swarm-fits-the-bill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

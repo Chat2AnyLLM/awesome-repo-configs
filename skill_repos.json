@@ -66357,5 +66357,120 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "qbeka/jev-job-search": {
+        "owner": "qbeka",
+        "name": "jev-job-search",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "oaze-aigc/wechat-official-account-ops-skill": {
+        "owner": "oaze-aigc",
+        "name": "wechat-official-account-ops-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "hyperb1iss/hyperskills": {
+        "owner": "hyperb1iss",
+        "name": "hyperskills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "r-ayin/sunset-prediction": {
+        "owner": "r-ayin",
+        "name": "sunset-prediction",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jubscodes/harness": {
+        "owner": "jubscodes",
+        "name": "harness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "bop-clocktower/canary": {
+        "owner": "bop-clocktower",
+        "name": "canary",
+        "branch": "main",
+        "enabled": true
+    },
+    "Veer376/browser-sense": {
+        "owner": "Veer376",
+        "name": "browser-sense",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "orbitextechlab/mobile-app-studio": {
+        "owner": "orbitextechlab",
+        "name": "mobile-app-studio",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "s4msky/broom": {
+        "owner": "s4msky",
+        "name": "broom",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "depuschm/procedural-generation-guidelines": {
+        "owner": "depuschm",
+        "name": "procedural-generation-guidelines",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "hiennguyenle/crew": {
+        "owner": "hiennguyenle",
+        "name": "crew",
+        "branch": "main",
+        "enabled": true
+    },
+    "yuzhang-zhong/lego-style-video": {
+        "owner": "yuzhang-zhong",
+        "name": "lego-style-video",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "geemalfernando/ethical-hacking-skill": {
+        "owner": "geemalfernando",
+        "name": "ethical-hacking-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "chordpli/asis-tobe": {
+        "owner": "chordpli",
+        "name": "asis-tobe",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "procontext-ai/ux-skill": {
+        "owner": "procontext-ai",
+        "name": "ux-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "albert0703/swarm-fits-the-bill": {
+        "owner": "albert0703",
+        "name": "swarm-fits-the-bill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Bin0917/your-call": {
+        "owner": "Bin0917",
+        "name": "your-call",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

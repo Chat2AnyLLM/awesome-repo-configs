@@ -58637,5 +58637,104 @@
     "repoOwner": "DanielLambo",
     "repoName": "fintech-doctor-skill",
     "repoBranch": "main"
+  },
+  "hyperb1iss/hyperskills": {
+    "name": "hyperb1iss/hyperskills",
+    "description": "Agent skills for the things strong models still get wrong. For Claude Code, Codex, and any agent that reads SKILL.md, with evals in the repo and the ties published too.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hyperb1iss",
+    "repoName": "hyperskills",
+    "repoBranch": "main"
+  },
+  "bop-clocktower/canary": {
+    "name": "bop-clocktower/canary",
+    "description": "Canary \u2014 AI-powered test automation agent. Generate, review, recommend, and de-flake tests across Playwright, Vitest, Pytest, and k6, as a Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bop-clocktower",
+    "repoName": "canary",
+    "repoBranch": "main"
+  },
+  "Veer376/browser-sense": {
+    "name": "Veer376/browser-sense",
+    "description": "Browser skill for Claude Code, Codex and Antigravity. Give your agent ears: it uses a real Chrome, waits until a page changes, and carries on. Browser automation on Playwright CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Veer376",
+    "repoName": "browser-sense",
+    "repoBranch": "main"
+  },
+  "depuschm/procedural-generation-guidelines": {
+    "name": "depuschm/procedural-generation-guidelines",
+    "description": "Source-linked procedural generation guidelines, general and by content type: noise, seeds, terrain, caves, dungeons, cities, items, quests and more. Case studies of how games like Minecraft, Terraria and The Binding o...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "depuschm",
+    "repoName": "procedural-generation-guidelines",
+    "repoBranch": "main"
+  },
+  "hiennguyenle/crew": {
+    "name": "hiennguyenle/crew",
+    "description": "crew: a Claude Code plugin that runs one task as a small team of Claude sessions: a lead who plans and reviews, engineers who build, and QA who tests.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hiennguyenle",
+    "repoName": "crew",
+    "repoBranch": "main"
+  },
+  "yuzhang-zhong/lego-style-video": {
+    "name": "yuzhang-zhong/lego-style-video",
+    "description": "Make LEGO-style stop-motion brickfilms from a story. Agent Skill with consistent minifigures, free local MP4/GIF animatics, 9:16 storyboards and optional AI video prompts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yuzhang-zhong",
+    "repoName": "lego-style-video",
+    "repoBranch": "main"
+  },
+  "geemalfernando/ethical-hacking-skill": {
+    "name": "geemalfernando/ethical-hacking-skill",
+    "description": "Claude skill for legal security testing: scope, safe checks, CVSS scores, load testing and clear pentest reports.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "geemalfernando",
+    "repoName": "ethical-hacking-skill",
+    "repoBranch": "main"
+  },
+  "chordpli/asis-tobe": {
+    "name": "chordpli/asis-tobe",
+    "description": "Turns a PR into one before/after page: data, API, screen, rollback.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "chordpli",
+    "repoName": "asis-tobe",
+    "repoBranch": "main"
+  },
+  "procontext-ai/ux-skill": {
+    "name": "procontext-ai/ux-skill",
+    "description": "ux.md for Claude Code - keeps your team's shared understanding of the context of use in a ux.md next to the code, and adds the relevant user context and requirements to every coding session. By ProContext.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "procontext-ai",
+    "repoName": "ux-skill",
+    "repoBranch": "main"
+  },
+  "albert0703/swarm-fits-the-bill": {
+    "name": "albert0703/swarm-fits-the-bill",
+    "description": "A Claude Code plugin that respects your token bill and your attention while it runs an agent swarm for you: a workflow that investigates, designs, builds and reviews.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "albert0703",
+    "repoName": "swarm-fits-the-bill",
+    "repoBranch": "main"
+  },
+  "Bin0917/your-call": {
+    "name": "Bin0917/your-call",
+    "description": "Claude writes the code. Logic? Your call. A Claude Code plugin that asks you every behavior decision, grades your answers, and blocks edits until you say go.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Bin0917",
+    "repoName": "your-call",
+    "repoBranch": "main"
   }
 }
