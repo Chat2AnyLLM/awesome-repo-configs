@@ -1,4 +1,22 @@
 {
+  "Aturio/pasal-id-mcp": {
+    "name": "pasal-id-plugins",
+    "description": "Official Pasal.id Claude Code plugin and MCP server for grounded Indonesian legislation (UU, PP, Perpres, Permen, Perda) and Constitutional Court (MK) decisions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Aturio",
+    "repoName": "pasal-id-mcp",
+    "repoBranch": "main"
+  },
+  "Aturio/aturio-readers": {
+    "name": "aturio-readers",
+    "description": "Official Aturio Claude Code plugin marketplace for source-linked legal research across Singapore (laws.sg), Malaysia (mylaw.my), Brunei (bruneilaws.com), and Sri Lanka (srilaws.com).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Aturio",
+    "repoName": "aturio-readers",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
