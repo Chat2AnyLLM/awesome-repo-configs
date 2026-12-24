@@ -39919,7 +39919,7 @@
   },
   "tuantqse90/moltnode-mcp": {
     "name": "tuantqse90/moltnode-mcp",
-    "description": "MoltNode by Chord: read 31 blockchains over JSON-RPC and get DEX swap quotes and unsigned transactions via Chord. Two hosted MCP servers (MoltNode, Chord) and three skills. No API key; non-custodial.",
+    "description": "MoltNode by Chord: read many blockchains over JSON-RPC and get DEX swap quotes and unsigned transactions via Chord. Two hosted MCP servers (MoltNode, Chord) and three skills. No API key; non-custodial.",
     "enabled": true,
     "type": "marketplace",
     "repoOwner": "tuantqse90",
