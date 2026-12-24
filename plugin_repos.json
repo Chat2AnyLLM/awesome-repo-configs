@@ -59042,5 +59042,104 @@
     "repoOwner": "FiscalAPI",
     "repoName": "fiscalapi-ai",
     "repoBranch": "main"
+  },
+  "ai-guard-dev/eslint-plugin-ai-guard": {
+    "name": "ai-guard-dev/eslint-plugin-ai-guard",
+    "description": "Guardrails for AI-written JavaScript and TypeScript: 33 ESLint rules, checks for weakened tests, npm package checks, MCP server, and hooks for Claude Code, Cursor and Codex. SARIF for GitHub Code Scanning.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ai-guard-dev",
+    "repoName": "eslint-plugin-ai-guard",
+    "repoBranch": "main"
+  },
+  "nomadop/session-watcher": {
+    "name": "nomadop/session-watcher",
+    "description": "Context is inventory. Stands watch over long-running agent sessions: hands off in time, never rewrites.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nomadop",
+    "repoName": "session-watcher",
+    "repoBranch": "main"
+  },
+  "aymanaboghonim/agent-groundwork": {
+    "name": "aymanaboghonim/agent-groundwork",
+    "description": "Skills, agents and CI guards for Claude Code and other AI coding agents, with security checks and copy-paste examples. Work in progress (0.1).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aymanaboghonim",
+    "repoName": "agent-groundwork",
+    "repoBranch": "main"
+  },
+  "The-Hasanov/better-buddy": {
+    "name": "The-Hasanov/better-buddy",
+    "description": "A 3D virtual pet for Claude Code. Hatch a terminal buddy with its own creature, personality and voice.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "The-Hasanov",
+    "repoName": "better-buddy",
+    "repoBranch": "main"
+  },
+  "montybwolfe/bondline": {
+    "name": "montybwolfe/bondline",
+    "description": "A natural-language chemistry engine for Claude",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "montybwolfe",
+    "repoName": "bondline",
+    "repoBranch": "main"
+  },
+  "DdosUnoIL/Cloude-voiceOp": {
+    "name": "DdosUnoIL/Cloude-voiceOp",
+    "description": "Talk to Claude Code by voice, fully local (Whisper + Piper/Kokoro). 10 languages, including Hebrew and Arabic. Windows.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DdosUnoIL",
+    "repoName": "Cloude-voiceOp",
+    "repoBranch": "main"
+  },
+  "rids-sudo/blueprint-web-builder": {
+    "name": "rids-sudo/blueprint-web-builder",
+    "description": "A Claude skill that asks clarifying questions before building a website or app, confirms a plain-text spec, then reviews the generated code for security issues.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rids-sudo",
+    "repoName": "blueprint-web-builder",
+    "repoBranch": "main"
+  },
+  "rcsracing93/3mf-builder": {
+    "name": "rcsracing93/3mf-builder",
+    "description": "Claude skill that builds, changes and checks Bambu Studio project files (3MF): presets, colors, settings, pauses and calibration towers, with rules taken from the Bambu Studio source.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rcsracing93",
+    "repoName": "3mf-builder",
+    "repoBranch": "main"
+  },
+  "smallanorak/devpipeline-skills": {
+    "name": "smallanorak/devpipeline-skills",
+    "description": "\u4e2d\u6587\u5168\u6808\u7814\u53d1\u6d41\u6c34\u7ebf Skill \u5305 | 17 \u4e2a Skill \u8986\u76d6\u9700\u6c42\u5206\u6790\u3001\u4ee3\u7801\u7f16\u7801\u3001\u529f\u80fd\u6d4b\u8bd5\u3001\u8fd0\u7ef4\u90e8\u7f72\u3001\u95ee\u9898\u6392\u67e5\uff0c\u9075\u5faa\u6807\u51c6 SKILL.md",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "smallanorak",
+    "repoName": "devpipeline-skills",
+    "repoBranch": "main"
+  },
+  "mrmusmartin/invoice-to-slovak-peppol": {
+    "name": "mrmusmartin/invoice-to-slovak-peppol",
+    "description": "Skill pre Claude: z PDF fakt\u00far vytvor\u00ed slovensk\u00e9 e-fakt\u00fary v XML (Peppol BIS Billing 3.0 / UBL 2.1), povinn\u00e9 od 1. 1. 2027. Pravidl\u00e1 Peppol sa s\u0165ahuj\u00fa zvl\u00e1\u0161\u0165. | Claude skill: turns PDF invoices into Slovak e-invoices...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mrmusmartin",
+    "repoName": "invoice-to-slovak-peppol",
+    "repoBranch": "main"
+  },
+  "Sanoy24/job-outreach-skill": {
+    "name": "Sanoy24/job-outreach-skill",
+    "description": "An Agent Skill that runs your job search as a pipeline: eligibility first, verified contacts, honest ATS-safe CVs and cover letters, and a tracker as memory.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sanoy24",
+    "repoName": "job-outreach-skill",
+    "repoBranch": "main"
   }
 }

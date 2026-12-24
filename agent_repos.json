@@ -8640,5 +8640,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "The-Hasanov/better-buddy": {
+    "owner": "The-Hasanov",
+    "name": "better-buddy",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

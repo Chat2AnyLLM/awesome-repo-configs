@@ -66805,5 +66805,130 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "futantan/agent-skills.md": {
+        "owner": "futantan",
+        "name": "agent-skills.md",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "atharva557/teach-me-everything": {
+        "owner": "atharva557",
+        "name": "teach-me-everything",
+        "branch": "main",
+        "enabled": true
+    },
+    "imagine-art/CreativeWorkshop-for-Agents": {
+        "owner": "imagine-art",
+        "name": "CreativeWorkshop-for-Agents",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "omnieditxstudio-IT/antigravity-animation-skill": {
+        "owner": "omnieditxstudio-IT",
+        "name": "antigravity-animation-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ai-guard-dev/eslint-plugin-ai-guard": {
+        "owner": "ai-guard-dev",
+        "name": "eslint-plugin-ai-guard",
+        "branch": "main",
+        "enabled": true
+    },
+    "divyanshu-patil/blooby": {
+        "owner": "divyanshu-patil",
+        "name": "blooby",
+        "branch": "main",
+        "enabled": true
+    },
+    "muyang520/MuProbe-Agent": {
+        "owner": "muyang520",
+        "name": "MuProbe-Agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nomadop/session-watcher": {
+        "owner": "nomadop",
+        "name": "session-watcher",
+        "branch": "main",
+        "enabled": true
+    },
+    "aymanaboghonim/agent-groundwork": {
+        "owner": "aymanaboghonim",
+        "name": "agent-groundwork",
+        "branch": "main",
+        "enabled": true
+    },
+    "The-Hasanov/better-buddy": {
+        "owner": "The-Hasanov",
+        "name": "better-buddy",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "montybwolfe/bondline": {
+        "owner": "montybwolfe",
+        "name": "bondline",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DdosUnoIL/Cloude-voiceOp": {
+        "owner": "DdosUnoIL",
+        "name": "Cloude-voiceOp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dhyey3333/showpiece": {
+        "owner": "dhyey3333",
+        "name": "showpiece",
+        "branch": "main",
+        "enabled": true
+    },
+    "rids-sudo/blueprint-web-builder": {
+        "owner": "rids-sudo",
+        "name": "blueprint-web-builder",
+        "branch": "main",
+        "enabled": true
+    },
+    "rcsracing93/3mf-builder": {
+        "owner": "rcsracing93",
+        "name": "3mf-builder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "smallanorak/devpipeline-skills": {
+        "owner": "smallanorak",
+        "name": "devpipeline-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "SysconAustralia/click-to-frame": {
+        "owner": "SysconAustralia",
+        "name": "click-to-frame",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mrmusmartin/invoice-to-slovak-peppol": {
+        "owner": "mrmusmartin",
+        "name": "invoice-to-slovak-peppol",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sanoy24/job-outreach-skill": {
+        "owner": "Sanoy24",
+        "name": "job-outreach-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
