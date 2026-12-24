@@ -59141,5 +59141,113 @@
     "repoOwner": "Sanoy24",
     "repoName": "job-outreach-skill",
     "repoBranch": "main"
+  },
+  "jandira-tech/jubarte": {
+    "name": "jandira-tech/jubarte",
+    "description": "Word-faithful DOCX redlines and rendering without Word: a Rust engine with a Mac app, in-browser wasm, and Python and Node bindings. Scored against Microsoft Word.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jandira-tech",
+    "repoName": "jubarte",
+    "repoBranch": "main"
+  },
+  "lunashirley/rodokmen-matrika": {
+    "name": "lunashirley/rodokmen-matrika",
+    "description": "Rodokmen z \u010desk\u00fdch matrik, rodinn\u00fd web a ti\u0161t\u011bn\u00e1 kniha. Skill pro Claude Code, p\u0159ipraven\u00fd i pro Antigravity a Codex. In English: a family tree from Czech parish registers, turned into a private family website and a pr...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lunashirley",
+    "repoName": "rodokmen-matrika",
+    "repoBranch": "main"
+  },
+  "Enginatics/ai-skills": {
+    "name": "Enginatics/ai-skills",
+    "description": "Enginatics AI skills for Oracle E-Business Suite: Blitz Report development and EBS business processes in Excel",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Enginatics",
+    "repoName": "ai-skills",
+    "repoBranch": "main"
+  },
+  "zetanicozrepos/chat-arcade": {
+    "name": "zetanicozrepos/chat-arcade",
+    "description": "Ten 3D games that play behind your Claude chat, plus calm backgrounds and your own pictures. Send Claude this link and it installs itself.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "zetanicozrepos",
+    "repoName": "chat-arcade",
+    "repoBranch": "main"
+  },
+  "kirilldodon2-ux/drawing-flight": {
+    "name": "kirilldodon2-ux/drawing-flight",
+    "description": "An agent skill: give it one flat drawing, get a film of a camera flying through it in 3D. Only your own pixels, nothing generated.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kirilldodon2-ux",
+    "repoName": "drawing-flight",
+    "repoBranch": "main"
+  },
+  "SplexArtss/look-and-listen": {
+    "name": "SplexArtss/look-and-listen",
+    "description": "Claude Code plugin: four skills that let Claude look at its work and listen to it. Checks pages, sound and video, films web pages.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SplexArtss",
+    "repoName": "look-and-listen",
+    "repoBranch": "main"
+  },
+  "masiv42/superteaching": {
+    "name": "masiv42/superteaching",
+    "description": "I built a 17-agent team for Claude Code, benchmarked it, and it didn't beat plain Sonnet. Benchmark, task solver and exam trainer.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "masiv42",
+    "repoName": "superteaching",
+    "repoBranch": "main"
+  },
+  "mostly-so/social-media-content-skills": {
+    "name": "mostly-so/social-media-content-skills",
+    "description": "AI agent skills for social media content: find outlier posts, mine comments, tear down competitors and their Meta ads, then make carousels, product photos and UGC videos and schedule them across TikTok, Instagram, You...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mostly-so",
+    "repoName": "social-media-content-skills",
+    "repoBranch": "main"
+  },
+  "ivan-zdravkov/ivan-the-terminal": {
+    "name": "ivan-zdravkov/ivan-the-terminal",
+    "description": "\ud83d\ude97 \u041f\u043e\u0434\u0430\u0439 \u0433\u043b\u043e\u0431\u0430\u0442\u0430: \u0441\u043d\u0438\u043c\u0430\u0442\u0435 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u043d\u043e \u043f\u0430\u0440\u043a\u0438\u0440\u0430\u043d\u0430 \u043a\u043e\u043b\u0430, \u0430 Claude \u043f\u0438\u0448\u0435 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u043d\u0438\u044f \u0441\u0438\u0433\u043d\u0430\u043b \u0434\u043e \u043f\u0440\u0430\u0432\u0438\u043b\u043d\u0438\u0442\u0435 \u0438\u043d\u0441\u0442\u0438\u0442\u0443\u0446\u0438\u0438. \u0411\u0435\u0437\u043f\u043b\u0430\u0442\u043d\u043e, \u0437\u0430 Android \u0438 iPhone. Also here: my self-hosted Claude Code skills for home infra, retro gaming,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ivan-zdravkov",
+    "repoName": "ivan-the-terminal",
+    "repoBranch": "main"
+  },
+  "LLM-preneur/artifactsend-skills": {
+    "name": "LLM-preneur/artifactsend-skills",
+    "description": "Agent skills, Claude Code plugins and MCP servers for Vela Partners' apps. ArtifactSend: share docs, decks, HTML and Claude artifacts as tracked links and data rooms.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LLM-preneur",
+    "repoName": "artifactsend-skills",
+    "repoBranch": "main"
+  },
+  "ragarciaga/rockbuilt": {
+    "name": "ragarciaga/rockbuilt",
+    "description": "Harness from idea to verified, merged code: brainstorm, EARS specs, tasks, issues, planner/implementer/verifier agents, E2E, evals and security gates.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ragarciaga",
+    "repoName": "rockbuilt",
+    "repoBranch": "main"
+  },
+  "TheSaltisHere/Hivemind": {
+    "name": "TheSaltisHere/Hivemind",
+    "description": "Makes Claude Code nicer to look at and easier to follow: a live side panel, light and dark looks, and a pixel pet that acts out what Claude is doing. For the Claude desktop app (unofficial)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TheSaltisHere",
+    "repoName": "Hivemind",
+    "repoBranch": "main"
   }
 }

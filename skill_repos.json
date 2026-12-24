@@ -66930,5 +66930,115 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "jandira-tech/jubarte": {
+        "owner": "jandira-tech",
+        "name": "jubarte",
+        "branch": "main",
+        "enabled": true
+    },
+    "posts-design/skills": {
+        "owner": "posts-design",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "lunashirley/rodokmen-matrika": {
+        "owner": "lunashirley",
+        "name": "rodokmen-matrika",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gntrs/agentic-engineering-workflow": {
+        "owner": "gntrs",
+        "name": "agentic-engineering-workflow",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "LifeGood-acc/ancestor-helper": {
+        "owner": "LifeGood-acc",
+        "name": "ancestor-helper",
+        "branch": "main",
+        "enabled": true
+    },
+    "sgtlaugh/skills": {
+        "owner": "sgtlaugh",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mardab96/ad-creative-claude-skills": {
+        "owner": "mardab96",
+        "name": "ad-creative-claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "Enginatics/ai-skills": {
+        "owner": "Enginatics",
+        "name": "ai-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "zetanicozrepos/chat-arcade": {
+        "owner": "zetanicozrepos",
+        "name": "chat-arcade",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kirilldodon2-ux/drawing-flight": {
+        "owner": "kirilldodon2-ux",
+        "name": "drawing-flight",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SplexArtss/look-and-listen": {
+        "owner": "SplexArtss",
+        "name": "look-and-listen",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "masiv42/superteaching": {
+        "owner": "masiv42",
+        "name": "superteaching",
+        "branch": "main",
+        "enabled": true
+    },
+    "mostly-so/social-media-content-skills": {
+        "owner": "mostly-so",
+        "name": "social-media-content-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ivan-zdravkov/ivan-the-terminal": {
+        "owner": "ivan-zdravkov",
+        "name": "ivan-the-terminal",
+        "branch": "main",
+        "enabled": true
+    },
+    "LLM-preneur/artifactsend-skills": {
+        "owner": "LLM-preneur",
+        "name": "artifactsend-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ragarciaga/rockbuilt": {
+        "owner": "ragarciaga",
+        "name": "rockbuilt",
+        "branch": "main",
+        "enabled": true
+    },
+    "TheSaltisHere/Hivemind": {
+        "owner": "TheSaltisHere",
+        "name": "Hivemind",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

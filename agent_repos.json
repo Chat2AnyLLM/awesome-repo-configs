@@ -8647,5 +8647,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "sgtlaugh/skills": {
+    "owner": "sgtlaugh",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
