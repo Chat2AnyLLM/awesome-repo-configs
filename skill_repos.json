@@ -66930,5 +66930,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "PerrinYong/jops-for-jenkins": {
+        "owner": "PerrinYong",
+        "name": "jops-for-jenkins",
+        "branch": "codex-plugin",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

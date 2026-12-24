@@ -59141,5 +59141,14 @@
     "repoOwner": "Sanoy24",
     "repoName": "job-outreach-skill",
     "repoBranch": "main"
+  },
+  "PerrinYong/jops-for-jenkins": {
+    "name": "PerrinYong/jops-for-jenkins",
+    "description": "Agent-first Skill, Plugin, and zero-dependency Go CLI (jops) for Jenkins CI/CD setup, build tracking, failure diagnosis, and artifact verification.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PerrinYong",
+    "repoName": "jops-for-jenkins",
+    "repoBranch": "main"
   }
 }
