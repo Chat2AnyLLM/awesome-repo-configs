@@ -58952,5 +58952,95 @@
     "repoOwner": "workbench-agents",
     "repoName": "workbench",
     "repoBranch": "main"
+  },
+  "tradermonty/claude-trading-skills": {
+    "name": "tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tradermonty",
+    "repoName": "claude-trading-skills",
+    "repoBranch": "main"
+  },
+  "aminulzisan/kinetic-reel-editor": {
+    "name": "aminulzisan/kinetic-reel-editor",
+    "description": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aminulzisan",
+    "repoName": "kinetic-reel-editor",
+    "repoBranch": "main"
+  },
+  "Chrixtia/open-mograph": {
+    "name": "Chrixtia/open-mograph",
+    "description": "An open-source motion graphics skill for crafting fluid, production-ready animations.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Chrixtia",
+    "repoName": "open-mograph",
+    "repoBranch": "main"
+  },
+  "muhammad-hassan-ahmad/scriptreel": {
+    "name": "muhammad-hassan-ahmad/scriptreel",
+    "description": "Make launch, promo & sale videos from a script \u2014 free and local on macOS, Windows & Linux. AI voiceover, word-timed captions, 3D models, music. Agent Skill for Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "muhammad-hassan-ahmad",
+    "repoName": "scriptreel",
+    "repoBranch": "main"
+  },
+  "vibemaestro/vibemaestro-kit": {
+    "name": "vibemaestro/vibemaestro-kit",
+    "description": "Claude Code with a brain: it stops only for what it can't undo. Plugins vibemaestro-sdlc and vibemaestro-brain. Apache-2.0.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vibemaestro",
+    "repoName": "vibemaestro-kit",
+    "repoBranch": "main"
+  },
+  "generosomm/universal-web-dev": {
+    "name": "generosomm/universal-web-dev",
+    "description": "Free AI coding skill that plans, builds, tests and scores any website for launch. Routes each task to the right expert from 34 pinned community skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "generosomm",
+    "repoName": "universal-web-dev",
+    "repoBranch": "main"
+  },
+  "mohammed-salah-zidane/claude-code-harness-kit": {
+    "name": "mohammed-salah-zidane/claude-code-harness-kit",
+    "description": "A Claude Code setup in one plugin: subagents, workflow skills and safety hooks that take a ticket or a design to a reviewed, tested pull request. A shared build queue lets several sessions work on one machine.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mohammed-salah-zidane",
+    "repoName": "claude-code-harness-kit",
+    "repoBranch": "main"
+  },
+  "sovit79/human-craft": {
+    "name": "sovit79/human-craft",
+    "description": "Claude Code skills + deterministic tools that remove AI tells from writing, UI design, and images \u2014 detect \u2192 repair \u2192 verify \u2192 grade. 7 languages.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "sovit79",
+    "repoName": "human-craft",
+    "repoBranch": "master"
+  },
+  "patsnap/lifescience-plugin": {
+    "name": "patsnap/lifescience-plugin",
+    "description": "Life sciences plugin for Claude Code and Codex. Search, compare, and analyze data on drug discovery, clinical trials, licensing deals, patents, chemical structures, and biological sequences with 13 skills and 25 MCP t...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "patsnap",
+    "repoName": "lifescience-plugin",
+    "repoBranch": "main"
+  },
+  "FiscalAPI/fiscalapi-ai": {
+    "name": "FiscalAPI/fiscalapi-ai",
+    "description": "Recursos de IA. Skills y servidor MCP para que tu agente de c\u00f3digo integre Fiscalapi: Claude Code, Cursor, Codex o Copilot",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FiscalAPI",
+    "repoName": "fiscalapi-ai",
+    "repoBranch": "main"
   }
 }

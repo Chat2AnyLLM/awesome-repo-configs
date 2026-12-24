@@ -66693,5 +66693,117 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "tradermonty/claude-trading-skills": {
+        "owner": "tradermonty",
+        "name": "claude-trading-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "aminulzisan/kinetic-reel-editor": {
+        "owner": "aminulzisan",
+        "name": "kinetic-reel-editor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Chrixtia/open-mograph": {
+        "owner": "Chrixtia",
+        "name": "open-mograph",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "VideoAEO/awesome-videos-md": {
+        "owner": "VideoAEO",
+        "name": "awesome-videos-md",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "vavo/comfyui-codex": {
+        "owner": "vavo",
+        "name": "comfyui-codex",
+        "branch": "main",
+        "enabled": true
+    },
+    "muhammad-hassan-ahmad/scriptreel": {
+        "owner": "muhammad-hassan-ahmad",
+        "name": "scriptreel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "vibemaestro/vibemaestro-kit": {
+        "owner": "vibemaestro",
+        "name": "vibemaestro-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "kochetkov-ma/brewpage-openapi": {
+        "owner": "kochetkov-ma",
+        "name": "brewpage-openapi",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "generosomm/universal-web-dev": {
+        "owner": "generosomm",
+        "name": "universal-web-dev",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "MrPippi/MJP-Skills": {
+        "owner": "MrPippi",
+        "name": "MJP-Skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "adp1310-gif/video-director": {
+        "owner": "adp1310-gif",
+        "name": "video-director",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mohammed-salah-zidane/claude-code-harness-kit": {
+        "owner": "mohammed-salah-zidane",
+        "name": "claude-code-harness-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "sovit79/human-craft": {
+        "owner": "sovit79",
+        "name": "human-craft",
+        "branch": "master",
+        "enabled": true
+    },
+    "arenagroove/awesome-creative-dev-tools": {
+        "owner": "arenagroove",
+        "name": "awesome-creative-dev-tools",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "patsnap/lifescience-plugin": {
+        "owner": "patsnap",
+        "name": "lifescience-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "FiscalAPI/fiscalapi-ai": {
+        "owner": "FiscalAPI",
+        "name": "fiscalapi-ai",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "hung-eggie-do-covergo/tldp": {
+        "owner": "hung-eggie-do-covergo",
+        "name": "tldp",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
