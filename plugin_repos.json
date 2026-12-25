@@ -59492,5 +59492,13 @@
     "repoOwner": "neougc",
     "repoName": "agent-skills",
     "repoBranch": "main"
+  },
+  "octopost-ink/octopost": {
+    "repoOwner": "octopost-ink",
+    "repoName": "octopost",
+    "repoBranch": "main",
+    "enabled": true,
+    "type": "marketplace",
+    "description": "Social media MCP server and REST API: native threads, scheduling, a queue and human approval, with OAuth or an API key."
   }
 }
