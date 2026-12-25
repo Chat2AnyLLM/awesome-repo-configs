@@ -67247,5 +67247,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "tehygh-hue/anti-slop-agent-skills": {
+        "owner": "tehygh-hue",
+        "name": "anti-slop-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills/free",
+        "enabled": true
     }
 }
