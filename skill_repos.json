@@ -67040,5 +67040,112 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "clipy-recorder/clipy": {
+        "owner": "clipy-recorder",
+        "name": "clipy",
+        "branch": "main",
+        "enabled": true
+    },
+    "ryansimmpson/reels-edit": {
+        "owner": "ryansimmpson",
+        "name": "reels-edit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Neeeophytee/last-1-year": {
+        "owner": "Neeeophytee",
+        "name": "last-1-year",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xiaoming728/mstack": {
+        "owner": "xiaoming728",
+        "name": "mstack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "linkmcp-io/linkmcp": {
+        "owner": "linkmcp-io",
+        "name": "linkmcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mayureshkhamkar16-arch/one-for-all": {
+        "owner": "mayureshkhamkar16-arch",
+        "name": "one-for-all",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "kyokusakin/Betterpowers": {
+        "owner": "kyokusakin",
+        "name": "Betterpowers",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "xingwang0/ise147-zh-cn": {
+        "owner": "xingwang0",
+        "name": "ise147-zh-cn",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "beatra-ai/ai-sound-effects-generator-skill": {
+        "owner": "beatra-ai",
+        "name": "ai-sound-effects-generator-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "why20261/tiktok-batch-downloader": {
+        "owner": "why20261",
+        "name": "tiktok-batch-downloader",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mquan1192/ai-skills": {
+        "owner": "mquan1192",
+        "name": "ai-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "RazorII/pdfintake": {
+        "owner": "RazorII",
+        "name": "pdfintake",
+        "branch": "main",
+        "enabled": true
+    },
+    "nrzz/claude-windows-doctor": {
+        "owner": "nrzz",
+        "name": "claude-windows-doctor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "abhijitbansal/claude-skills": {
+        "owner": "abhijitbansal",
+        "name": "claude-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "ApparelHub-AI/apparelhub-skills": {
+        "owner": "ApparelHub-AI",
+        "name": "apparelhub-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "istiack-29/mun-speech-architect": {
+        "owner": "istiack-29",
+        "name": "mun-speech-architect",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }

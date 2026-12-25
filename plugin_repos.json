@@ -59249,5 +59249,113 @@
     "repoOwner": "TheSaltisHere",
     "repoName": "Hivemind",
     "repoBranch": "main"
+  },
+  "clipy-recorder/clipy": {
+    "name": "clipy-recorder/clipy",
+    "description": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "clipy-recorder",
+    "repoName": "clipy",
+    "repoBranch": "main"
+  },
+  "clipy-recorder/claude-code-screen-recorder": {
+    "name": "clipy-recorder/claude-code-screen-recorder",
+    "description": "Screen recorder for Claude Code: record your screen, talk, and Claude reads what you said, clicked and showed. Record button, /record and /watch. Open source.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "clipy-recorder",
+    "repoName": "claude-code-screen-recorder",
+    "repoBranch": "main"
+  },
+  "clipy-recorder/claude-watch-video": {
+    "name": "clipy-recorder/claude-watch-video",
+    "description": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "clipy-recorder",
+    "repoName": "claude-watch-video",
+    "repoBranch": "main"
+  },
+  "Neeeophytee/last-1-year": {
+    "name": "Neeeophytee/last-1-year",
+    "description": "13 AI agent skills to review your year using selected calendars, notes, emails, commits and conversations. Discover overlooked achievements, recurring patterns and how your thinking evolved.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Neeeophytee",
+    "repoName": "last-1-year",
+    "repoBranch": "main"
+  },
+  "xiaoming728/mstack": {
+    "name": "xiaoming728/mstack",
+    "description": "23 agent skills that take an idea to a PR ready to merge: think, spec, build, verify, ship. For Claude Code, Codex and Cursor. \u4ece\u60f3\u6cd5\u5230\u7b49\u4f60\u5408\u5e76\u7684 PR",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "xiaoming728",
+    "repoName": "mstack",
+    "repoBranch": "main"
+  },
+  "linkmcp-io/linkmcp": {
+    "name": "linkmcp-io/linkmcp",
+    "description": "Hosted LinkedIn MCP server. Connect your own LinkedIn account to Claude, ChatGPT, Codex, Cursor, Gemini CLI or any MCP client: 36 tools for search, profiles, inbox, posts, company pages and email finding. 7-day free t...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "linkmcp-io",
+    "repoName": "linkmcp",
+    "repoBranch": "main"
+  },
+  "mayureshkhamkar16-arch/one-for-all": {
+    "name": "mayureshkhamkar16-arch/one-for-all",
+    "description": "The only skill a vibe coder needs to ship a production-grade web or mobile app: broken prompt to deployed code, any country, any language, zero AI slop, 200-persona test pass. 82 specialists routed per task. Runs on C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mayureshkhamkar16-arch",
+    "repoName": "one-for-all",
+    "repoBranch": "main"
+  },
+  "kyokusakin/Betterpowers": {
+    "name": "kyokusakin/Betterpowers",
+    "description": "Outcome-driven engineering rules for Claude Code",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kyokusakin",
+    "repoName": "Betterpowers",
+    "repoBranch": "main"
+  },
+  "xingwang0/ise147-zh-cn": {
+    "name": "xingwang0/ise147-zh-cn",
+    "description": "Xilinx ISE 14.7 \u754c\u9762\u6c49\u5316\u8865\u4e01 / \u4e2d\u6587\u7248 / \u6c49\u5316\u7248\uff08\u4e2d\u6587\u8865\u4e01 \u00b7 \u4e2d\u6587\u754c\u9762\uff1b\u5168\u4e2d\u6587\u7248 / \u4e2d\u82f1\u5bf9\u7167\u7248\u4e8c\u9009\u4e00\uff0c\u4e0d\u80fd\u540c\u65f6\u5b89\u88c5\uff09\uff1aProject Navigator \u6c49\u5316\u3001iMPACT \u6c49\u5316\u3001ChipScope Analyzer \u6c49\u5316 + GNOME \u684c\u9762\u4e2d\u6587\uff0c\u4e00\u952e\u5b89\u88c5\u3001\u4e00\u952e\u56de\u6eda\uff0c\u4e0d\u4fee\u6539 License/\u9a71\u52a8/\u7f16\u8bd1\u94fe\u3002UI localization for Project Navigator, iMPACT & Chi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "xingwang0",
+    "repoName": "ise147-zh-cn",
+    "repoBranch": "main"
+  },
+  "beatra-ai/ai-sound-effects-generator-skill": {
+    "name": "beatra-ai/ai-sound-effects-generator-skill",
+    "description": "AI sound effects generator agent skill for Claude Code, Cursor, Codex, Windsurf, Cline & OpenClaw: turn a cue list, shot list, or game event list into named SFX files, game sound effects, foley, loopable ambience, and...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "beatra-ai",
+    "repoName": "ai-sound-effects-generator-skill",
+    "repoBranch": "main"
+  },
+  "mquan1192/ai-skills": {
+    "name": "mquan1192/ai-skills",
+    "description": "Q Kit: 11 g\u00f3i, 49 skill cho Claude Code \u2014 tra tri th\u1ee9c d\u1ef1 \u00e1n, s\u1eeda code theo card, vi\u1ebft v\u00e0 d\u1ecbch Vi\u1ec7t \u2013 Anh \u2013 Nh\u1eadt, v\u1ebd s\u01a1 \u0111\u1ed3, so\u00e1t code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mquan1192",
+    "repoName": "ai-skills",
+    "repoBranch": "main"
+  },
+  "abhijitbansal/claude-skills": {
+    "name": "abhijitbansal/claude-skills",
+    "description": "Plugins, skills and tools for Claude Code and other coding agents: iOS builds and releases, Linear, git workflow, prompt craft, session status.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abhijitbansal",
+    "repoName": "claude-skills",
+    "repoBranch": "main"
   }
 }
