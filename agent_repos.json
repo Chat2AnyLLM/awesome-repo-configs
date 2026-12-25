@@ -8647,5 +8647,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "sgtlaugh/skills": {
+    "owner": "sgtlaugh",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "mayureshkhamkar16-arch/one-for-all": {
+    "owner": "mayureshkhamkar16-arch",
+    "name": "one-for-all",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "istiack-29/mun-speech-architect": {
+    "owner": "istiack-29",
+    "name": "mun-speech-architect",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
