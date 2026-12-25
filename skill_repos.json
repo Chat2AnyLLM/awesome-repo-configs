@@ -67147,5 +67147,12 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "engsiam/saas-builder-skills": {
+        "owner": "engsiam",
+        "name": "saas-builder-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
