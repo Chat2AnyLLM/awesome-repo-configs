@@ -67247,5 +67247,105 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "conorluddy/ios-simulator-skill": {
+        "owner": "conorluddy",
+        "name": "ios-simulator-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "tdimino/minoan-starter-kit": {
+        "owner": "tdimino",
+        "name": "minoan-starter-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "bacarndiaye/woodworking-skill": {
+        "owner": "bacarndiaye",
+        "name": "woodworking-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "usmanmahfooz/claude-3d-animator": {
+        "owner": "usmanmahfooz",
+        "name": "claude-3d-animator",
+        "branch": "main",
+        "enabled": true
+    },
+    "romanticamaj/awesome-ui-motion-skills": {
+        "owner": "romanticamaj",
+        "name": "awesome-ui-motion-skills",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "yldray/vibe-check": {
+        "owner": "yldray",
+        "name": "vibe-check",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ccoalm/ccl-skills": {
+        "owner": "ccoalm",
+        "name": "ccl-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nKiNk/openKINDart": {
+        "owner": "nKiNk",
+        "name": "openKINDart",
+        "branch": "main",
+        "enabled": true
+    },
+    "abdumutalipabay0/itwalks": {
+        "owner": "abdumutalipabay0",
+        "name": "itwalks",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "deboste/agent-readiness": {
+        "owner": "deboste",
+        "name": "agent-readiness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nickeynikolovv/qa-automation-pro-skill": {
+        "owner": "nickeynikolovv",
+        "name": "qa-automation-pro-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nomsmin/nomsmin": {
+        "owner": "nomsmin",
+        "name": "nomsmin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ko-itbuddy/anchorwiki": {
+        "owner": "ko-itbuddy",
+        "name": "anchorwiki",
+        "branch": "main",
+        "enabled": true
+    },
+    "3rd-Eden/visionairy": {
+        "owner": "3rd-Eden",
+        "name": "visionairy",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Patriciadesu/mesh-miser": {
+        "owner": "Patriciadesu",
+        "name": "mesh-miser",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

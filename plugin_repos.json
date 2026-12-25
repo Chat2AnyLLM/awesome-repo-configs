@@ -59492,5 +59492,104 @@
     "repoOwner": "neougc",
     "repoName": "agent-skills",
     "repoBranch": "main"
+  },
+  "conorluddy/ios-simulator-skill": {
+    "name": "conorluddy/ios-simulator-skill",
+    "description": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "conorluddy",
+    "repoName": "ios-simulator-skill",
+    "repoBranch": "main"
+  },
+  "tdimino/minoan-starter-kit": {
+    "name": "tdimino/minoan-starter-kit",
+    "description": "A curated ~/.claude/ configuration for professional development workflows \u2014 90+ skills, 46 hooks, and CLI tools",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tdimino",
+    "repoName": "minoan-starter-kit",
+    "repoBranch": "main"
+  },
+  "yldray/vibe-check": {
+    "name": "yldray/vibe-check",
+    "description": "Ship AI-written code without shipping AI-written bugs. Pre-launch test cases, chronic bugs and store-release rules for vibe coders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yldray",
+    "repoName": "vibe-check",
+    "repoBranch": "main"
+  },
+  "ccoalm/ccl-skills": {
+    "name": "ccoalm/ccl-skills",
+    "description": "Routed delivery system for coding agents: 33 skills covering requirement to release, for Claude Code, Codex, and OpenCode",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ccoalm",
+    "repoName": "ccl-skills",
+    "repoBranch": "main"
+  },
+  "abdumutalipabay0/itwalks": {
+    "name": "abdumutalipabay0/itwalks",
+    "description": "Say what robot you want. Your coding agent draws it, itwalks teaches it to walk in simulation. You get a 3D page, a video and the program for its board.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abdumutalipabay0",
+    "repoName": "itwalks",
+    "repoBranch": "main"
+  },
+  "deboste/agent-readiness": {
+    "name": "deboste/agent-readiness",
+    "description": "Atlas Agent Readiness is an open-source skill that checks how ready your repo is for coding agents like Claude Code, Codex or Cursor. It scores each app from 0 to 5, shows the evidence behind each finding and suggests...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "deboste",
+    "repoName": "agent-readiness",
+    "repoBranch": "main"
+  },
+  "nickeynikolovv/qa-automation-pro-skill": {
+    "name": "nickeynikolovv/qa-automation-pro-skill",
+    "description": "Senior-level test automation from one prompt. A Claude Code skill that builds a Playwright + TypeScript or API test framework from scratch, or works in your existing repo. Covers login, 2FA and CI, and breaks things o...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nickeynikolovv",
+    "repoName": "qa-automation-pro-skill",
+    "repoBranch": "main"
+  },
+  "nomsmin/nomsmin": {
+    "name": "nomsmin/nomsmin",
+    "description": "Agent skill that builds the whole website, not just the pretty part: Next.js + Postgres + a secure admin panel with roles, 2FA and audit logs, planned as a visual blueprint and built one tested phase at a time. Works...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nomsmin",
+    "repoName": "nomsmin",
+    "repoBranch": "main"
+  },
+  "ko-itbuddy/anchorwiki": {
+    "name": "ko-itbuddy/anchorwiki",
+    "description": "AnchorWiki: cross-AI knowledge base for Claude Code, Codex, Gemini CLI and Antigravity. Every answer is pinned to its source. KAG, no vector DB, no API key. \ud06c\ub85c\uc2a4 \uc5d0\uc774\uc804\ud2b8 \uc9c0\uc2dd \uc704\ud0a4",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ko-itbuddy",
+    "repoName": "anchorwiki",
+    "repoBranch": "main"
+  },
+  "3rd-Eden/visionairy": {
+    "name": "3rd-Eden/visionairy",
+    "description": "Agent Skills that allows agents to understand and execute according the vision you've established for each project. Building high quality projects as a result",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "3rd-Eden",
+    "repoName": "visionairy",
+    "repoBranch": "main"
+  },
+  "Patriciadesu/mesh-miser": {
+    "name": "Patriciadesu/mesh-miser",
+    "description": "Agent skill for Claude and ChatGPT that builds detailed 3D models as Blender or Sculta code, for far fewer tokens. Objects, characters, rooms and scenery as GLB.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Patriciadesu",
+    "repoName": "mesh-miser",
+    "repoBranch": "main"
   }
 }

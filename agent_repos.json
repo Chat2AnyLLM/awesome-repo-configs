@@ -8675,5 +8675,33 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "tdimino/minoan-starter-kit": {
+    "owner": "tdimino",
+    "name": "minoan-starter-kit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "yldray/vibe-check": {
+    "owner": "yldray",
+    "name": "vibe-check",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nickeynikolovv/qa-automation-pro-skill": {
+    "owner": "nickeynikolovv",
+    "name": "qa-automation-pro-skill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ko-itbuddy/anchorwiki": {
+    "owner": "ko-itbuddy",
+    "name": "anchorwiki",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
