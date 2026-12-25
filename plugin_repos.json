@@ -1,4 +1,13 @@
 {
+  "ankurmans/matlack-claude-plugin": {
+    "name": "matlack",
+    "description": "The Matlack Claude Code plugin connects to the hosted Matlack MCP server to draft proposals and PDF signature requests for review in Matlack and track signing status.",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "ankurmans",
+    "repoName": "matlack-claude-plugin",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
