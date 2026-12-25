@@ -59357,5 +59357,140 @@
     "repoOwner": "abhijitbansal",
     "repoName": "claude-skills",
     "repoBranch": "main"
+  },
+  "Ormus-Solutions/LibreUIUX-Claude-Code": {
+    "name": "Ormus-Solutions/LibreUIUX-Claude-Code",
+    "description": "UI/UX system for Claude Code: 71 plugins, 93 agents, 74 skills. Design mastery, archetypal design, accessibility, and frontend workflows in one validated plugin marketplace.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ormus-Solutions",
+    "repoName": "LibreUIUX-Claude-Code",
+    "repoBranch": "main"
+  },
+  "Ormus-Solutions/LibreEmbed-Claude-Code": {
+    "name": "Ormus-Solutions/LibreEmbed-Claude-Code",
+    "description": "15 Claude Code plugins for embedded systems, firmware, and IoT development",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ormus-Solutions",
+    "repoName": "LibreEmbed-Claude-Code",
+    "repoBranch": "main"
+  },
+  "smrafiz/claude-supercharger": {
+    "name": "smrafiz/claude-supercharger",
+    "description": "Safety hooks for Claude Code that block destructive commands and secret leaks before they run. Also cuts permission prompts, shortens long command output and tracks what each session costs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "smrafiz",
+    "repoName": "claude-supercharger",
+    "repoBranch": "master"
+  },
+  "WavJaby/agent-pm-kit": {
+    "name": "WavJaby/agent-pm-kit",
+    "description": "Claude Code plugin: one session manages your AI agents. Task routing across Claude, Codex and Antigravity accounts, quota pacing, context management, project docs graph.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "WavJaby",
+    "repoName": "agent-pm-kit",
+    "repoBranch": "main"
+  },
+  "Ormus-Solutions/LibreSecOps-Claude-Code": {
+    "name": "Ormus-Solutions/LibreSecOps-Claude-Code",
+    "description": "Security operations plugins, agents, commands, and skills for Claude Code. Sister project to LibreUIUX.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ormus-Solutions",
+    "repoName": "LibreSecOps-Claude-Code",
+    "repoBranch": "main"
+  },
+  "nikhil-vibing/master-skills": {
+    "name": "nikhil-vibing/master-skills",
+    "description": "Creative Master Skills: Agent Skills (SKILL.md) for Claude, built on the methods of proven masters: product & UX design, design workflow, brand identity, advertising, copywriting, strategy and research. Install as Cla...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nikhil-vibing",
+    "repoName": "master-skills",
+    "repoBranch": "main"
+  },
+  "eltociear/skill-audit-mcp": {
+    "name": "eltociear/skill-audit-mcp",
+    "description": "Check an agent skill, Claude Code plugin or MCP server for malicious behavior before you install it. Local, no account, no dependencies. Ships as an agent skill, CLI, GitHub Action, Docker image and MCP server, with p...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eltociear",
+    "repoName": "skill-audit-mcp",
+    "repoBranch": "main"
+  },
+  "douglasjunior/video-maker-skill": {
+    "name": "douglasjunior/video-maker-skill",
+    "description": "\ud83c\udfac A Claude Code skill that edits your videos: raw phone clips in, a finished YouTube video and Shorts out. Built on Remotion.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "douglasjunior",
+    "repoName": "video-maker-skill",
+    "repoBranch": "main"
+  },
+  "rootsher/ai-sdlc-plugin": {
+    "name": "rootsher/ai-sdlc-plugin",
+    "description": "Claude Code plugin that turns GitHub issues - or bigger epics split into issues first - into spec-driven, gated, reviewed pull requests.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rootsher",
+    "repoName": "ai-sdlc-plugin",
+    "repoBranch": "main"
+  },
+  "robosled/robosled": {
+    "name": "robosled/robosled",
+    "description": "A memory-aware job queue for the tests and builds that coding agents like Claude Code and Codex run in parallel on macOS and Linux. Each command waits for the memory it needed last time, so none of them freezes the la...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "robosled",
+    "repoName": "robosled",
+    "repoBranch": "main"
+  },
+  "Sunrich-HT/VoiceLedger": {
+    "name": "Sunrich-HT/VoiceLedger",
+    "description": "Scientific paper voice preservation & LaTeX fact-ledger guard for AI agents (Claude Code, Codex, Cursor, Gemini CLI, MCP): eliminate LLM-report slop, match your arXiv stylometry, and lock every citation, number & symbol.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sunrich-HT",
+    "repoName": "VoiceLedger",
+    "repoBranch": "main"
+  },
+  "Sunrich-HT/CruxGate": {
+    "name": "Sunrich-HT/CruxGate",
+    "description": "Anti-sycophancy & Socratic cognitive guardrail for AI agents (Claude Code, Codex, Cursor, Gemini CLI, MCP): stop derivation spoilers, enforce evidence over flattery, and rank research/decision cruxes via Bayesian VOI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sunrich-HT",
+    "repoName": "CruxGate",
+    "repoBranch": "main"
+  },
+  "HemanthUnfetterworks/storyworld": {
+    "name": "HemanthUnfetterworks/storyworld",
+    "description": "A skill for AI coding tools that turns any project into a cinematic, scroll-driven 3D story website.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "HemanthUnfetterworks",
+    "repoName": "storyworld",
+    "repoBranch": "main"
+  },
+  "tokgolich/RepoKeel": {
+    "name": "tokgolich/RepoKeel",
+    "description": "Lightweight Agent Skill for Claude Code, Codex CLI & Gemini CLI: cross-agent handoff, isolated git worktree dispatch, read-only review & clean OSS governance.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tokgolich",
+    "repoName": "RepoKeel",
+    "repoBranch": "main"
+  },
+  "neougc/agent-skills": {
+    "name": "neougc/agent-skills",
+    "description": "AI UGC video ads for marketers, planned in Claude Code or Cursor and priced by a live quote first.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "neougc",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
   }
 }

@@ -67147,5 +67147,105 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "Ormus-Solutions/LibreUIUX-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreUIUX-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreEmbed-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreEmbed-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "hanlulong/overleaf-sync-now": {
+        "owner": "hanlulong",
+        "name": "overleaf-sync-now",
+        "branch": "master",
+        "enabled": true
+    },
+    "WavJaby/agent-pm-kit": {
+        "owner": "WavJaby",
+        "name": "agent-pm-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreSecOps-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreSecOps-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "nikhil-vibing/master-skills": {
+        "owner": "nikhil-vibing",
+        "name": "master-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltociear/mcp-audit": {
+        "owner": "eltociear",
+        "name": "mcp-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltociear/skill-audit-mcp": {
+        "owner": "eltociear",
+        "name": "skill-audit-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "douglasjunior/video-maker-skill": {
+        "owner": "douglasjunior",
+        "name": "video-maker-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "robosled/robosled": {
+        "owner": "robosled",
+        "name": "robosled",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sunrich-HT/VoiceLedger": {
+        "owner": "Sunrich-HT",
+        "name": "VoiceLedger",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sunrich-HT/CruxGate": {
+        "owner": "Sunrich-HT",
+        "name": "CruxGate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "HemanthUnfetterworks/storyworld": {
+        "owner": "HemanthUnfetterworks",
+        "name": "storyworld",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tokgolich/RepoKeel": {
+        "owner": "tokgolich",
+        "name": "RepoKeel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "neougc/agent-skills": {
+        "owner": "neougc",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

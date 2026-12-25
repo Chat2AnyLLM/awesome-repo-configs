@@ -8668,5 +8668,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Ormus-Solutions/LibreUIUX-Claude-Code": {
+    "owner": "Ormus-Solutions",
+    "name": "LibreUIUX-Claude-Code",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
