@@ -8717,5 +8717,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "codesiddhant/ai-office": {
+    "owner": "codesiddhant",
+    "name": "ai-office",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

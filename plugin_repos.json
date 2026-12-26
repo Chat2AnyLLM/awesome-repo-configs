@@ -59825,5 +59825,131 @@
     "repoOwner": "email-marketing-skills-hub",
     "repoName": "aeo-ai-overview-optimizer",
     "repoBranch": "main"
+  },
+  "codesiddhant/3d-animator-lite": {
+    "name": "codesiddhant/3d-animator-lite",
+    "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightni...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "codesiddhant",
+    "repoName": "3d-animator-lite",
+    "repoBranch": "main"
+  },
+  "PetriLahdelma/measured-type": {
+    "name": "PetriLahdelma/measured-type",
+    "description": "Agent skill that fine-tunes web typography: line length, leading, scale, spacing, figures and punctuation, measured in a real browser. For Claude Code, Codex and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PetriLahdelma",
+    "repoName": "measured-type",
+    "repoBranch": "main"
+  },
+  "vietIT2002/enterprise-admin-ui": {
+    "name": "vietIT2002/enterprise-admin-ui",
+    "description": "Agent Skill that teaches Claude Code, Codex, Cursor and Copilot how admin screens behave. In a blind review of 12 screens, requirements met rose from 27% to 60%.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vietIT2002",
+    "repoName": "enterprise-admin-ui",
+    "repoBranch": "main"
+  },
+  "LegacyGH7/prompt-bar": {
+    "name": "LegacyGH7/prompt-bar",
+    "description": "Fix Text and Master prompt for Claude Code and Codex: clean up a messy draft or turn it into a better prompt before you send it.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LegacyGH7",
+    "repoName": "prompt-bar",
+    "repoBranch": "main"
+  },
+  "YounndAI/savepoint": {
+    "name": "YounndAI/savepoint",
+    "description": "Saves your Claude Code chat before it fills, then picks up where you left off. A YounndAI\u2122 build by Alexandru Mare\u0219.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "YounndAI",
+    "repoName": "savepoint",
+    "repoBranch": "main"
+  },
+  "Techcatchers/Supreme-Lead": {
+    "name": "Techcatchers/Supreme-Lead",
+    "description": "Best practices from the first commit, not the fiftieth. Organization-wide. One command gives every team a full-stack AI-agent project (ADK or LangGraph on LiteLLM, Next.js, CI, Terraform, tracing) that is green on day...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Techcatchers",
+    "repoName": "Supreme-Lead",
+    "repoBranch": "main"
+  },
+  "Allexsen/belay": {
+    "name": "Allexsen/belay",
+    "description": "See what your coding agent actually changed on disk: one line after every tool call. Claude Code plugin, CLI and Inspect scorer. Alpha.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Allexsen",
+    "repoName": "belay",
+    "repoBranch": "main"
+  },
+  "us/wend": {
+    "name": "us/wend",
+    "description": "Search and resume your past Claude Code, Codex and opencode sessions, and trace a line of code to the session that wrote it. One local binary, optional cloud sync.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "us",
+    "repoName": "wend",
+    "repoBranch": "main"
+  },
+  "davelalande/public-lands-field-guide": {
+    "name": "davelalande/public-lands-field-guide",
+    "description": "National forest & BLM camping skill for AI agents: find free and dispersed camps on US public land, plan a trip, check water and weather, from sourced records. Claude Code, Cursor, Codex, Kiro. No sign-in.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "davelalande",
+    "repoName": "public-lands-field-guide",
+    "repoBranch": "main"
+  },
+  "cuffuuguu/cc-native-extern-subagent": {
+    "name": "cuffuuguu/cc-native-extern-subagent",
+    "description": "Run Codex and Google Antigravity as native Claude Code subagents on Windows. Includes a Claude Code plugin marketplace, live steering, and session continuity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cuffuuguu",
+    "repoName": "cc-native-extern-subagent",
+    "repoBranch": "main"
+  },
+  "stillsurge/capstone-skills": {
+    "name": "stillsurge/capstone-skills",
+    "description": "Coaching skills for embedded capstone/FYP: topic advisor, proposal coach, report reviewer, presentation coach, viva prep. Coaching only, never ghostwrites.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "stillsurge",
+    "repoName": "capstone-skills",
+    "repoBranch": "main"
+  },
+  "Liminality-Visions/Info-Plus-for-Claude": {
+    "name": "Liminality-Visions/Info-Plus-for-Claude",
+    "description": "Info+ for Claude: a Claude Code mod that shows your usage and your saved prompts in one line above the message box. Limits, cost, tokens and lines of code, the prompts you type again and again, and a New chat button t...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Liminality-Visions",
+    "repoName": "Info-Plus-for-Claude",
+    "repoBranch": "main"
+  },
+  "flip2deep-lab/rubato-pacer": {
+    "name": "flip2deep-lab/rubato-pacer",
+    "description": "Test version. Rubato paces Claude Code background agents so the five-hour limit is neither exhausted early nor left unused",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "flip2deep-lab",
+    "repoName": "rubato-pacer",
+    "repoBranch": "main"
+  },
+  "brio50/fusion-workshop": {
+    "name": "brio50/fusion-workshop",
+    "description": "Claude Code plugin for designing woodworking projects in Autodesk Fusion, from idea to shop, in three guided phases",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "brio50",
+    "repoName": "fusion-workshop",
+    "repoBranch": "main"
   }
 }

@@ -67568,5 +67568,106 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "michaelrubloff/splat-walkthrough": {
+        "owner": "michaelrubloff",
+        "name": "splat-walkthrough",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "codesiddhant/3d-animator-lite": {
+        "owner": "codesiddhant",
+        "name": "3d-animator-lite",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "PetriLahdelma/measured-type": {
+        "owner": "PetriLahdelma",
+        "name": "measured-type",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vietIT2002/enterprise-admin-ui": {
+        "owner": "vietIT2002",
+        "name": "enterprise-admin-ui",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "T-AI-Labs/awesome-agents": {
+        "owner": "T-AI-Labs",
+        "name": "awesome-agents",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Seddik-Turki/ux-instinct": {
+        "owner": "Seddik-Turki",
+        "name": "ux-instinct",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Techcatchers/Supreme-Lead": {
+        "owner": "Techcatchers",
+        "name": "Supreme-Lead",
+        "branch": "main",
+        "enabled": true
+    },
+    "us/wend": {
+        "owner": "us",
+        "name": "wend",
+        "branch": "main",
+        "enabled": true
+    },
+    "CharlesJUDITH/skillk9": {
+        "owner": "CharlesJUDITH",
+        "name": "skillk9",
+        "branch": "main",
+        "enabled": true
+    },
+    "davelalande/public-lands-field-guide": {
+        "owner": "davelalande",
+        "name": "public-lands-field-guide",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "synthixx/synthixx-studio": {
+        "owner": "synthixx",
+        "name": "synthixx-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cuffuuguu/cc-native-extern-subagent": {
+        "owner": "cuffuuguu",
+        "name": "cc-native-extern-subagent",
+        "branch": "main",
+        "enabled": true
+    },
+    "stillsurge/capstone-skills": {
+        "owner": "stillsurge",
+        "name": "capstone-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "brio50/fusion-workshop": {
+        "owner": "brio50",
+        "name": "fusion-workshop",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "sharingankid/social-video-mcp": {
+        "owner": "sharingankid",
+        "name": "social-video-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
