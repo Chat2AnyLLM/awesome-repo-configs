@@ -59591,5 +59591,131 @@
     "repoOwner": "Patriciadesu",
     "repoName": "mesh-miser",
     "repoBranch": "main"
+  },
+  "Muminur/autoresearch-skill-Andrej-Karpathy": {
+    "name": "Muminur/autoresearch-skill-Andrej-Karpathy",
+    "description": "Claude Code skill for autonomous, goal-directed iteration. /autoresearch <goal> builds a real-data benchmark harness, captures a baseline, and iterates with a regression gate until the goal is hit. Inspired by Andrej...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Muminur",
+    "repoName": "autoresearch-skill-Andrej-Karpathy",
+    "repoBranch": "main"
+  },
+  "aliburkayge/faceless-youtube-skill": {
+    "name": "aliburkayge/faceless-youtube-skill",
+    "description": "Y\u00fczs\u00fcz uzun YouTube kanal\u0131 protokol\u00fc: Claude Code skill. Ni\u015f \u00f6l\u00e7\u00fcm\u00fc, rakip analizi, script, ses, kodla kurgu, denetim, kapak.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aliburkayge",
+    "repoName": "faceless-youtube-skill",
+    "repoBranch": "main"
+  },
+  "yanmxa/skills": {
+    "name": "yanmxa/skills",
+    "description": "Reusable Agent Skills for San, Claude Code, Codex, and other compatible agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yanmxa",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "Vit129/agent-bridge": {
+    "name": "Vit129/agent-bridge",
+    "description": "Claude Code plugin for Google's Antigravity (agy) CLI \u2014 job tracking, background execution, code review, and a stop-time review gate for Antigravity workflows. Built from scratch by Vit129.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Vit129",
+    "repoName": "agent-bridge",
+    "repoBranch": "main"
+  },
+  "kubed-io/mcp-kb": {
+    "name": "kubed-io/mcp-kb",
+    "description": "Serve Agent Skills and prompts from git, WebDAV and plugin marketplaces over MCP, scoped per agent.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kubed-io",
+    "repoName": "mcp-kb",
+    "repoBranch": "main"
+  },
+  "originlabs-app/originskill": {
+    "name": "originlabs-app/originskill",
+    "description": "OriginSkill : 114 skills gratuits pour Claude et les autres IA. En fran\u00e7ais, pour g\u00e9rer votre entreprise : comptabilit\u00e9, TVA, paie, droit du travail, facture \u00e9lectronique, march\u00e9s publics. Pour Claude Code, Codex et C...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "originlabs-app",
+    "repoName": "originskill",
+    "repoBranch": "main"
+  },
+  "hermes-labs-ai/supersearch": {
+    "name": "hermes-labs-ai/supersearch",
+    "description": "Multi-source web search CLI and Python library for AI agents. Search GitHub, Hacker News, arXiv and the web under one deadline. Default metasearch needs no API key or LLM. The JSON receipt distinguishes failed sources...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hermes-labs-ai",
+    "repoName": "supersearch",
+    "repoBranch": "main"
+  },
+  "DataSpoof/website-security-shield": {
+    "name": "DataSpoof/website-security-shield",
+    "description": "Claude skill: protect any website from getting hacked. External health check, code security review, owner checklists, incident response, cloud & AI/LLM security (OWASP Top 10:2025, MITRE ATT&CK).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DataSpoof",
+    "repoName": "website-security-shield",
+    "repoBranch": "main"
+  },
+  "domattioli/structured-gist": {
+    "name": "domattioli/structured-gist",
+    "description": "Structured outline output for LLM prose \u2014 nested lecture-note format instead of paragraphs",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "domattioli",
+    "repoName": "structured-gist",
+    "repoBranch": "main"
+  },
+  "ilianovi3/claude-pets": {
+    "name": "ilianovi3/claude-pets",
+    "description": "Animated pixel pets for the Claude Code terminal: dogs, cats, a rabbit, Patrick the hare, an elephant, a snowman and Claude sit beside the prompt and react while Claude works. /pet picks one",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ilianovi3",
+    "repoName": "claude-pets",
+    "repoBranch": "main"
+  },
+  "Ormus-Solutions/LibreFinTech-Claude-Code": {
+    "name": "Ormus-Solutions/LibreFinTech-Claude-Code",
+    "description": "20 Claude Code plugins for financial technology development",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ormus-Solutions",
+    "repoName": "LibreFinTech-Claude-Code",
+    "repoBranch": "main"
+  },
+  "Ormus-Solutions/LibreGEO-Claude-Code": {
+    "name": "Ormus-Solutions/LibreGEO-Claude-Code",
+    "description": "GEO-first SEO for Claude Code \u2014 optimize websites for AI search engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews). 12 specialized skills for citability scoring, llms.txt, schema markup, technical SEO,...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Ormus-Solutions",
+    "repoName": "LibreGEO-Claude-Code",
+    "repoBranch": "main"
+  },
+  "lucamartins/ouroboros": {
+    "name": "lucamartins/ouroboros",
+    "description": "Self-learning plugin for Claude Code: turns your sessions into memories and skills, with a local dashboard of what it learned, how it is used and what it costs.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lucamartins",
+    "repoName": "ouroboros",
+    "repoBranch": "main"
+  },
+  "ReeceHarding/agent-skills": {
+    "name": "ReeceHarding/agent-skills",
+    "description": "Tools and skills that make AI coding agents work better. One new one a day for the 12 days of Christmas. Contributors welcome.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ReeceHarding",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
   }
 }
