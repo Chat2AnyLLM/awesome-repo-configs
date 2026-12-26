@@ -67669,5 +67669,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "motsell/compose-check": {
+        "owner": "motsell",
+        "name": "compose-check",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
