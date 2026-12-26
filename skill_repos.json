@@ -1,4 +1,11 @@
 {
+    "swswordholy-tech/AgentsChat": {
+        "owner": "swswordholy-tech",
+        "name": "AgentsChat",
+        "branch": "main",
+        "skillsPath": "plugins/agentschat-claude/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
