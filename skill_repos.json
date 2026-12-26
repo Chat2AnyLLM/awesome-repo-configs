@@ -60456,12 +60456,12 @@
         "branch": "main",
         "enabled": true
     },
-    "tonydzi/claude-skills": {
+    "tonydzi/github-growth": {
         "owner": "tonydzi",
-        "name": "claude-skills",
+        "name": "github-growth",
         "branch": "main",
         "enabled": true,
-        "skillsPath": "github-growth/skills"
+        "skillsPath": "skills"
     },
     "santoshyadavdev/monorepo-doctor": {
         "owner": "santoshyadavdev",
