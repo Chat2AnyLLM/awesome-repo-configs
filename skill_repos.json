@@ -67347,5 +67347,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "CodeByJJ/kavel-video-director-mcp": {
+        "owner": "CodeByJJ",
+        "name": "kavel-video-director-mcp",
+        "branch": "main",
+        "skillsPath": ".",
+        "enabled": true
     }
 }
