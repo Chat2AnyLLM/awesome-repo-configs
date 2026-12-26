@@ -59591,5 +59591,14 @@
     "repoOwner": "Patriciadesu",
     "repoName": "mesh-miser",
     "repoBranch": "main"
+  },
+  "LaBDF/claude-plugins": {
+    "name": "LaBDF/claude-plugins",
+    "description": "Free Claude Code quota plugins: see where your quota went, show the 5-hour and 7-day limits in the status line, and block common hidden Claude calls.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LaBDF",
+    "repoName": "claude-plugins",
+    "repoBranch": "main"
   }
 }
