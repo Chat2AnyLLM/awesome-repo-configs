@@ -67148,10 +67148,424 @@
         "skillsPath": "./",
         "enabled": true
     },
-    "PerrinYong/jops-for-jenkins": {
-        "owner": "PerrinYong",
-        "name": "jops-for-jenkins",
-        "branch": "codex-plugin",
+    "Ormus-Solutions/LibreUIUX-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreUIUX-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreEmbed-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreEmbed-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "hanlulong/overleaf-sync-now": {
+        "owner": "hanlulong",
+        "name": "overleaf-sync-now",
+        "branch": "master",
+        "enabled": true
+    },
+    "WavJaby/agent-pm-kit": {
+        "owner": "WavJaby",
+        "name": "agent-pm-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreSecOps-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreSecOps-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "nikhil-vibing/master-skills": {
+        "owner": "nikhil-vibing",
+        "name": "master-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltociear/mcp-audit": {
+        "owner": "eltociear",
+        "name": "mcp-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltociear/skill-audit-mcp": {
+        "owner": "eltociear",
+        "name": "skill-audit-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "douglasjunior/video-maker-skill": {
+        "owner": "douglasjunior",
+        "name": "video-maker-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "robosled/robosled": {
+        "owner": "robosled",
+        "name": "robosled",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sunrich-HT/VoiceLedger": {
+        "owner": "Sunrich-HT",
+        "name": "VoiceLedger",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sunrich-HT/CruxGate": {
+        "owner": "Sunrich-HT",
+        "name": "CruxGate",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "HemanthUnfetterworks/storyworld": {
+        "owner": "HemanthUnfetterworks",
+        "name": "storyworld",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tokgolich/RepoKeel": {
+        "owner": "tokgolich",
+        "name": "RepoKeel",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "neougc/agent-skills": {
+        "owner": "neougc",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "conorluddy/ios-simulator-skill": {
+        "owner": "conorluddy",
+        "name": "ios-simulator-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "tdimino/minoan-starter-kit": {
+        "owner": "tdimino",
+        "name": "minoan-starter-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "bacarndiaye/woodworking-skill": {
+        "owner": "bacarndiaye",
+        "name": "woodworking-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "usmanmahfooz/claude-3d-animator": {
+        "owner": "usmanmahfooz",
+        "name": "claude-3d-animator",
+        "branch": "main",
+        "enabled": true
+    },
+    "romanticamaj/awesome-ui-motion-skills": {
+        "owner": "romanticamaj",
+        "name": "awesome-ui-motion-skills",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "yldray/vibe-check": {
+        "owner": "yldray",
+        "name": "vibe-check",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ccoalm/ccl-skills": {
+        "owner": "ccoalm",
+        "name": "ccl-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nKiNk/openKINDart": {
+        "owner": "nKiNk",
+        "name": "openKINDart",
+        "branch": "main",
+        "enabled": true
+    },
+    "abdumutalipabay0/itwalks": {
+        "owner": "abdumutalipabay0",
+        "name": "itwalks",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "deboste/agent-readiness": {
+        "owner": "deboste",
+        "name": "agent-readiness",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nickeynikolovv/qa-automation-pro-skill": {
+        "owner": "nickeynikolovv",
+        "name": "qa-automation-pro-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nomsmin/nomsmin": {
+        "owner": "nomsmin",
+        "name": "nomsmin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ko-itbuddy/anchorwiki": {
+        "owner": "ko-itbuddy",
+        "name": "anchorwiki",
+        "branch": "main",
+        "enabled": true
+    },
+    "3rd-Eden/visionairy": {
+        "owner": "3rd-Eden",
+        "name": "visionairy",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Patriciadesu/mesh-miser": {
+        "owner": "Patriciadesu",
+        "name": "mesh-miser",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "phamcuong21478/rtl-skills": {
+        "owner": "phamcuong21478",
+        "name": "rtl-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Muminur/autoresearch-skill-Andrej-Karpathy": {
+        "owner": "Muminur",
+        "name": "autoresearch-skill-Andrej-Karpathy",
+        "branch": "main",
+        "enabled": true
+    },
+    "Tuminha/dental-ai-skills": {
+        "owner": "Tuminha",
+        "name": "dental-ai-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "aliburkayge/faceless-youtube-skill": {
+        "owner": "aliburkayge",
+        "name": "faceless-youtube-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "yanmxa/skills": {
+        "owner": "yanmxa",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Vit129/agent-bridge": {
+        "owner": "Vit129",
+        "name": "agent-bridge",
+        "branch": "main",
+        "enabled": true
+    },
+    "kubed-io/mcp-kb": {
+        "owner": "kubed-io",
+        "name": "mcp-kb",
+        "branch": "main",
+        "enabled": true
+    },
+    "firmanjp/ui-video-showcase": {
+        "owner": "firmanjp",
+        "name": "ui-video-showcase",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "originlabs-app/originskill": {
+        "owner": "originlabs-app",
+        "name": "originskill",
+        "branch": "main",
+        "enabled": true
+    },
+    "hermes-labs-ai/supersearch": {
+        "owner": "hermes-labs-ai",
+        "name": "supersearch",
+        "branch": "main",
+        "enabled": true
+    },
+    "DataSpoof/website-security-shield": {
+        "owner": "DataSpoof",
+        "name": "website-security-shield",
+        "branch": "main",
+        "enabled": true
+    },
+    "domattioli/structured-gist": {
+        "owner": "domattioli",
+        "name": "structured-gist",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreFinTech-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreFinTech-Claude-Code",
+        "branch": "main",
+        "enabled": true
+    },
+    "Ormus-Solutions/LibreGEO-Claude-Code": {
+        "owner": "Ormus-Solutions",
+        "name": "LibreGEO-Claude-Code",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "lucamartins/ouroboros": {
+        "owner": "lucamartins",
+        "name": "ouroboros",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ReeceHarding/agent-skills": {
+        "owner": "ReeceHarding",
+        "name": "agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Motionsites-AI/claude-skill": {
+        "owner": "Motionsites-AI",
+        "name": "claude-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Motionsites-AI/walk-in-skill": {
+        "owner": "Motionsites-AI",
+        "name": "walk-in-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "moi-computer/moi": {
+        "owner": "moi-computer",
+        "name": "moi",
+        "branch": "main",
+        "enabled": true
+    },
+    "boraiks/illustrate": {
+        "owner": "boraiks",
+        "name": "illustrate",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "abdelaalimouid/tellgis": {
+        "owner": "abdelaalimouid",
+        "name": "tellgis",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "KCNyu/clawock": {
+        "owner": "KCNyu",
+        "name": "clawock",
+        "branch": "master",
+        "enabled": true
+    },
+    "danjdewhurst/blue-pencil": {
+        "owner": "danjdewhurst",
+        "name": "blue-pencil",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gethandup/handup": {
+        "owner": "gethandup",
+        "name": "handup",
+        "branch": "main",
+        "enabled": true
+    },
+    "juzorei/game-re-skills": {
+        "owner": "juzorei",
+        "name": "game-re-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltonliz/pm-os": {
+        "owner": "eltonliz",
+        "name": "pm-os",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "berkayceylan/ai-project-setup": {
+        "owner": "berkayceylan",
+        "name": "ai-project-setup",
+        "branch": "main",
+        "enabled": true
+    },
+    "calneymgp/solodev": {
+        "owner": "calneymgp",
+        "name": "solodev",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "port-ai-app/port": {
+        "owner": "port-ai-app",
+        "name": "port",
+        "branch": "dev",
+        "enabled": true
+    },
+    "B1lli/swarm-it": {
+        "owner": "B1lli",
+        "name": "swarm-it",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SergioDeIscarValera/levare": {
+        "owner": "SergioDeIscarValera",
+        "name": "levare",
+        "branch": "main",
+        "enabled": true
+    },
+    "6xvl/calder": {
+        "owner": "6xvl",
+        "name": "calder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ink110/tome": {
+        "owner": "ink110",
+        "name": "tome",
+        "branch": "main",
+        "enabled": true
+    },
+    "email-marketing-skills-hub/aeo-ai-overview-optimizer": {
+        "owner": "email-marketing-skills-hub",
+        "name": "aeo-ai-overview-optimizer",
+        "branch": "main",
         "skillsPath": "skills",
         "enabled": true
     }
