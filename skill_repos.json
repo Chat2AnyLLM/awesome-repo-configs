@@ -67451,5 +67451,122 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "Motionsites-AI/claude-skill": {
+        "owner": "Motionsites-AI",
+        "name": "claude-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "Motionsites-AI/walk-in-skill": {
+        "owner": "Motionsites-AI",
+        "name": "walk-in-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "moi-computer/moi": {
+        "owner": "moi-computer",
+        "name": "moi",
+        "branch": "main",
+        "enabled": true
+    },
+    "boraiks/illustrate": {
+        "owner": "boraiks",
+        "name": "illustrate",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "abdelaalimouid/tellgis": {
+        "owner": "abdelaalimouid",
+        "name": "tellgis",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "KCNyu/clawock": {
+        "owner": "KCNyu",
+        "name": "clawock",
+        "branch": "master",
+        "enabled": true
+    },
+    "danjdewhurst/blue-pencil": {
+        "owner": "danjdewhurst",
+        "name": "blue-pencil",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gethandup/handup": {
+        "owner": "gethandup",
+        "name": "handup",
+        "branch": "main",
+        "enabled": true
+    },
+    "juzorei/game-re-skills": {
+        "owner": "juzorei",
+        "name": "game-re-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "eltonliz/pm-os": {
+        "owner": "eltonliz",
+        "name": "pm-os",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "berkayceylan/ai-project-setup": {
+        "owner": "berkayceylan",
+        "name": "ai-project-setup",
+        "branch": "main",
+        "enabled": true
+    },
+    "calneymgp/solodev": {
+        "owner": "calneymgp",
+        "name": "solodev",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "port-ai-app/port": {
+        "owner": "port-ai-app",
+        "name": "port",
+        "branch": "dev",
+        "enabled": true
+    },
+    "B1lli/swarm-it": {
+        "owner": "B1lli",
+        "name": "swarm-it",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SergioDeIscarValera/levare": {
+        "owner": "SergioDeIscarValera",
+        "name": "levare",
+        "branch": "main",
+        "enabled": true
+    },
+    "6xvl/calder": {
+        "owner": "6xvl",
+        "name": "calder",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "ink110/tome": {
+        "owner": "ink110",
+        "name": "tome",
+        "branch": "main",
+        "enabled": true
+    },
+    "email-marketing-skills-hub/aeo-ai-overview-optimizer": {
+        "owner": "email-marketing-skills-hub",
+        "name": "aeo-ai-overview-optimizer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

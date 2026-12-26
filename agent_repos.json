@@ -8710,5 +8710,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "eltonliz/pm-os": {
+    "owner": "eltonliz",
+    "name": "pm-os",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

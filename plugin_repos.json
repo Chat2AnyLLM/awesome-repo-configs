@@ -59717,5 +59717,113 @@
     "repoOwner": "ReeceHarding",
     "repoName": "agent-skills",
     "repoBranch": "main"
+  },
+  "Motionsites-AI/claude-skill": {
+    "name": "Motionsites-AI/claude-skill",
+    "description": "MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 3 free skills, 32 designs with their full prompts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Motionsites-AI",
+    "repoName": "claude-skill",
+    "repoBranch": "main"
+  },
+  "Motionsites-AI/walk-in-skill": {
+    "name": "Motionsites-AI/walk-in-skill",
+    "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Motionsites-AI",
+    "repoName": "walk-in-skill",
+    "repoBranch": "main"
+  },
+  "abdelaalimouid/tellgis": {
+    "name": "abdelaalimouid/tellgis",
+    "description": "Ask for the map. Get one you can trust. An AI agent does your QGIS work from a plain request and checks it for silent mistakes. Claude Code, Codex.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abdelaalimouid",
+    "repoName": "tellgis",
+    "repoBranch": "main"
+  },
+  "LegacyGH7/claude-prompt-bar": {
+    "name": "LegacyGH7/claude-prompt-bar",
+    "description": "A bar above the Claude Code prompt box. Cleans up messy prompts in one click and shows how much usage you've gone through.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LegacyGH7",
+    "repoName": "claude-prompt-bar",
+    "repoBranch": "main"
+  },
+  "danjdewhurst/blue-pencil": {
+    "name": "danjdewhurst/blue-pencil",
+    "description": "An agent skill that edits prose so it reads clear, specific, and human, without inventing facts or flattening the writer's voice.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "danjdewhurst",
+    "repoName": "blue-pencil",
+    "repoBranch": "main"
+  },
+  "gethandup/handup": {
+    "name": "gethandup/handup",
+    "description": "The approval inbox for AI agents. Approve, deny or answer from your terminal, desktop or phone. Works with Claude Code, Codex, Cursor, omp and any MCP agent.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gethandup",
+    "repoName": "handup",
+    "repoBranch": "main"
+  },
+  "juzorei/game-re-skills": {
+    "name": "juzorei/game-re-skills",
+    "description": "Agent skills for game reverse engineering: pointer chains, AOB signatures, Unreal/Unity offsets, memory readers, patch-day recovery. Plus sigtool, a CLI that verifies the results.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "juzorei",
+    "repoName": "game-re-skills",
+    "repoBranch": "main"
+  },
+  "eltonliz/pm-os": {
+    "name": "eltonliz/pm-os",
+    "description": "PM-OS 3.7.0: Spec-IR driven AI product-manager workflow plugin \u2014 13 commands, 6 read-only reviewer subagents, 16 skills, 28 domain knowledge bases, deterministic spec lint/compile/diff engines with change-scope guard...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eltonliz",
+    "repoName": "pm-os",
+    "repoBranch": "main"
+  },
+  "berkayceylan/ai-project-setup": {
+    "name": "berkayceylan/ai-project-setup",
+    "description": "AI Project Setup is a portable Agent Skill for Codex, Claude Code, Gemini CLI and OpenCode. Create AGENTS.md, coordinate parallel work and hand off projects between agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "berkayceylan",
+    "repoName": "ai-project-setup",
+    "repoBranch": "main"
+  },
+  "port-ai-app/port": {
+    "name": "port-ai-app/port",
+    "description": "Port is a Claude Code extension that allows semi-automated code development through the use of planning, implementation, review, and revision stages.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "port-ai-app",
+    "repoName": "port",
+    "repoBranch": "dev"
+  },
+  "SergioDeIscarValera/levare": {
+    "name": "SergioDeIscarValera/levare",
+    "description": "Music written in code, played by real instruments. A Claude Code skill and CLI that lets an AI agent compose, play, mix and master original music, then measures what is wrong and fixes it. MP3, stems and MIDI. Free, o...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SergioDeIscarValera",
+    "repoName": "levare",
+    "repoBranch": "main"
+  },
+  "email-marketing-skills-hub/aeo-ai-overview-optimizer": {
+    "name": "email-marketing-skills-hub/aeo-ai-overview-optimizer",
+    "description": "AEO & AI Overview Optimizer \u2013 Automations.app: 16 agent skills for answer-engine optimization, AI Overviews, AI Mode and evidence-led search visibility.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "email-marketing-skills-hub",
+    "repoName": "aeo-ai-overview-optimizer",
+    "repoBranch": "main"
   }
 }
