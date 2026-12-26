@@ -1,4 +1,11 @@
 {
+    "BumpIntoPresent/bump-tools-mcp": {
+        "owner": "BumpIntoPresent",
+        "name": "bump-tools-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",

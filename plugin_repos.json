@@ -1,4 +1,13 @@
 {
+  "BumpIntoPresent/bump-tools-mcp": {
+    "name": "bump-tools",
+    "description": "Remote Streamable HTTP MCP server (https://tools.bump.fm/api/mcp, 36 deterministic music & audio tools) and 8 modular Agent Skills for audio mastering, LUFS metering, BPM/key detection, stem prep, split sheets, royalty CSV auditing, DJ library conversion, and guitar rig physics",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BumpIntoPresent",
+    "repoName": "bump-tools-mcp",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
