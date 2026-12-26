@@ -1,4 +1,11 @@
 {
+    "al-global-tech/martllm-claude-plugin": {
+        "owner": "al-global-tech",
+        "name": "martllm-claude-plugin",
+        "branch": "main",
+        "skillsPath": "plugins/martllm/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
