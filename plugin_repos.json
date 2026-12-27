@@ -60131,5 +60131,14 @@
     "repoOwner": "TefMeister",
     "repoName": "lanes-plugin",
     "repoBranch": "main"
+  },
+  "uncrooked/record": {
+    "name": "uncrooked",
+    "description": "Free MIT Record button above the Claude Code prompt and /record command for pointing at web page bugs in your browser and speaking fixes into the active chat; requires the paid Uncrooked Mac app beside it (Apple silicon, macOS 15+; 10 recordings free, then US$15 a month or US$99 a year).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "uncrooked",
+    "repoName": "record",
+    "repoBranch": "main"
   }
 }
