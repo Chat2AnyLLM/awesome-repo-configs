@@ -67670,6 +67670,140 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "itsfutsy/OmegaStar": {
+        "owner": "itsfutsy",
+        "name": "OmegaStar",
+        "branch": "master",
+        "enabled": true
+    },
+    "aunysillyme/lean-browser-use": {
+        "owner": "aunysillyme",
+        "name": "lean-browser-use",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Maxxis20/tia-portal-skill": {
+        "owner": "Maxxis20",
+        "name": "tia-portal-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "1-dcjiang/reuse-before-build": {
+        "owner": "1-dcjiang",
+        "name": "reuse-before-build",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "azusa-dom/zoyaplot": {
+        "owner": "azusa-dom",
+        "name": "zoyaplot",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "azusa-dom/zoya-lit-flow": {
+        "owner": "azusa-dom",
+        "name": "zoya-lit-flow",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "kevanwee/somnoire": {
+        "owner": "kevanwee",
+        "name": "somnoire",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "taliove/ambition-skills": {
+        "owner": "taliove",
+        "name": "ambition-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "vinhltt/tdk": {
+        "owner": "vinhltt",
+        "name": "tdk",
+        "branch": "main",
+        "enabled": true
+    },
+    "Sparkey-AI/open-sdlc-benchmark": {
+        "owner": "Sparkey-AI",
+        "name": "open-sdlc-benchmark",
+        "branch": "main",
+        "enabled": true
+    },
+    "avireddymatta/engineering-fabric": {
+        "owner": "avireddymatta",
+        "name": "engineering-fabric",
+        "branch": "main",
+        "enabled": true
+    },
+    "full-work-plugins/vectorcraft-plugin": {
+        "owner": "full-work-plugins",
+        "name": "vectorcraft-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "garyadher/reel-master": {
+        "owner": "garyadher",
+        "name": "reel-master",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "garyadher/instagram-video-skill": {
+        "owner": "garyadher",
+        "name": "instagram-video-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "roen2004/goldbach-proof-desk": {
+        "owner": "roen2004",
+        "name": "goldbach-proof-desk",
+        "branch": "main",
+        "enabled": true
+    },
+    "kaiosmacedo/painel-obsidian": {
+        "owner": "kaiosmacedo",
+        "name": "painel-obsidian",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "RamonHitramon/higgsfield-playbook": {
+        "owner": "RamonHitramon",
+        "name": "higgsfield-playbook",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "johnwils/tmux-relay": {
+        "owner": "johnwils",
+        "name": "tmux-relay",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "kamanager2012/promptplaza-skill": {
+        "owner": "kamanager2012",
+        "name": "promptplaza-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "guaikei/kuaishou-logistics": {
+        "owner": "guaikei",
+        "name": "kuaishou-logistics",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
     "motsell/compose-check": {
         "owner": "motsell",
         "name": "compose-check",
