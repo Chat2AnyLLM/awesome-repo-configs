@@ -8731,5 +8731,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Evyasys-Software-Solutions/EvyaGovernance": {
+    "owner": "Evyasys-Software-Solutions",
+    "name": "EvyaGovernance",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ashrafjr-n/avenor": {
+    "owner": "ashrafjr-n",
+    "name": "avenor",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kingkongqn4444/agent-crew": {
+    "owner": "kingkongqn4444",
+    "name": "agent-crew",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
