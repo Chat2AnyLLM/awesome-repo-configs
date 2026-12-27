@@ -60131,5 +60131,113 @@
     "repoOwner": "TefMeister",
     "repoName": "lanes-plugin",
     "repoBranch": "main"
+  },
+  "endlessblink/master-plan": {
+    "name": "endlessblink/master-plan",
+    "description": "AI-native task management for Claude Code. Track tasks in MASTER_PLAN.md \u2014 pick, save, ship.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "endlessblink",
+    "repoName": "master-plan",
+    "repoBranch": "master"
+  },
+  "socialbu/socialbu-agent": {
+    "name": "socialbu/socialbu-agent",
+    "description": "Official SocialBu plugin, Agent Skill, and remote MCP integration for AI agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "socialbu",
+    "repoName": "socialbu-agent",
+    "repoBranch": "main"
+  },
+  "muhannadxyz/agent-formations": {
+    "name": "muhannadxyz/agent-formations",
+    "description": "Claude Code plugin: run sub-agents and agent teams in named formations (Solo, Critic pair, Contest, Hub, Team, Swarm)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "muhannadxyz",
+    "repoName": "agent-formations",
+    "repoBranch": "main"
+  },
+  "TTMoon1030/tappy-tokens": {
+    "name": "TTMoon1030/tappy-tokens",
+    "description": "Tappy Tokens \u8e22\u8e22: a little robot that shows where your Claude Code tokens go. English & \u7e41\u9ad4\u4e2d\u6587 \u00b7 \u770b\u5f97\u5230 Claude Code \u628a token \u7528\u5728\u54ea\u7684\u5c0f\u6a5f\u5668\u4eba",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TTMoon1030",
+    "repoName": "tappy-tokens",
+    "repoBranch": "main"
+  },
+  "senrecep/yontu": {
+    "name": "senrecep/yontu",
+    "description": "Turkish humanizer and TDK linter for AI agents. Cuts AI and translation tells, checks spelling, keeps the meaning. Skill, MCP server and CLI for Claude Code, Codex, Cursor, Gemini CLI. T\u00fcrk\u00e7e metinden yapay zek\u00e2 izler...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "senrecep",
+    "repoName": "yontu",
+    "repoBranch": "main"
+  },
+  "Dangusi/claude-live-deck": {
+    "name": "Dangusi/claude-live-deck",
+    "description": "Claude Code mod: live typing, status bar, agent list with cost and cache timers, and snow. Take only the parts you want.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Dangusi",
+    "repoName": "claude-live-deck",
+    "repoBranch": "main"
+  },
+  "seunggabi/self-lawsuit-kr": {
+    "name": "seunggabi/self-lawsuit-kr",
+    "description": "\ub098\ud640\ub85c \uace0\uc18c\u00b7\uc18c\uc1a1 \uc548\ub0b4: \uace0\uc18c\uc7a5, \uc18c\uc7a5, \uc9c0\uae09\uba85\ub839, \ub2f5\ubcc0\uc11c, \uba74\ud5c8 \ud589\uc815\uc2ec\ud310, \uac1c\uc778\ud68c\uc0dd\u00b7\ud30c\uc0b0\uae4c\uc9c0 \uc808\ucc28\uc640 \uae30\ud55c, \uc720\ud615\ubcc4 \ud310\ub840 \uc0ac\ub840, \uc11c\uc2dd \uc608\uc2dc, AI \ud504\ub86c\ud504\ud2b8",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "seunggabi",
+    "repoName": "self-lawsuit-kr",
+    "repoBranch": "main"
+  },
+  "ronan-k/state-of-the-art-plugin": {
+    "name": "ronan-k/state-of-the-art-plugin",
+    "description": "Curated Claude Code skills that track the AI state of the art (agents, AI UI design, prompting). MECE + hygiene rules, markdown only.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ronan-k",
+    "repoName": "state-of-the-art-plugin",
+    "repoBranch": "main"
+  },
+  "inspectsoftware/master-plan": {
+    "name": "inspectsoftware/master-plan",
+    "description": "Claude Code skill: turn any prompt into a researched, grounded Master Plan with a merciless tech stack verdict, confirmed before any code is written.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "inspectsoftware",
+    "repoName": "master-plan",
+    "repoBranch": "main"
+  },
+  "BerradaAnas/urkit": {
+    "name": "BerradaAnas/urkit",
+    "description": "Claude Code plugin: interview a developer, plan a small AI dev kit, build it after approval",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "BerradaAnas",
+    "repoName": "urkit",
+    "repoBranch": "main"
+  },
+  "wiltodelta/genealogy-research-skill": {
+    "name": "wiltodelta/genealogy-research-skill",
+    "description": "AI agent skill for archival & genetic genealogy and family tree research (Claude Code, Codex, Cursor, Antigravity, OpenClaw): GEDCOM 5.5.1, DNA triangulation, privacy-safe HTML atlas, neural-OCR archives across ex-USS...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wiltodelta",
+    "repoName": "genealogy-research-skill",
+    "repoBranch": "main"
+  },
+  "SOLAIMXY/Claude-plugins": {
+    "name": "SOLAIMXY/Claude-plugins",
+    "description": "Claude Code plugin: always-on memory, sub-agent council, learning loop and idea forge, based on the 5DDM paper",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "SOLAIMXY",
+    "repoName": "Claude-plugins",
+    "repoBranch": "main"
   }
 }

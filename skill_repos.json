@@ -67908,5 +67908,117 @@
         "name": "primecut",
         "branch": "main",
         "enabled": true
+    },
+    "endlessblink/master-plan": {
+        "owner": "endlessblink",
+        "name": "master-plan",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nimaltd/cstyle-skill": {
+        "owner": "nimaltd",
+        "name": "cstyle-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "socialbu/socialbu-agent": {
+        "owner": "socialbu",
+        "name": "socialbu-agent",
+        "branch": "main",
+        "enabled": true
+    },
+    "muhannadxyz/agent-formations": {
+        "owner": "muhannadxyz",
+        "name": "agent-formations",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "senrecep/yontu": {
+        "owner": "senrecep",
+        "name": "yontu",
+        "branch": "main",
+        "enabled": true
+    },
+    "Somraj-234/avei": {
+        "owner": "Somraj-234",
+        "name": "avei",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Dangusi/claude-live-deck": {
+        "owner": "Dangusi",
+        "name": "claude-live-deck",
+        "branch": "main",
+        "enabled": true
+    },
+    "seunggabi/self-lawsuit-kr": {
+        "owner": "seunggabi",
+        "name": "self-lawsuit-kr",
+        "branch": "main",
+        "enabled": true
+    },
+    "s3r3n4t4/landing-page-inspector": {
+        "owner": "s3r3n4t4",
+        "name": "landing-page-inspector",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Aymendjmax/Keyarc-ui-motion-video-skill": {
+        "owner": "Aymendjmax",
+        "name": "Keyarc-ui-motion-video-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "ronan-k/state-of-the-art-plugin": {
+        "owner": "ronan-k",
+        "name": "state-of-the-art-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "peturgeorgievv-factory/postfast-skills": {
+        "owner": "peturgeorgievv-factory",
+        "name": "postfast-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "inspectsoftware/master-plan": {
+        "owner": "inspectsoftware",
+        "name": "master-plan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "BerradaAnas/urkit": {
+        "owner": "BerradaAnas",
+        "name": "urkit",
+        "branch": "main",
+        "enabled": true
+    },
+    "wiltodelta/genealogy-research-skill": {
+        "owner": "wiltodelta",
+        "name": "genealogy-research-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Su-Yulin/pdf-parse-guard": {
+        "owner": "Su-Yulin",
+        "name": "pdf-parse-guard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "SOLAIMXY/Claude-plugins": {
+        "owner": "SOLAIMXY",
+        "name": "Claude-plugins",
+        "branch": "main",
+        "enabled": true
     }
 }

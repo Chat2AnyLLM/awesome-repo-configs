@@ -8752,5 +8752,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "muhannadxyz/agent-formations": {
+    "owner": "muhannadxyz",
+    "name": "agent-formations",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ronan-k/state-of-the-art-plugin": {
+    "owner": "ronan-k",
+    "name": "state-of-the-art-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
