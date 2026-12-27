@@ -67908,5 +67908,12 @@
         "name": "primecut",
         "branch": "main",
         "enabled": true
+    },
+    "sonnet35/rankinpublic-agents": {
+        "owner": "sonnet35",
+        "name": "rankinpublic-agents",
+        "branch": "main",
+        "skillsPath": ".",
+        "enabled": true
     }
 }
