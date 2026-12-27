@@ -60032,5 +60032,104 @@
     "repoOwner": "RamonHitramon",
     "repoName": "higgsfield-playbook",
     "repoBranch": "main"
+  },
+  "57blocks/ai-security-audit": {
+    "name": "57blocks/ai-security-audit",
+    "description": "AI security audit plugin for Claude Code, Codex and Cursor: secure-coding rules while AI writes code, and full security audits with P0\u2013P3 reports for web apps, smart contracts (Solidity, Solana, Soroban, Move, TON), L...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "57blocks",
+    "repoName": "ai-security-audit",
+    "repoBranch": "main"
+  },
+  "engenheirodevideo/get-brolls": {
+    "name": "engenheirodevideo/get-brolls",
+    "description": "AI video editing tool for AI agents (Claude Code, Codex, Gemini CLI and more). Finds the exact B-roll for each line of your script, with credits, storyboard approval, and organized projects and clients. Works with any...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "engenheirodevideo",
+    "repoName": "get-brolls",
+    "repoBranch": "main"
+  },
+  "marginsystems/threejs-game-rendering": {
+    "name": "marginsystems/threejs-game-rendering",
+    "description": "12 Three.js game development skills for Claude Code, Codex and Cursor. Learn from real browser games with examples of rendering, animation, physics, multiplayer and debugging.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "marginsystems",
+    "repoName": "threejs-game-rendering",
+    "repoBranch": "main"
+  },
+  "Evyasys-Software-Solutions/EvyaGovernance": {
+    "name": "Evyasys-Software-Solutions/EvyaGovernance",
+    "description": "Open-source Claude Code plugin: AI delivery pipeline \u2014 plan epics/stories/tasks, build with verified checks, production-safe QA, docs. Azure DevOps \u00b7 Jira \u00b7 GitHub \u00b7 Teams \u00b7 Slack",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Evyasys-Software-Solutions",
+    "repoName": "EvyaGovernance",
+    "repoBranch": "main"
+  },
+  "darajoukar/reveal-rtl": {
+    "name": "darajoukar/reveal-rtl",
+    "description": "Right-to-left (Persian) support plugin for reveal.js",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "darajoukar",
+    "repoName": "reveal-rtl",
+    "repoBranch": "main"
+  },
+  "byjunyoung/product-skills": {
+    "name": "byjunyoung/product-skills",
+    "description": "Skills for designers and PMs, from the spec to the shipped screen",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "byjunyoung",
+    "repoName": "product-skills",
+    "repoBranch": "main"
+  },
+  "FantasticSalad/noticeboard": {
+    "name": "FantasticSalad/noticeboard",
+    "description": "Short messages between AI coding sessions, through a folder you already sync. A Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "FantasticSalad",
+    "repoName": "noticeboard",
+    "repoBranch": "main"
+  },
+  "adilsonpvh-ai/padrao-docs": {
+    "name": "adilsonpvh-ai/padrao-docs",
+    "description": "Padr\u00e3o global de documenta\u00e7\u00e3o docs/ e estrutura de pastas por tipo de projeto, com verificador integrado ao graphify. Skill para Claude Code e agentes de IA.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "adilsonpvh-ai",
+    "repoName": "padrao-docs",
+    "repoBranch": "main"
+  },
+  "ashrafjr-n/avenor": {
+    "name": "ashrafjr-n/avenor",
+    "description": "A team of Claude agents for software work: a manager who can say no, five specialists and an independent reviewer. Claude Code plugin and local app.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ashrafjr-n",
+    "repoName": "avenor",
+    "repoBranch": "main"
+  },
+  "kingkongqn4444/agent-crew": {
+    "name": "kingkongqn4444/agent-crew",
+    "description": "Claude Code plugin: background agents that prove their work. Cheapest model that fits, script-run checks, live local dashboard, learns from each project.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kingkongqn4444",
+    "repoName": "agent-crew",
+    "repoBranch": "main"
+  },
+  "TefMeister/lanes-plugin": {
+    "name": "TefMeister/lanes-plugin",
+    "description": "Lanes turns Claude Code into a game developer: skills, helper programs and checks for PC VR mods of flat-screen games first, and for game development in general: 3D models, sounds, voices and animations.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TefMeister",
+    "repoName": "lanes-plugin",
+    "repoBranch": "main"
   }
 }

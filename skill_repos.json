@@ -67803,5 +67803,110 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "57blocks/ai-security-audit": {
+        "owner": "57blocks",
+        "name": "ai-security-audit",
+        "branch": "main",
+        "enabled": true
+    },
+    "engenheirodevideo/get-brolls": {
+        "owner": "engenheirodevideo",
+        "name": "get-brolls",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "marginsystems/threejs-game-rendering": {
+        "owner": "marginsystems",
+        "name": "threejs-game-rendering",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Evyasys-Software-Solutions/EvyaGovernance": {
+        "owner": "Evyasys-Software-Solutions",
+        "name": "EvyaGovernance",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "darajoukar/reveal-rtl": {
+        "owner": "darajoukar",
+        "name": "reveal-rtl",
+        "branch": "main",
+        "enabled": true
+    },
+    "byjunyoung/product-skills": {
+        "owner": "byjunyoung",
+        "name": "product-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "FantasticSalad/noticeboard": {
+        "owner": "FantasticSalad",
+        "name": "noticeboard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "adilsonpvh-ai/padrao-docs": {
+        "owner": "adilsonpvh-ai",
+        "name": "padrao-docs",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Aquib489/htmlxify": {
+        "owner": "Aquib489",
+        "name": "htmlxify",
+        "branch": "main",
+        "enabled": true
+    },
+    "ashrafjr-n/avenor": {
+        "owner": "ashrafjr-n",
+        "name": "avenor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kingkongqn4444/agent-crew": {
+        "owner": "kingkongqn4444",
+        "name": "agent-crew",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "TefMeister/lanes-plugin": {
+        "owner": "TefMeister",
+        "name": "lanes-plugin",
+        "branch": "main",
+        "enabled": true
+    },
+    "mmweb3/ai-model-pricing-calculator": {
+        "owner": "mmweb3",
+        "name": "ai-model-pricing-calculator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "a47968207-hash/idea-landscape": {
+        "owner": "a47968207-hash",
+        "name": "idea-landscape",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "balinomad-skills/php-standards": {
+        "owner": "balinomad-skills",
+        "name": "php-standards",
+        "branch": "master",
+        "enabled": true
+    },
+    "Willksoft/primecut": {
+        "owner": "Willksoft",
+        "name": "primecut",
+        "branch": "main",
+        "enabled": true
     }
 }
