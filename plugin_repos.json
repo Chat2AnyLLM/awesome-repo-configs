@@ -59951,5 +59951,86 @@
     "repoOwner": "brio50",
     "repoName": "fusion-workshop",
     "repoBranch": "main"
+  },
+  "azusa-dom/zoyaplot": {
+    "name": "azusa-dom/zoyaplot",
+    "description": "\u548c AI \u4e00\u8d77\u5236\u4f5c\u3001\u5ba1\u9605\u548c\u4fee\u6539\u8bba\u6587\u56fe\u8868\uff0c\u7531\u4f5c\u8005\u9010\u8f6e\u786e\u8ba4\u5185\u5bb9\u4e0e\u98ce\u683c\u3002Author-led scientific figure and table design with AI, from sketch to sign-off.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "azusa-dom",
+    "repoName": "zoyaplot",
+    "repoBranch": "main"
+  },
+  "kevanwee/somnoire": {
+    "name": "kevanwee/somnoire",
+    "description": "A stack of skills for legal engineers and legal professionals",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kevanwee",
+    "repoName": "somnoire",
+    "repoBranch": "main"
+  },
+  "vinhltt/tdk": {
+    "name": "vinhltt/tdk",
+    "description": "Spec-driven development toolkit for AI coding agents: from intent to specs, plans, implementation, review, and durable project memory. Targets agentic coding harnesses.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "vinhltt",
+    "repoName": "tdk",
+    "repoBranch": "main"
+  },
+  "Sparkey-AI/open-sdlc-benchmark": {
+    "name": "Sparkey-AI/open-sdlc-benchmark",
+    "description": "Open benchmark of software delivery and AI coding agent use on public GitHub repositories: PR cycle time, review time, merge rate, agent and AI-assisted shares. Daily JSON API, read-only remote MCP server, agent skill...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sparkey-AI",
+    "repoName": "open-sdlc-benchmark",
+    "repoBranch": "main"
+  },
+  "avireddymatta/engineering-fabric": {
+    "name": "avireddymatta/engineering-fabric",
+    "description": "Engineering judgement, where it matters. Lightweight, risk-aware guidance for Claude Code and GitHub Copilot",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "avireddymatta",
+    "repoName": "engineering-fabric",
+    "repoBranch": "main"
+  },
+  "full-work-plugins/vectorcraft-plugin": {
+    "name": "full-work-plugins/vectorcraft-plugin",
+    "description": "Turn a brand brief into editable vector projects: logos, icons, infographics, charts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "full-work-plugins",
+    "repoName": "vectorcraft-plugin",
+    "repoBranch": "main"
+  },
+  "garyadher/reel-master": {
+    "name": "garyadher/reel-master",
+    "description": "Finished 15-30 second Instagram Reels, TikToks and Shorts from one sentence: stories, timed quizzes and carousels. No paid video service. By Giridhar Venkateswaran.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "garyadher",
+    "repoName": "reel-master",
+    "repoBranch": "main"
+  },
+  "garyadher/instagram-video-skill": {
+    "name": "garyadher/instagram-video-skill",
+    "description": "Turn one sentence into a finished Instagram Reel, TikTok or Short. Script, voice, animation, captions and music, with no paid video service. By Giridhar Venkateswaran.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "garyadher",
+    "repoName": "instagram-video-skill",
+    "repoBranch": "main"
+  },
+  "RamonHitramon/higgsfield-playbook": {
+    "name": "RamonHitramon/higgsfield-playbook",
+    "description": "Claude skill: a hands-on Higgsfield assistant from 77 Higgsfield AI tutorials \u2014 model advice, ready-to-paste prompts, character sheets, project plans with credit budgets, MCP runs, take fixes",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RamonHitramon",
+    "repoName": "higgsfield-playbook",
+    "repoBranch": "main"
   }
 }

@@ -8724,5 +8724,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "aunysillyme/lean-browser-use": {
+    "owner": "aunysillyme",
+    "name": "lean-browser-use",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
