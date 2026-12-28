@@ -68120,5 +68120,101 @@
         "name": "sstack",
         "branch": "main",
         "enabled": true
+    },
+    "conorbronsdon/avoid-ai-writing": {
+        "owner": "conorbronsdon",
+        "name": "avoid-ai-writing",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "starl3xx/ethical-genealogy-agent-kit": {
+        "owner": "starl3xx",
+        "name": "ethical-genealogy-agent-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nicohodt/claude-code-ui-ux-skill": {
+        "owner": "nicohodt",
+        "name": "claude-code-ui-ux-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "b6k-dev/quarkus-skill": {
+        "owner": "b6k-dev",
+        "name": "quarkus-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "conorbronsdon/agent-skills": {
+        "owner": "conorbronsdon",
+        "name": "agent-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "conorbronsdon/write-like-me": {
+        "owner": "conorbronsdon",
+        "name": "write-like-me",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "cihanatak/lr-memory": {
+        "owner": "cihanatak",
+        "name": "lr-memory",
+        "branch": "main",
+        "enabled": true
+    },
+    "conorbronsdon/context-drift": {
+        "owner": "conorbronsdon",
+        "name": "context-drift",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "hacagahasanli/prompt-untangler": {
+        "owner": "hacagahasanli",
+        "name": "prompt-untangler",
+        "branch": "main",
+        "enabled": true
+    },
+    "artursopelnik/usability-audit-skill": {
+        "owner": "artursopelnik",
+        "name": "usability-audit-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "tony8stark/thinktank": {
+        "owner": "tony8stark",
+        "name": "thinktank",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "agentique-ch/skill-index": {
+        "owner": "agentique-ch",
+        "name": "skill-index",
+        "branch": "main",
+        "enabled": true
+    },
+    "d4sync/EasyEDA_Agent": {
+        "owner": "d4sync",
+        "name": "EasyEDA_Agent",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jeong-seong/uks-agents": {
+        "owner": "jeong-seong",
+        "name": "uks-agents",
+        "branch": "main",
+        "enabled": true
+    },
+    "TheMizeGuy/ios-code-review": {
+        "owner": "TheMizeGuy",
+        "name": "ios-code-review",
+        "branch": "main",
+        "enabled": true
     }
 }

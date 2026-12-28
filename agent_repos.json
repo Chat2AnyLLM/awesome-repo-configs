@@ -8787,5 +8787,33 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "tony8stark/thinktank": {
+    "owner": "tony8stark",
+    "name": "thinktank",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/ai-agents-full-team": {
+    "owner": "Alameh777",
+    "name": "ai-agents-full-team",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/frontend-agent": {
+    "owner": "Alameh777",
+    "name": "frontend-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "jeong-seong/uks-agents": {
+    "owner": "jeong-seong",
+    "name": "uks-agents",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

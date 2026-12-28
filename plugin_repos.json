@@ -60356,5 +60356,113 @@
     "repoOwner": "season179",
     "repoName": "sstack",
     "repoBranch": "main"
+  },
+  "conorbronsdon/avoid-ai-writing": {
+    "name": "conorbronsdon/avoid-ai-writing",
+    "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "conorbronsdon",
+    "repoName": "avoid-ai-writing",
+    "repoBranch": "main"
+  },
+  "starl3xx/ethical-genealogy-agent-kit": {
+    "name": "starl3xx/ethical-genealogy-agent-kit",
+    "description": "Plugin for Claude Code and Grok Bot, and open-source kit for ethical multi-agent genealogy research: coordinator, Library of Congress bridge, archive APIs, handwriting review, privacy guards for living people, and opt...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "starl3xx",
+    "repoName": "ethical-genealogy-agent-kit",
+    "repoBranch": "main"
+  },
+  "nicohodt/claude-code-ui-ux-skill": {
+    "name": "nicohodt/claude-code-ui-ux-skill",
+    "description": "The open-source Claude skill for UI/UX design. 84 UI styles, 192 color palettes, 74 font pairings, 99 UX guidelines & 161 industry rules across 22 stacks. Works with Claude Code, Cursor & Windsurf.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nicohodt",
+    "repoName": "claude-code-ui-ux-skill",
+    "repoBranch": "main"
+  },
+  "cihanatak/lr-memory": {
+    "name": "cihanatak/lr-memory",
+    "description": "Living Runtime \u2014 Claude Code plugins for persistent memory and test verification. LR Memory recalls decisions across sessions. COL hooks check claims against tool output and flag \u201ctests passed\u201d when the code has chang...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cihanatak",
+    "repoName": "lr-memory",
+    "repoBranch": "main"
+  },
+  "conorbronsdon/context-drift": {
+    "name": "conorbronsdon/context-drift",
+    "description": "Keep files your agents read true - copied-fact drift, stale vendored skills, and AGENTS.md / CLAUDE.md / MEMORY.md content past a runtime's load limit. One stdlib Python file, no deps.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "conorbronsdon",
+    "repoName": "context-drift",
+    "repoBranch": "main"
+  },
+  "hacagahasanli/prompt-untangler": {
+    "name": "hacagahasanli/prompt-untangler",
+    "description": "Prompt improver for Mac, Windows and Claude Code: copy a messy prompt, press a shortcut, paste a clear one. A free prompt enhancer and optimizer for Claude, ChatGPT, Cursor and any other app.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hacagahasanli",
+    "repoName": "prompt-untangler",
+    "repoBranch": "main"
+  },
+  "artursopelnik/usability-audit-skill": {
+    "name": "artursopelnik/usability-audit-skill",
+    "description": "Can people find their way around your website? Usability audit skill for AI agents: missing words, ISO 9241-110, evidence for every finding.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "artursopelnik",
+    "repoName": "usability-audit-skill",
+    "repoBranch": "main"
+  },
+  "tony8stark/thinktank": {
+    "name": "tony8stark/thinktank",
+    "description": "Second opinions for Claude Code and Codex. Ask Claude, Gemini, GPT or local models to review one brief independently. Compare findings and fact-check claims against live sources.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tony8stark",
+    "repoName": "thinktank",
+    "repoBranch": "main"
+  },
+  "Alameh777/ai-agents-full-team": {
+    "name": "Alameh777/ai-agents-full-team",
+    "description": "Three Claude Code agents that work as a team: one designs the front end, one builds the back end, one tests, attacks and fixes the whole project.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Alameh777",
+    "repoName": "ai-agents-full-team",
+    "repoBranch": "main"
+  },
+  "Alameh777/frontend-agent": {
+    "name": "Alameh777/frontend-agent",
+    "description": "Front-end agent for Claude Code: designs, builds and tests interfaces that don't look AI-generated, in Arabic and English, with optional Docker.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Alameh777",
+    "repoName": "frontend-agent",
+    "repoBranch": "main"
+  },
+  "jeong-seong/uks-agents": {
+    "name": "jeong-seong/uks-agents",
+    "description": "A plugin for Claude Code and Codex. Subagents talk your idea through, plan it, build it, review the code, and run it to check that it really works.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jeong-seong",
+    "repoName": "uks-agents",
+    "repoBranch": "main"
+  },
+  "TheMizeGuy/ios-code-review": {
+    "name": "TheMizeGuy/ios-code-review",
+    "description": "Claude Code plugin that reviews Swift, SwiftUI and UIKit code on two questions: is it right, and would Apple reject it.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "TheMizeGuy",
+    "repoName": "ios-code-review",
+    "repoBranch": "main"
   }
 }
