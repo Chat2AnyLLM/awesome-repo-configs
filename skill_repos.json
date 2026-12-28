@@ -68020,5 +68020,105 @@
         "name": "Claude-plugins",
         "branch": "main",
         "enabled": true
+    },
+    "PerrinYong/jops-for-jenkins": {
+        "owner": "PerrinYong",
+        "name": "jops-for-jenkins",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "betasoftyazilim/mastersuite": {
+        "owner": "betasoftyazilim",
+        "name": "mastersuite",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "markfulton/postsagent-skill": {
+        "owner": "markfulton",
+        "name": "postsagent-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "vishxly/tailormade-ui": {
+        "owner": "vishxly",
+        "name": "tailormade-ui",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "liuhaisi2026212-maker/wanwu-jie-ke-jian": {
+        "owner": "liuhaisi2026212-maker",
+        "name": "wanwu-jie-ke-jian",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "retif/claudecode-linter": {
+        "owner": "retif",
+        "name": "claudecode-linter",
+        "branch": "main",
+        "enabled": true
+    },
+    "hansohn/marketplace-skills": {
+        "owner": "hansohn",
+        "name": "marketplace-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kjy7097/herdr-orchestrate-kit": {
+        "owner": "kjy7097",
+        "name": "herdr-orchestrate-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Szmelc-INC/WrAPI": {
+        "owner": "Szmelc-INC",
+        "name": "WrAPI",
+        "branch": "main",
+        "enabled": true
+    },
+    "Sohail-AI-Architect/learnflow-skills": {
+        "owner": "Sohail-AI-Architect",
+        "name": "learnflow-skills",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "kashanali32/universal-realism-intelligence": {
+        "owner": "kashanali32",
+        "name": "universal-realism-intelligence",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "jonax1337/clean-code-skill": {
+        "owner": "jonax1337",
+        "name": "clean-code-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "arbindpd96/archkeeper": {
+        "owner": "arbindpd96",
+        "name": "archkeeper",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "OnFinality-io/agent-plugins": {
+        "owner": "OnFinality-io",
+        "name": "agent-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "season179/sstack": {
+        "owner": "season179",
+        "name": "sstack",
+        "branch": "main",
+        "enabled": true
     }
 }

@@ -60239,5 +60239,122 @@
     "repoOwner": "SOLAIMXY",
     "repoName": "Claude-plugins",
     "repoBranch": "main"
+  },
+  "dougofredo/whileagent": {
+    "name": "dougofredo/whileagent",
+    "description": "A small window that turns AI-agent wait time into quick games and flashcards.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dougofredo",
+    "repoName": "whileagent",
+    "repoBranch": "main"
+  },
+  "PerrinYong/jops-for-jenkins": {
+    "name": "PerrinYong/jops-for-jenkins",
+    "description": "Agent-first Skill, Codex Plugin & Go CLI (jops) for Jenkins CI/CD: build pipelines, follow runs, diagnose failures & verify delivery across Codex, Claude Code & OpenCode.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PerrinYong",
+    "repoName": "jops-for-jenkins",
+    "repoBranch": "main"
+  },
+  "betasoftyazilim/mastersuite": {
+    "name": "betasoftyazilim/mastersuite",
+    "description": "Minimum-token AI coding plugin (Antigravity, Claude Code, Cursor, Windsurf, Codex): 76 MCP tools, -83.8% LITE mode, 37 agents, 26 schemas, M0-M6 Command Brain, OWASP 2025 & SEO.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "betasoftyazilim",
+    "repoName": "mastersuite",
+    "repoBranch": "main"
+  },
+  "markfulton/postsagent-skill": {
+    "name": "markfulton/postsagent-skill",
+    "description": "Agent skill for PostsAgent: your AI agent publishes and schedules posts on X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest and Google Business, answers comments and reads the results.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "markfulton",
+    "repoName": "postsagent-skill",
+    "repoBranch": "main"
+  },
+  "liuhaisi2026212-maker/wanwu-jie-ke-jian": {
+    "name": "liuhaisi2026212-maker/wanwu-jie-ke-jian",
+    "description": "\u4e07\u7269\u7686\u53ef\u526a \u00b7 AI \u53e3\u64ad\u526a\u8f91\u4e0e\u4ee3\u7801\u52a8\u6548 Skill\u3002\u526a\u6389\u91cd\u8bf4\u548c\u7a7a\u7b49\uff0c\u7ed9\u666e\u901a\u623f\u95f4\u8865\u5149\uff0c\u8ba9\u526a\u8f91\u8f68\u9053\u4ece\u4f60\u8eab\u540e\u98de\u51fa\u6765\u3002\u9644\u53ef\u5728\u672c\u5730\u6e32\u67d3\u7684\u5b9e\u62cd\u6837\u7247\u3001\u906e\u7f69\u548c\u4ee3\u7801\u3002\u652f\u6301 Codex\u3001Claude Code\uff0c\u63d0\u4f9b npx \u5b89\u88c5\u548c ZIP \u4e0b\u8f7d\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "liuhaisi2026212-maker",
+    "repoName": "wanwu-jie-ke-jian",
+    "repoBranch": "main"
+  },
+  "retif/claudecode-linter": {
+    "name": "retif/claudecode-linter",
+    "description": "Linter and validator for Claude Code plugins, skills, agents, hooks, MCP servers and settings. 141 rules, auto-fix, GitHub Action, pre-commit hook and a Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "retif",
+    "repoName": "claudecode-linter",
+    "repoBranch": "main"
+  },
+  "hansohn/marketplace-skills": {
+    "name": "hansohn/marketplace-skills",
+    "description": "Claude Code plugin that turns secondhand items into ready-to-post Facebook Marketplace and eBay listings, priced from eBay sold prices.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hansohn",
+    "repoName": "marketplace-skills",
+    "repoBranch": "main"
+  },
+  "kjy7097/herdr-orchestrate-kit": {
+    "name": "kjy7097/herdr-orchestrate-kit",
+    "description": "Claude Code skills that conduct parallel Claude workers in Herdr tabs: task splitting, git worktrees, review and merge (herdr-orchestrate + verify-law)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kjy7097",
+    "repoName": "herdr-orchestrate-kit",
+    "repoBranch": "main"
+  },
+  "kimjooyoon/wtn-agent-plugins": {
+    "name": "kimjooyoon/wtn-agent-plugins",
+    "description": "Compare each submission cost with Taskmarket bounty pools before spending compute. Local MCP tool for agents modeling token costs. Codex and Claude Code plugin marketplace. No account or telemetry.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kimjooyoon",
+    "repoName": "wtn-agent-plugins",
+    "repoBranch": "main"
+  },
+  "Szmelc-INC/WrAPI": {
+    "name": "Szmelc-INC/WrAPI",
+    "description": "Wrapper API for web AI chats (Google AI Mode, ChatGPT, Brave, Lumo, Mercury, Ecosia and more; Meta AI on WhatsApp Web) and free cloud offers: OpenAI-compatible localhost daemon, windowless browser, sandboxed agent, Ma...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Szmelc-INC",
+    "repoName": "WrAPI",
+    "repoBranch": "main"
+  },
+  "jonax1337/clean-code-skill": {
+    "name": "jonax1337/clean-code-skill",
+    "description": "Clean Code after Robert C. Martin, rebuilt for coding agents. Agent Skill with precedence rules, agent failure modes and a blind-graded eval suite.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jonax1337",
+    "repoName": "clean-code-skill",
+    "repoBranch": "main"
+  },
+  "OnFinality-io/agent-plugins": {
+    "name": "OnFinality-io/agent-plugins",
+    "description": "OnFinality Web3 skills for Claude Code, Codex and other AI coding agents. Configure blockchain RPC endpoints, query EVM, Solana and Bittensor, and troubleshoot RPC errors.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "OnFinality-io",
+    "repoName": "agent-plugins",
+    "repoBranch": "main"
+  },
+  "season179/sstack": {
+    "name": "season179/sstack",
+    "description": "A marketplace of Claude Code plugins for AI development, web app UX, observability, and productivity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "season179",
+    "repoName": "sstack",
+    "repoBranch": "main"
   }
 }

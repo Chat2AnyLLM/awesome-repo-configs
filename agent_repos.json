@@ -8766,5 +8766,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "betasoftyazilim/mastersuite": {
+    "owner": "betasoftyazilim",
+    "name": "mastersuite",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "hansohn/marketplace-skills": {
+    "owner": "hansohn",
+    "name": "marketplace-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "arbindpd96/archkeeper": {
+    "owner": "arbindpd96",
+    "name": "archkeeper",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
