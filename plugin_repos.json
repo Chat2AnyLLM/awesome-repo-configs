@@ -1,4 +1,13 @@
 {
+  "QuoteMem/QuoteMem": {
+    "name": "quotemem",
+    "description": "Claude Code plugin for a local memory service. Recall a decision with its source quote, inspect earlier versions and confirm forgetting.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "QuoteMem",
+    "repoName": "QuoteMem",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
