@@ -1,4 +1,11 @@
 {
+    "algocracy-ai/satport-connect": {
+        "owner": "algocracy-ai",
+        "name": "satport-connect",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
