@@ -68216,5 +68216,12 @@
         "name": "ios-code-review",
         "branch": "main",
         "enabled": true
+    },
+    "spideydata/spideydata-skills": {
+        "owner": "spideydata",
+        "name": "spideydata-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
