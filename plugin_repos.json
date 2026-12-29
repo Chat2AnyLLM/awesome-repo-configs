@@ -60563,5 +60563,14 @@
     "repoOwner": "makspost5",
     "repoName": "Flagman",
     "repoBranch": "main"
+  },
+  "centollo17/helloclaude": {
+    "name": "centollo17/helloclaude",
+    "description": "A guided interview that turns the way you work into Claude preferences and project instructions you can review and reuse.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "centollo17",
+    "repoName": "helloclaude",
+    "repoBranch": "main"
   }
 }
