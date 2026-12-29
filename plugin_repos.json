@@ -1,4 +1,13 @@
 {
+  "danielsinewe/indiecrm-claude": {
+    "name": "indiecrm",
+    "description": "Review IndieCRM sales pipelines, find contacts and companies, update deals, and record activities through a hosted OAuth MCP connector and workflow skills. An IndieCRM account is required, with a 7-day trial, then USD 9/month.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "danielsinewe",
+    "repoName": "indiecrm-claude",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
