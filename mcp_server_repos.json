@@ -742,5 +742,14 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "integrallis/rankcli": {
+    "owner": "integrallis",
+    "name": "rankcli",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.integrallis/rankcli-mcp-server",
+    "subPath": "packages/mcp-server",
+    "note": "Local stdio MCP server (npx -y @rankcli/mcp-server) for technical SEO and AI-search audits of a URL or build folder. Hosted endpoints: https://mcp.rankcli.dev/mcp (OAuth 2.1) and https://mcp.rankcli.dev/mcp/free (no auth)."
   }
 }
