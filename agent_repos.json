@@ -8815,5 +8815,33 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "farrashaykar/not-just-x": {
+    "owner": "farrashaykar",
+    "name": "not-just-x",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "innovestrum/keelboard": {
+    "owner": "innovestrum",
+    "name": "keelboard",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "posterus-ltd/yarkr-public": {
+    "owner": "posterus-ltd",
+    "name": "yarkr-public",
+    "branch": "arks-library",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "davidricardobc/atajo": {
+    "owner": "davidricardobc",
+    "name": "atajo",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

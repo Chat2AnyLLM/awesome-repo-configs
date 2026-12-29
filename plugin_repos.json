@@ -60464,5 +60464,104 @@
     "repoOwner": "TheMizeGuy",
     "repoName": "ios-code-review",
     "repoBranch": "main"
+  },
+  "fournarin/claymation": {
+    "name": "fournarin/claymation",
+    "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fournarin",
+    "repoName": "claymation",
+    "repoBranch": "main"
+  },
+  "farrashaykar/not-just-x": {
+    "name": "farrashaykar/not-just-x",
+    "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "farrashaykar",
+    "repoName": "not-just-x",
+    "repoBranch": "main"
+  },
+  "KalarisLabs/research-agent-skills": {
+    "name": "KalarisLabs/research-agent-skills",
+    "description": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "KalarisLabs",
+    "repoName": "research-agent-skills",
+    "repoBranch": "main"
+  },
+  "Krocean/PPHTML-BD": {
+    "name": "Krocean/PPHTML-BD",
+    "description": "HTML-in-PPT AI agent skill: live web pages inside PowerPoint slide shows \u00b7 PPT \uc2ac\ub77c\uc774\ub4dc \uc1fc \uc548\uc5d0\uc11c \uc6f9 \ud398\uc774\uc9c0\uac00 \uadf8\ub300\ub85c \uc6c0\uc9c1\uc774\ub294 AI \uc2a4\ud0ac (Claude Code \u00b7 Codex \u00b7 Gemini CLI)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Krocean",
+    "repoName": "PPHTML-BD",
+    "repoBranch": "main"
+  },
+  "komako-workshop/awesome-tested-design-skills": {
+    "name": "komako-workshop/awesome-tested-design-skills",
+    "description": "Awesome Tested Design Skills for Claude Code, Cursor & Codex \u2014 807+ open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (with vs. without on the same brief), updated daily with live video...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "komako-workshop",
+    "repoName": "awesome-tested-design-skills",
+    "repoBranch": "main"
+  },
+  "cezzv0816-max/atlas-risk-guard": {
+    "name": "cezzv0816-max/atlas-risk-guard",
+    "description": "Zero-dependency Fail-Closed pre-trade risk firewall, transparent MCP proxy (atlas-mcp-proxy), Claude Code PreToolUse plugin & Agent Skill for AI trading agents (Python stdlib, MIT)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cezzv0816-max",
+    "repoName": "atlas-risk-guard",
+    "repoBranch": "main"
+  },
+  "jestermaxdelta/roblox-building-skill": {
+    "name": "jestermaxdelta/roblox-building-skill",
+    "description": "Roblox game design skill for Claude Code and Codex: plan, build, monetize and grow a Roblox game. 24 genre playbooks, 28 hit-game teardowns, Luau systems, UI and dated market trends.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "jestermaxdelta",
+    "repoName": "roblox-building-skill",
+    "repoBranch": "main"
+  },
+  "innovestrum/keelboard": {
+    "name": "innovestrum/keelboard",
+    "description": "A small board on your own computer where your AI agents ask and you decide.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "innovestrum",
+    "repoName": "keelboard",
+    "repoBranch": "main"
+  },
+  "aiwithaltaz/shipright-audit": {
+    "name": "aiwithaltaz/shipright-audit",
+    "description": "Audit your AI-built app like a senior product designer. It opens every screen, finds what's broken or hard to use, and gives you the fixes to paste into Claude Code, Cursor or Lovable.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aiwithaltaz",
+    "repoName": "shipright-audit",
+    "repoBranch": "main"
+  },
+  "davidricardobc/atajo": {
+    "name": "davidricardobc/atajo",
+    "description": "Atajo te lo deja escrito. T\u00fa lo mandas. Un asistente gratis sobre Claude Code que lee tus archivos, se acuerda de tu gente y deja listo el mensaje, la cotizaci\u00f3n o la cuenta. En espa\u00f1ol y en ingl\u00e9s.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "davidricardobc",
+    "repoName": "atajo",
+    "repoBranch": "main"
+  },
+  "makspost5/Flagman": {
+    "name": "makspost5/Flagman",
+    "description": "Run big tasks with ease. See everything at a glance. A Claude Code plugin: a live dependency graph of a big task, its stages and statuses, updated by parallel sessions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "makspost5",
+    "repoName": "Flagman",
+    "repoBranch": "main"
   }
 }

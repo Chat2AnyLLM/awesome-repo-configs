@@ -68216,5 +68216,108 @@
         "name": "ios-code-review",
         "branch": "main",
         "enabled": true
+    },
+    "fournarin/claymation": {
+        "owner": "fournarin",
+        "name": "claymation",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "farrashaykar/not-just-x": {
+        "owner": "farrashaykar",
+        "name": "not-just-x",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "KalarisLabs/research-agent-skills": {
+        "owner": "KalarisLabs",
+        "name": "research-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Krocean/PPHTML-BD": {
+        "owner": "Krocean",
+        "name": "PPHTML-BD",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "komako-workshop/awesome-tested-design-skills": {
+        "owner": "komako-workshop",
+        "name": "awesome-tested-design-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "cezzv0816-max/atlas-risk-guard": {
+        "owner": "cezzv0816-max",
+        "name": "atlas-risk-guard",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jestermaxdelta/roblox-building-skill": {
+        "owner": "jestermaxdelta",
+        "name": "roblox-building-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "innovestrum/keelboard": {
+        "owner": "innovestrum",
+        "name": "keelboard",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "VaidikV/blender-car-skill": {
+        "owner": "VaidikV",
+        "name": "blender-car-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "posterus-ltd/yarkr-public": {
+        "owner": "posterus-ltd",
+        "name": "yarkr-public",
+        "branch": "arks-library",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "aiwithaltaz/shipright-audit": {
+        "owner": "aiwithaltaz",
+        "name": "shipright-audit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "davidricardobc/atajo": {
+        "owner": "davidricardobc",
+        "name": "atajo",
+        "branch": "main",
+        "enabled": true
+    },
+    "yoalsb/ppta-ipb-skills": {
+        "owner": "yoalsb",
+        "name": "ppta-ipb-skills",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "makspost5/Flagman": {
+        "owner": "makspost5",
+        "name": "Flagman",
+        "branch": "main",
+        "enabled": true
+    },
+    "Fluttee/indie-app-skills": {
+        "owner": "Fluttee",
+        "name": "indie-app-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
