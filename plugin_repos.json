@@ -1,4 +1,13 @@
 {
+  "AniHub-N/perhaps-plugin": {
+    "name": "perhaps",
+    "description": "Builds a plain-English map of a repository and checks each change Claude Code makes against it. Uses your own Claude Code session, no API key.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AniHub-N",
+    "repoName": "perhaps-plugin",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
