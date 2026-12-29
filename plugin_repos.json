@@ -60563,5 +60563,14 @@
     "repoOwner": "makspost5",
     "repoName": "Flagman",
     "repoBranch": "main"
+  },
+  "integrallis/rankcli": {
+    "name": "integrallis/rankcli",
+    "description": "Technical SEO and AI-search (GEO) audits for Claude Code: skills and a local MCP server running 280+ checks on a URL or build folder, AI crawler access checks, and a CI gate that fails on SEO regressions.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "integrallis",
+    "repoName": "rankcli",
+    "repoBranch": "main"
   }
 }
