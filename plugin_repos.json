@@ -60563,5 +60563,122 @@
     "repoOwner": "makspost5",
     "repoName": "Flagman",
     "repoBranch": "main"
+  },
+  "0xSteph/patient-zero": {
+    "name": "0xSteph/patient-zero",
+    "description": "Security scanner and gatekeeper for Claude Code: checks agent skills, plugins and MCP servers before they are used and blocks what looks malicious. Also finds npm and PyPI supply chain attacks. Free, MIT, no telemetry.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "0xSteph",
+    "repoName": "patient-zero",
+    "repoBranch": "main"
+  },
+  "Andrew-Chemis/aws-architecture-diagrams": {
+    "name": "Andrew-Chemis/aws-architecture-diagrams",
+    "description": "Draw AWS architecture diagrams with the official AWS Architecture Icons: a Claude Code plugin and Claude.ai skill, an icon downloader, draw.io export and a Lede pack.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Andrew-Chemis",
+    "repoName": "aws-architecture-diagrams",
+    "repoBranch": "main"
+  },
+  "MauroProto/mstack": {
+    "name": "MauroProto/mstack",
+    "description": "Nine packs of skills for coding agents in one plugin: engineering base, planning, architecture, security, design, motion, ML, game AI. Works in Claude Code, Codex, Cursor, Droid, Gemini CLI, Antigravity, and opencode.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MauroProto",
+    "repoName": "mstack",
+    "repoBranch": "main"
+  },
+  "johnpapa/peacock-claude": {
+    "name": "johnpapa/peacock-claude",
+    "description": "Peacock: tell your Claude sessions apart with a color, an icon and a status for each project.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "johnpapa",
+    "repoName": "peacock-claude",
+    "repoBranch": "main"
+  },
+  "bcmyguest/oncebitten": {
+    "name": "bcmyguest/oncebitten",
+    "description": "Turn agent mistakes and user corrections into enforced rules: lint, tests, invariants, hooks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bcmyguest",
+    "repoName": "oncebitten",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/claude-pixel-office": {
+    "name": "yigityildiz0/claude-pixel-office",
+    "description": "A Claude Code mod, not a separate app: a pane beside your chat that shows your subagents, Codex and Antigravity at work in a live pixel-art office, with a usage forecast. No tokens.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "claude-pixel-office",
+    "repoBranch": "main"
+  },
+  "wpgenius/wp-repo-standard": {
+    "name": "wpgenius/wp-repo-standard",
+    "description": "Claude Code plugin: set up WordPress plugin and theme repos with automatic releases, a deploy switch, linked issues and a protected main.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wpgenius",
+    "repoName": "wp-repo-standard",
+    "repoBranch": "main"
+  },
+  "aunysillyme-dev/aurascribe": {
+    "name": "aunysillyme-dev/aurascribe",
+    "description": "Free, BYO-key alternative to Otter, Whisper scripts, and manual LRC tools: speaker-named transcripts, synced song lyrics, local SQLite search, web app, Rust CLI, and MCP server.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aunysillyme-dev",
+    "repoName": "aurascribe",
+    "repoBranch": "main"
+  },
+  "rolldot/rolldot": {
+    "name": "rolldot/rolldot",
+    "description": "Remotion component library and free video templates for product demos, launch films and release videos in React. shadcn registry, MCP server and agent skill. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rolldot",
+    "repoName": "rolldot",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/yorunge-tema": {
+    "name": "yigityildiz0/yorunge-tema",
+    "description": "Y\u00f6r\u00fcnge: a sun, orbit rings and tiny crabs as a backdrop theme for Claude Code (EN/TR) | Claude Code i\u00e7in g\u00fcne\u015f, y\u00f6r\u00fcnge halkalar\u0131 ve minik yenge\u00e7lerden olu\u015fan tema",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "yorunge-tema",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/claude-usage-band": {
+    "name": "yigityildiz0/claude-usage-band",
+    "description": "Usage band above the Claude Code prompt: 5-hour and weekly limits, run-out forecast, context use and compaction. In English and Turkish.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "claude-usage-band",
+    "repoBranch": "main"
+  },
+  "kafies/block-game-animation-skill": {
+    "name": "kafies/block-game-animation-skill",
+    "description": "Claude skill for making Minecraft-style animations: turn one sentence into a cinematic short film with acting, sword fights, sound and music. 1080p at 60 fps, drawn by code, with or without Minecraft. Lite mode uses 2...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kafies",
+    "repoName": "block-game-animation-skill",
+    "repoBranch": "main"
+  },
+  "NEXALongevity/skillset": {
+    "name": "NEXALongevity/skillset",
+    "description": "Open-source AI Skills (35 workflows) & free remote MCP server for cross-border medical travel to China \u00b7 by NEXA Longevity",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "NEXALongevity",
+    "repoName": "skillset",
+    "repoBranch": "main"
   }
 }

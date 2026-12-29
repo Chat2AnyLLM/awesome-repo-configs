@@ -68319,5 +68319,113 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "Andrew-Chemis/aws-architecture-diagrams": {
+        "owner": "Andrew-Chemis",
+        "name": "aws-architecture-diagrams",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "fabwaseem/prowess": {
+        "owner": "fabwaseem",
+        "name": "prowess",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Mahbub0001/antigravity-latex-studio": {
+        "owner": "Mahbub0001",
+        "name": "antigravity-latex-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "MauroProto/mstack": {
+        "owner": "MauroProto",
+        "name": "mstack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "johnpapa/peacock-claude": {
+        "owner": "johnpapa",
+        "name": "peacock-claude",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "bcmyguest/oncebitten": {
+        "owner": "bcmyguest",
+        "name": "oncebitten",
+        "branch": "main",
+        "enabled": true
+    },
+    "yigityildiz0/claude-pixel-office": {
+        "owner": "yigityildiz0",
+        "name": "claude-pixel-office",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "ponomr/lirohvost": {
+        "owner": "ponomr",
+        "name": "lirohvost",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wpgenius/wp-repo-standard": {
+        "owner": "wpgenius",
+        "name": "wp-repo-standard",
+        "branch": "main",
+        "enabled": true
+    },
+    "aunysillyme-dev/aurascribe": {
+        "owner": "aunysillyme-dev",
+        "name": "aurascribe",
+        "branch": "main",
+        "enabled": true
+    },
+    "rolldot/rolldot": {
+        "owner": "rolldot",
+        "name": "rolldot",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "yigityildiz0/yorunge-tema": {
+        "owner": "yigityildiz0",
+        "name": "yorunge-tema",
+        "branch": "main",
+        "enabled": true
+    },
+    "yigityildiz0/claude-usage-band": {
+        "owner": "yigityildiz0",
+        "name": "claude-usage-band",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kafies/block-game-animation-skill": {
+        "owner": "kafies",
+        "name": "block-game-animation-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "lutfur-rahman-build/ai-talking-head-reel-editor": {
+        "owner": "lutfur-rahman-build",
+        "name": "ai-talking-head-reel-editor",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "NEXALongevity/skillset": {
+        "owner": "NEXALongevity",
+        "name": "skillset",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
