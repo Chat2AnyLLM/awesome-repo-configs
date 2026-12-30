@@ -68634,5 +68634,110 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "threews/three.ws": {
+        "owner": "threews",
+        "name": "three.ws",
+        "branch": "main",
+        "enabled": true
+    },
+    "ItBeSky/ecu": {
+        "owner": "ItBeSky",
+        "name": "ecu",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Chipagosfinest/enterprise-team": {
+        "owner": "Chipagosfinest",
+        "name": "enterprise-team",
+        "branch": "main",
+        "enabled": true
+    },
+    "Nakken13/crew-mates": {
+        "owner": "Nakken13",
+        "name": "crew-mates",
+        "branch": "main",
+        "enabled": true
+    },
+    "ashalzaryab/website-factory": {
+        "owner": "ashalzaryab",
+        "name": "website-factory",
+        "branch": "main",
+        "enabled": true
+    },
+    "skovtunenko/fieldcraft": {
+        "owner": "skovtunenko",
+        "name": "fieldcraft",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "siinnnaaa/virasta": {
+        "owner": "siinnnaaa",
+        "name": "virasta",
+        "branch": "main",
+        "enabled": true
+    },
+    "Cammp3r/rust-skin-maker-claude-skill": {
+        "owner": "Cammp3r",
+        "name": "rust-skin-maker-claude-skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "matveygreschner/taxkit": {
+        "owner": "matveygreschner",
+        "name": "taxkit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "GetAIBIO/aibio-skill": {
+        "owner": "GetAIBIO",
+        "name": "aibio-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "konradkjems/bonesmith": {
+        "owner": "konradkjems",
+        "name": "bonesmith",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zerostorypoints/domosenso": {
+        "owner": "zerostorypoints",
+        "name": "domosenso",
+        "branch": "main",
+        "enabled": true
+    },
+    "AnnenkovLabs/hoodie": {
+        "owner": "AnnenkovLabs",
+        "name": "hoodie",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "abrahamjaimeo/skills": {
+        "owner": "abrahamjaimeo",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "bytevibeio/cheezer-agents-and-skills": {
+        "owner": "bytevibeio",
+        "name": "cheezer-agents-and-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Skypow2012/tokenloop-pool": {
+        "owner": "Skypow2012",
+        "name": "tokenloop-pool",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
