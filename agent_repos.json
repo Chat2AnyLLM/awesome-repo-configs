@@ -8563,5 +8563,292 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "8bitgfx/drip": {
+    "owner": "8bitgfx",
+    "name": "drip",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "jubscodes/harness": {
+    "owner": "jubscodes",
+    "name": "harness",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "bop-clocktower/canary": {
+    "owner": "bop-clocktower",
+    "name": "canary",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "albert0703/swarm-fits-the-bill": {
+    "owner": "albert0703",
+    "name": "swarm-fits-the-bill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "arpitnath/claude-capsule-kit": {
+    "owner": "arpitnath",
+    "name": "claude-capsule-kit",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "lein-goedbloed/claude-orchestration-setup": {
+    "owner": "lein-goedbloed",
+    "name": "claude-orchestration-setup",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "athola/night-market-flow": {
+    "owner": "athola",
+    "name": "night-market-flow",
+    "branch": "master",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "daycry/custom-agents": {
+    "owner": "daycry",
+    "name": "custom-agents",
+    "branch": "master",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "tradermonty/claude-trading-skills": {
+    "owner": "tradermonty",
+    "name": "claude-trading-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kochetkov-ma/brewpage-openapi": {
+    "owner": "kochetkov-ma",
+    "name": "brewpage-openapi",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "generosomm/universal-web-dev": {
+    "owner": "generosomm",
+    "name": "universal-web-dev",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "The-Hasanov/better-buddy": {
+    "owner": "The-Hasanov",
+    "name": "better-buddy",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "sgtlaugh/skills": {
+    "owner": "sgtlaugh",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "mayureshkhamkar16-arch/one-for-all": {
+    "owner": "mayureshkhamkar16-arch",
+    "name": "one-for-all",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "istiack-29/mun-speech-architect": {
+    "owner": "istiack-29",
+    "name": "mun-speech-architect",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Ormus-Solutions/LibreUIUX-Claude-Code": {
+    "owner": "Ormus-Solutions",
+    "name": "LibreUIUX-Claude-Code",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "tdimino/minoan-starter-kit": {
+    "owner": "tdimino",
+    "name": "minoan-starter-kit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "yldray/vibe-check": {
+    "owner": "yldray",
+    "name": "vibe-check",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nickeynikolovv/qa-automation-pro-skill": {
+    "owner": "nickeynikolovv",
+    "name": "qa-automation-pro-skill",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ko-itbuddy/anchorwiki": {
+    "owner": "ko-itbuddy",
+    "name": "anchorwiki",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "Ormus-Solutions/LibreGEO-Claude-Code": {
+    "owner": "Ormus-Solutions",
+    "name": "LibreGEO-Claude-Code",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "eltonliz/pm-os": {
+    "owner": "eltonliz",
+    "name": "pm-os",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "codesiddhant/ai-office": {
+    "owner": "codesiddhant",
+    "name": "ai-office",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "aunysillyme/lean-browser-use": {
+    "owner": "aunysillyme",
+    "name": "lean-browser-use",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Evyasys-Software-Solutions/EvyaGovernance": {
+    "owner": "Evyasys-Software-Solutions",
+    "name": "EvyaGovernance",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ashrafjr-n/avenor": {
+    "owner": "ashrafjr-n",
+    "name": "avenor",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kingkongqn4444/agent-crew": {
+    "owner": "kingkongqn4444",
+    "name": "agent-crew",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "muhannadxyz/agent-formations": {
+    "owner": "muhannadxyz",
+    "name": "agent-formations",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "ronan-k/state-of-the-art-plugin": {
+    "owner": "ronan-k",
+    "name": "state-of-the-art-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "betasoftyazilim/mastersuite": {
+    "owner": "betasoftyazilim",
+    "name": "mastersuite",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "hansohn/marketplace-skills": {
+    "owner": "hansohn",
+    "name": "marketplace-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "arbindpd96/archkeeper": {
+    "owner": "arbindpd96",
+    "name": "archkeeper",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "tony8stark/thinktank": {
+    "owner": "tony8stark",
+    "name": "thinktank",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/ai-agents-full-team": {
+    "owner": "Alameh777",
+    "name": "ai-agents-full-team",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/frontend-agent": {
+    "owner": "Alameh777",
+    "name": "frontend-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "jeong-seong/uks-agents": {
+    "owner": "jeong-seong",
+    "name": "uks-agents",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "farrashaykar/not-just-x": {
+    "owner": "farrashaykar",
+    "name": "not-just-x",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "innovestrum/keelboard": {
+    "owner": "innovestrum",
+    "name": "keelboard",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "posterus-ltd/yarkr-public": {
+    "owner": "posterus-ltd",
+    "name": "yarkr-public",
+    "branch": "arks-library",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "davidricardobc/atajo": {
+    "owner": "davidricardobc",
+    "name": "atajo",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "vj-forge/universal-video-team": {
+    "owner": "vj-forge",
+    "name": "universal-video-team",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
