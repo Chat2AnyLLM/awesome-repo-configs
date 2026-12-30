@@ -22,6 +22,14 @@
     "serverName": "io.github.joinwell52-AI/instant-page-mcp",
     "note": "Local stdio MCP server available on npm. Generates task-specific forms, editable reviews and selection pages, validates user input, and returns submissions to the originating agent. Its managed launcher starts the local browser service alongside MCP."
   },
+  "AskKumptenchen/libo-mcp": {
+    "owner": "AskKumptenchen",
+    "name": "libo-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "com.libokang/mcp",
+    "note": "Libo MCP casts BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts, converts true solar time and retrieves saved charts. Hosted only at https://libo.libokang.com/mcp over Streamable HTTP with OAuth 2.1. Chart calculations are free within rate limits. Readings use Libo quota and may use points. The repo provides public metadata, setup instructions and client examples."
+  },
   "worklittle/jobs-mcp": {
     "owner": "worklittle",
     "name": "jobs-mcp",
