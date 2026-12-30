@@ -68427,5 +68427,108 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "krouter-memory/KRouter": {
+        "owner": "krouter-memory",
+        "name": "KRouter",
+        "branch": "main",
+        "enabled": true
+    },
+    "dan323/easier-life-skills": {
+        "owner": "dan323",
+        "name": "easier-life-skills",
+        "branch": "master",
+        "enabled": true
+    },
+    "eduair94/warframe": {
+        "owner": "eduair94",
+        "name": "warframe",
+        "branch": "main",
+        "enabled": true
+    },
+    "murilolol/muri-saver": {
+        "owner": "murilolol",
+        "name": "muri-saver",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "wnallen/dpia-generator": {
+        "owner": "wnallen",
+        "name": "dpia-generator",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "moabedo/my-tasks-skill": {
+        "owner": "moabedo",
+        "name": "my-tasks-skill",
+        "branch": "main",
+        "enabled": true
+    },
+    "cessbub/ai-product-engineering-skills": {
+        "owner": "cessbub",
+        "name": "ai-product-engineering-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "foster-oss/foster": {
+        "owner": "foster-oss",
+        "name": "foster",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "JumperMCP/jumper-publisher": {
+        "owner": "JumperMCP",
+        "name": "jumper-publisher",
+        "branch": "main",
+        "enabled": true
+    },
+    "tahmidbintaslim/HatchLock": {
+        "owner": "tahmidbintaslim",
+        "name": "HatchLock",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "partme-ai/full-aigc-plugins": {
+        "owner": "partme-ai",
+        "name": "full-aigc-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "remtion/payout-skip-index": {
+        "owner": "remtion",
+        "name": "payout-skip-index",
+        "branch": "main",
+        "enabled": true
+    },
+    "j-brn/claude-nix": {
+        "owner": "j-brn",
+        "name": "claude-nix",
+        "branch": "main",
+        "enabled": true
+    },
+    "Cupid0320/where-to-stay": {
+        "owner": "Cupid0320",
+        "name": "where-to-stay",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Nacabacu/human-review-loop": {
+        "owner": "Nacabacu",
+        "name": "human-review-loop",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Krosebrook/augmentor-packs": {
+        "owner": "Krosebrook",
+        "name": "augmentor-packs",
+        "branch": "main",
+        "enabled": true
     }
 }

@@ -8850,5 +8850,12 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "cessbub/ai-product-engineering-skills": {
+    "owner": "cessbub",
+    "name": "ai-product-engineering-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
