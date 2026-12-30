@@ -60563,5 +60563,347 @@
     "repoOwner": "makspost5",
     "repoName": "Flagman",
     "repoBranch": "main"
+  },
+  "0xSteph/patient-zero": {
+    "name": "0xSteph/patient-zero",
+    "description": "Security scanner and gatekeeper for Claude Code: checks agent skills, plugins and MCP servers before they are used and blocks what looks malicious. Also finds npm and PyPI supply chain attacks. Free, MIT, no telemetry.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "0xSteph",
+    "repoName": "patient-zero",
+    "repoBranch": "main"
+  },
+  "Andrew-Chemis/aws-architecture-diagrams": {
+    "name": "Andrew-Chemis/aws-architecture-diagrams",
+    "description": "Draw AWS architecture diagrams with the official AWS Architecture Icons: a Claude Code plugin and Claude.ai skill, an icon downloader, draw.io export and a Lede pack.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Andrew-Chemis",
+    "repoName": "aws-architecture-diagrams",
+    "repoBranch": "main"
+  },
+  "MauroProto/mstack": {
+    "name": "MauroProto/mstack",
+    "description": "Nine packs of skills for coding agents in one plugin: engineering base, planning, architecture, security, design, motion, ML, game AI. Works in Claude Code, Codex, Cursor, Droid, Gemini CLI, Antigravity, and opencode.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MauroProto",
+    "repoName": "mstack",
+    "repoBranch": "main"
+  },
+  "johnpapa/peacock-claude": {
+    "name": "johnpapa/peacock-claude",
+    "description": "Peacock: tell your Claude sessions apart with a color, an icon and a status for each project.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "johnpapa",
+    "repoName": "peacock-claude",
+    "repoBranch": "main"
+  },
+  "bcmyguest/oncebitten": {
+    "name": "bcmyguest/oncebitten",
+    "description": "Turn agent mistakes and user corrections into enforced rules: lint, tests, invariants, hooks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bcmyguest",
+    "repoName": "oncebitten",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/claude-pixel-office": {
+    "name": "yigityildiz0/claude-pixel-office",
+    "description": "A Claude Code mod, not a separate app: a pane beside your chat that shows your subagents, Codex and Antigravity at work in a live pixel-art office, with a usage forecast. No tokens.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "claude-pixel-office",
+    "repoBranch": "main"
+  },
+  "wpgenius/wp-repo-standard": {
+    "name": "wpgenius/wp-repo-standard",
+    "description": "Claude Code plugin: set up WordPress plugin and theme repos with automatic releases, a deploy switch, linked issues and a protected main.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wpgenius",
+    "repoName": "wp-repo-standard",
+    "repoBranch": "main"
+  },
+  "aunysillyme-dev/aurascribe": {
+    "name": "aunysillyme-dev/aurascribe",
+    "description": "Free, BYO-key alternative to Otter, Whisper scripts, and manual LRC tools: speaker-named transcripts, synced song lyrics, local SQLite search, web app, Rust CLI, and MCP server.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aunysillyme-dev",
+    "repoName": "aurascribe",
+    "repoBranch": "main"
+  },
+  "rolldot/rolldot": {
+    "name": "rolldot/rolldot",
+    "description": "Remotion component library and free video templates for product demos, launch films and release videos in React. shadcn registry, MCP server and agent skill. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rolldot",
+    "repoName": "rolldot",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/yorunge-tema": {
+    "name": "yigityildiz0/yorunge-tema",
+    "description": "Y\u00f6r\u00fcnge: a sun, orbit rings and tiny crabs as a backdrop theme for Claude Code (EN/TR) | Claude Code i\u00e7in g\u00fcne\u015f, y\u00f6r\u00fcnge halkalar\u0131 ve minik yenge\u00e7lerden olu\u015fan tema",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "yorunge-tema",
+    "repoBranch": "main"
+  },
+  "yigityildiz0/claude-usage-band": {
+    "name": "yigityildiz0/claude-usage-band",
+    "description": "Usage band above the Claude Code prompt: 5-hour and weekly limits, run-out forecast, context use and compaction. In English and Turkish.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "yigityildiz0",
+    "repoName": "claude-usage-band",
+    "repoBranch": "main"
+  },
+  "kafies/block-game-animation-skill": {
+    "name": "kafies/block-game-animation-skill",
+    "description": "Claude skill for making Minecraft-style animations: turn one sentence into a cinematic short film with acting, sword fights, sound and music. 1080p at 60 fps, drawn by code, with or without Minecraft. Lite mode uses 2...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kafies",
+    "repoName": "block-game-animation-skill",
+    "repoBranch": "main"
+  },
+  "NEXALongevity/skillset": {
+    "name": "NEXALongevity/skillset",
+    "description": "Open-source AI Skills (35 workflows) & free remote MCP server for cross-border medical travel to China \u00b7 by NEXA Longevity",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "NEXALongevity",
+    "repoName": "skillset",
+    "repoBranch": "main"
+  },
+  "krouter-memory/KRouter": {
+    "name": "krouter-memory/KRouter",
+    "description": "KRouter Memory: zero-LLM-ingest plain-Markdown memory & MCP server for coding agents (Claude Code, Codex, Cursor). 91.0\u201392.6% LongMemEval S, 81.5% LoCoMo; heldout3 wrong: 26.1% lexical / 0% host-judged / 1.7% Gate.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "krouter-memory",
+    "repoName": "KRouter",
+    "repoBranch": "main"
+  },
+  "dan323/easier-life-skills": {
+    "name": "dan323/easier-life-skills",
+    "description": "Reusable skills for Claude Code and GitHub Copilot: changelogs, logging audits, dead-code search and more",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "dan323",
+    "repoName": "easier-life-skills",
+    "repoBranch": "master"
+  },
+  "eduair94/warframe": {
+    "name": "eduair94/warframe",
+    "description": "Free, fan-made Warframe market analytics: prime set, relic, ducat and riven values, price trends, vaulted tracking and flip finder. With a public API, MCP server and Agent Skill. Live: tennoledger.com",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eduair94",
+    "repoName": "warframe",
+    "repoBranch": "main"
+  },
+  "murilolol/muri-saver": {
+    "name": "murilolol/muri-saver",
+    "description": "Gaste menos cota, nunca perca contexto e tenha um di\u00e1rio de tudo que a IA fez. Governan\u00e7a, mem\u00f3ria (ai-memory) e nota viva no Obsidian para Claude Code, Codex e Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "murilolol",
+    "repoName": "muri-saver",
+    "repoBranch": "main"
+  },
+  "cessbub/ai-product-engineering-skills": {
+    "name": "cessbub/ai-product-engineering-skills",
+    "description": "Claude Code skills for building AI products, from the first client call to production: discovery, evals, data pipelines, privacy and cost checks, and CLAUDE.md setup.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cessbub",
+    "repoName": "ai-product-engineering-skills",
+    "repoBranch": "main"
+  },
+  "foster-oss/foster": {
+    "name": "foster-oss/foster",
+    "description": "Stops AI coding agents, and people, from installing malware, hallucinated names and look-alike packages, before the install runs. Agent Skill, Claude Code plugin, MCP server and CLI for npm, PyPI, Cargo, Go, RubyGems...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "foster-oss",
+    "repoName": "foster",
+    "repoBranch": "main"
+  },
+  "JumperMCP/jumper-publisher": {
+    "name": "JumperMCP/jumper-publisher",
+    "description": "Your agent makes websites for you? Publish them directly to your Cloudflare! One-time install (fully guided), zero-click daily workflow. Jumper Publisher gives you an MCP server that you own.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "JumperMCP",
+    "repoName": "jumper-publisher",
+    "repoBranch": "main"
+  },
+  "tahmidbintaslim/HatchLock": {
+    "name": "tahmidbintaslim/HatchLock",
+    "description": "Catch type-checker suppressions in AI-written edits with a hosted MCP snippet checker, local project checks, and coding-agent hooks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tahmidbintaslim",
+    "repoName": "HatchLock",
+    "repoBranch": "main"
+  },
+  "partme-ai/full-aigc-plugins": {
+    "name": "partme-ai/full-aigc-plugins",
+    "description": "\u9762\u5411 Codex\u3001ZCode \u4e0e Kimi Code \u7684 AIGC \u63d2\u4ef6\u5e02\u573a\uff0c\u8986\u76d6\u56fe\u50cf\u3001\u89c6\u9891\u3001\u97f3\u9891\u3001\u97f3\u4e50\u30013D \u4e0e\u591a\u6a21\u6001\u521b\u4f5c\uff0c\u8ba9\u7075\u611f\u4e00\u8def\u8d70\u5230\u4ea4\u4ed8\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "partme-ai",
+    "repoName": "full-aigc-plugins",
+    "repoBranch": "main"
+  },
+  "j-brn/claude-nix": {
+    "name": "j-brn/claude-nix",
+    "description": "j-brn/claude-nix \u2014 plugin marketplace.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "j-brn",
+    "repoName": "claude-nix",
+    "repoBranch": "main"
+  },
+  "Cupid0320/where-to-stay": {
+    "name": "Cupid0320/where-to-stay",
+    "description": "A Claude skill that picks your hotel by real door-to-door transit time, guest reviews and price \u2014 one interactive map page, EN/\u4e2d\u6587, any city worldwide (outside mainland China).",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Cupid0320",
+    "repoName": "where-to-stay",
+    "repoBranch": "main"
+  },
+  "Nacabacu/human-review-loop": {
+    "name": "Nacabacu/human-review-loop",
+    "description": "One page to look at everything your AI agent built, say what you think, and see that it listened. A skill for Claude Code, Codex, Cursor, Gemini CLI and other agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Nacabacu",
+    "repoName": "human-review-loop",
+    "repoBranch": "main"
+  },
+  "Krosebrook/augmentor-packs": {
+    "name": "Krosebrook/augmentor-packs",
+    "description": "Loxihart Ballast (Cadence Packs): Claude Code plugin marketplace of coaching, verification, and workflow acceleration packs",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Krosebrook",
+    "repoName": "augmentor-packs",
+    "repoBranch": "main"
+  },
+  "abhijeeth12/igotchu": {
+    "name": "abhijeeth12/igotchu",
+    "description": "Evidence-gated AI coding skill & CLI for security audits, technical SEO/GEO audits, and production readiness across Claude Code, Cursor, Codex, Antigravity, Copilot, Windsurf & Devin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abhijeeth12",
+    "repoName": "igotchu",
+    "repoBranch": "main"
+  },
+  "Shuffzord/RoadRaven": {
+    "name": "Shuffzord/RoadRaven",
+    "description": "Your plan, watching itself. Local desktop roadmap tree that Claude Code and any MCP host keep up to date live. Plain JSON, no cloud.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Shuffzord",
+    "repoName": "RoadRaven",
+    "repoBranch": "master"
+  },
+  "hculap/claude-certified-architect-practice-exam": {
+    "name": "hculap/claude-certified-architect-practice-exam",
+    "description": "Free unofficial practice exam for the Claude Certified Architect \u2013 Foundations certification with study and exam modes. Includes Cert Coach for Claude Code, Codex and Cursor, plus a remote MCP option for practice in c...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hculap",
+    "repoName": "claude-certified-architect-practice-exam",
+    "repoBranch": "main"
+  },
+  "Naor-Yekutiely/naor-kit": {
+    "name": "Naor-Yekutiely/naor-kit",
+    "description": "Claude Code plugins, skills and mods: system-map (interactive architecture explainers) and subagents-conductor (a live pixel-art stage for your subagents)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Naor-Yekutiely",
+    "repoName": "naor-kit",
+    "repoBranch": "main"
+  },
+  "Akash001uts/claude-mods": {
+    "name": "Akash001uts/claude-mods",
+    "description": "Claude Code plugins: always-on context bar, auto handoff before compaction, pinned notes, voice profile, session archive and more. /plugin marketplace add Akash001uts/claude-mods",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Akash001uts",
+    "repoName": "claude-mods",
+    "repoBranch": "main"
+  },
+  "fernando-delrio/agentic-engineering-guardrails": {
+    "name": "fernando-delrio/agentic-engineering-guardrails",
+    "description": "Claude Code plugin that keeps humans in charge of AI coding agents: blocks git for agents, per-action approvals, and every agent mistake becomes a test.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fernando-delrio",
+    "repoName": "agentic-engineering-guardrails",
+    "repoBranch": "main"
+  },
+  "DattaDhebe/dashdom": {
+    "name": "DattaDhebe/dashdom",
+    "description": "A fast, lightweight browser engine for automation, crawling and AI agents. JavaScript execution, no graphical rendering.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DattaDhebe",
+    "repoName": "dashdom",
+    "repoBranch": "main"
+  },
+  "nikovirtala/skills": {
+    "name": "nikovirtala/skills",
+    "description": "Agent skills for the work around the code: deciding what to build, designing it, planning it, keeping its errors honest, writing about it and writing the skills themselves. A Claude Code plugin marketplace, with Kiro...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nikovirtala",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "theuntale/trunkline-harness-inspector": {
+    "name": "theuntale/trunkline-harness-inspector",
+    "description": "Audit your AI coding agent setup: a Claude Code skill that reviews CLAUDE.md, AGENTS.md, skills, subagents, hooks, permissions, CI and cost, and returns a scored report with evidence and fix cost. Docs only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "trunkline-harness-inspector",
+    "repoBranch": "main"
+  },
+  "theuntale/scriptless-devops-skills": {
+    "name": "theuntale/scriptless-devops-skills",
+    "description": "Agent skills for DevOps, SRE, platform and security work: CI/CD, Kubernetes, Terraform, Docker, Linux triage, incident response, SLOs, hardening. SKILL.md for Claude Code and other agents. Markdown only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "scriptless-devops-skills",
+    "repoBranch": "main"
+  },
+  "theuntale/trunkline-harness": {
+    "name": "theuntale/trunkline-harness",
+    "description": "Trunkline Harness: run a software factory where AI coding agents write the code. An agent harness for Claude Code: quality gate, hooks, task backlog, CI, token budgets, agent skills, metrics. Docs only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "trunkline-harness",
+    "repoBranch": "main"
+  },
+  "domainkits/domainkits-plugins": {
+    "name": "domainkits/domainkits-plugins",
+    "description": "DomainKits connects Claude to live domain data. Built-in workflows help verify domains from multiple angles before making decisions. Supports domain search, analysis, brand conflict detection, valuation, trend discovery,",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "domainkits",
+    "repoName": "domainkits-plugins",
+    "repoBranch": "main"
   }
 }
