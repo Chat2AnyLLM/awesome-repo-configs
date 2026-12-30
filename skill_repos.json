@@ -68530,5 +68530,109 @@
         "name": "augmentor-packs",
         "branch": "main",
         "enabled": true
+    },
+    "abhijeeth12/igotchu": {
+        "owner": "abhijeeth12",
+        "name": "igotchu",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Shuffzord/RoadRaven": {
+        "owner": "Shuffzord",
+        "name": "RoadRaven",
+        "branch": "master",
+        "enabled": true
+    },
+    "hculap/claude-certified-architect-practice-exam": {
+        "owner": "hculap",
+        "name": "claude-certified-architect-practice-exam",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Naor-Yekutiely/naor-kit": {
+        "owner": "Naor-Yekutiely",
+        "name": "naor-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "Akash001uts/claude-mods": {
+        "owner": "Akash001uts",
+        "name": "claude-mods",
+        "branch": "main",
+        "enabled": true
+    },
+    "fernando-delrio/agentic-engineering-guardrails": {
+        "owner": "fernando-delrio",
+        "name": "agentic-engineering-guardrails",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DattaDhebe/dashdom": {
+        "owner": "DattaDhebe",
+        "name": "dashdom",
+        "branch": "main",
+        "enabled": true
+    },
+    "waazy-w/explain-like-im-5": {
+        "owner": "waazy-w",
+        "name": "explain-like-im-5",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Ron-warrior/Context-Protocol": {
+        "owner": "Ron-warrior",
+        "name": "Context-Protocol",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "aichijuzi3209520851-lang/aigc-detox-lcw": {
+        "owner": "aichijuzi3209520851-lang",
+        "name": "aigc-detox-lcw",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "nikovirtala/skills": {
+        "owner": "nikovirtala",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "kentKH245/scraper-forge": {
+        "owner": "kentKH245",
+        "name": "scraper-forge",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "theuntale/trunkline-harness-inspector": {
+        "owner": "theuntale",
+        "name": "trunkline-harness-inspector",
+        "branch": "main",
+        "enabled": true
+    },
+    "theuntale/scriptless-devops-skills": {
+        "owner": "theuntale",
+        "name": "scriptless-devops-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "theuntale/trunkline-harness": {
+        "owner": "theuntale",
+        "name": "trunkline-harness",
+        "branch": "main",
+        "enabled": true
+    },
+    "domainkits/domainkits-plugins": {
+        "owner": "domainkits",
+        "name": "domainkits-plugins",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

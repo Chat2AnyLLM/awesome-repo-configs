@@ -8857,5 +8857,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "abhijeeth12/igotchu": {
+    "owner": "abhijeeth12",
+    "name": "igotchu",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "fernando-delrio/agentic-engineering-guardrails": {
+    "owner": "fernando-delrio",
+    "name": "agentic-engineering-guardrails",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "theuntale/scriptless-devops-skills": {
+    "owner": "theuntale",
+    "name": "scriptless-devops-skills",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

@@ -60797,5 +60797,113 @@
     "repoOwner": "Krosebrook",
     "repoName": "augmentor-packs",
     "repoBranch": "main"
+  },
+  "abhijeeth12/igotchu": {
+    "name": "abhijeeth12/igotchu",
+    "description": "Evidence-gated AI coding skill & CLI for security audits, technical SEO/GEO audits, and production readiness across Claude Code, Cursor, Codex, Antigravity, Copilot, Windsurf & Devin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abhijeeth12",
+    "repoName": "igotchu",
+    "repoBranch": "main"
+  },
+  "Shuffzord/RoadRaven": {
+    "name": "Shuffzord/RoadRaven",
+    "description": "Your plan, watching itself. Local desktop roadmap tree that Claude Code and any MCP host keep up to date live. Plain JSON, no cloud.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Shuffzord",
+    "repoName": "RoadRaven",
+    "repoBranch": "master"
+  },
+  "hculap/claude-certified-architect-practice-exam": {
+    "name": "hculap/claude-certified-architect-practice-exam",
+    "description": "Free unofficial practice exam for the Claude Certified Architect \u2013 Foundations certification with study and exam modes. Includes Cert Coach for Claude Code, Codex and Cursor, plus a remote MCP option for practice in c...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hculap",
+    "repoName": "claude-certified-architect-practice-exam",
+    "repoBranch": "main"
+  },
+  "Naor-Yekutiely/naor-kit": {
+    "name": "Naor-Yekutiely/naor-kit",
+    "description": "Claude Code plugins, skills and mods: system-map (interactive architecture explainers) and subagents-conductor (a live pixel-art stage for your subagents)",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Naor-Yekutiely",
+    "repoName": "naor-kit",
+    "repoBranch": "main"
+  },
+  "Akash001uts/claude-mods": {
+    "name": "Akash001uts/claude-mods",
+    "description": "Claude Code plugins: always-on context bar, auto handoff before compaction, pinned notes, voice profile, session archive and more. /plugin marketplace add Akash001uts/claude-mods",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Akash001uts",
+    "repoName": "claude-mods",
+    "repoBranch": "main"
+  },
+  "fernando-delrio/agentic-engineering-guardrails": {
+    "name": "fernando-delrio/agentic-engineering-guardrails",
+    "description": "Claude Code plugin that keeps humans in charge of AI coding agents: blocks git for agents, per-action approvals, and every agent mistake becomes a test.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "fernando-delrio",
+    "repoName": "agentic-engineering-guardrails",
+    "repoBranch": "main"
+  },
+  "DattaDhebe/dashdom": {
+    "name": "DattaDhebe/dashdom",
+    "description": "A fast, lightweight browser engine for automation, crawling and AI agents. JavaScript execution, no graphical rendering.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DattaDhebe",
+    "repoName": "dashdom",
+    "repoBranch": "main"
+  },
+  "nikovirtala/skills": {
+    "name": "nikovirtala/skills",
+    "description": "Agent skills for the work around the code: deciding what to build, designing it, planning it, keeping its errors honest, writing about it and writing the skills themselves. A Claude Code plugin marketplace, with Kiro...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nikovirtala",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "theuntale/trunkline-harness-inspector": {
+    "name": "theuntale/trunkline-harness-inspector",
+    "description": "Audit your AI coding agent setup: a Claude Code skill that reviews CLAUDE.md, AGENTS.md, skills, subagents, hooks, permissions, CI and cost, and returns a scored report with evidence and fix cost. Docs only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "trunkline-harness-inspector",
+    "repoBranch": "main"
+  },
+  "theuntale/scriptless-devops-skills": {
+    "name": "theuntale/scriptless-devops-skills",
+    "description": "Agent skills for DevOps, SRE, platform and security work: CI/CD, Kubernetes, Terraform, Docker, Linux triage, incident response, SLOs, hardening. SKILL.md for Claude Code and other agents. Markdown only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "scriptless-devops-skills",
+    "repoBranch": "main"
+  },
+  "theuntale/trunkline-harness": {
+    "name": "theuntale/trunkline-harness",
+    "description": "Trunkline Harness: run a software factory where AI coding agents write the code. An agent harness for Claude Code: quality gate, hooks, task backlog, CI, token budgets, agent skills, metrics. Docs only, no scripts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "theuntale",
+    "repoName": "trunkline-harness",
+    "repoBranch": "main"
+  },
+  "domainkits/domainkits-plugins": {
+    "name": "domainkits/domainkits-plugins",
+    "description": "DomainKits connects Claude to live domain data. Built-in workflows help verify domains from multiple angles before making decisions. Supports domain search, analysis, brand conflict detection, valuation, trend discovery,",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "domainkits",
+    "repoName": "domainkits-plugins",
+    "repoBranch": "main"
   }
 }
