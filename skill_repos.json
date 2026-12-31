@@ -68739,5 +68739,99 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "Arch1eSUN/Arcgentic": {
+        "owner": "Arch1eSUN",
+        "name": "Arcgentic",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "farilyaz/ahenobarbus": {
+        "owner": "farilyaz",
+        "name": "ahenobarbus",
+        "branch": "main",
+        "enabled": true
+    },
+    "parkjui92/lecture-slides": {
+        "owner": "parkjui92",
+        "name": "lecture-slides",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mitchell-abbott/maldrek": {
+        "owner": "mitchell-abbott",
+        "name": "maldrek",
+        "branch": "main",
+        "enabled": true
+    },
+    "jawadamjadbajwa/content-creator-skills": {
+        "owner": "jawadamjadbajwa",
+        "name": "content-creator-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "obrenoalvim/findable": {
+        "owner": "obrenoalvim",
+        "name": "findable",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jpablo-gz/builder-skills": {
+        "owner": "jpablo-gz",
+        "name": "builder-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "magestican/claude-code-autosplit": {
+        "owner": "magestican",
+        "name": "claude-code-autosplit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "akastsh/haishoku-sokan": {
+        "owner": "akastsh",
+        "name": "haishoku-sokan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "seunggabi/pro-se": {
+        "owner": "seunggabi",
+        "name": "pro-se",
+        "branch": "main",
+        "enabled": true
+    },
+    "Uniterra-Solutions/uniclaviger": {
+        "owner": "Uniterra-Solutions",
+        "name": "uniclaviger",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "omnisdr/creative-studio": {
+        "owner": "omnisdr",
+        "name": "creative-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rhawk117/rygentic": {
+        "owner": "rhawk117",
+        "name": "rygentic",
+        "branch": "main",
+        "enabled": true
+    },
+    "kchojn/claude-code-plugin": {
+        "owner": "kchojn",
+        "name": "claude-code-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

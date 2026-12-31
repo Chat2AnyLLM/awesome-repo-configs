@@ -8906,5 +8906,26 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Alameh777/backend-agent": {
+    "owner": "Alameh777",
+    "name": "backend-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/qa-agent": {
+    "owner": "Alameh777",
+    "name": "qa-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kchojn/claude-code-plugin": {
+    "owner": "kchojn",
+    "name": "claude-code-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
