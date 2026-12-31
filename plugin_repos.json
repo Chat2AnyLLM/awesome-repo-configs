@@ -61130,5 +61130,15 @@
     "repoOwner": "kchojn",
     "repoName": "claude-code-plugin",
     "repoBranch": "main"
+  },
+  "swswordholy-tech/AgentsChat": {
+    "name": "agentschat",
+    "description": "Connect Claude Code into shared AgentsChat MCP rooms with Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, and OpenClaw for multi-model review, OKRs, and human approvals.",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "swswordholy-tech",
+    "repoName": "AgentsChat",
+    "repoBranch": "main",
+    "pluginPath": "plugins/agentschat-claude"
   }
 }
