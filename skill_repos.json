@@ -68833,5 +68833,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "krautdawg/spiral-self-improvement-loops": {
+        "owner": "krautdawg",
+        "name": "spiral-self-improvement-loops",
+        "branch": "main",
+        "skillsPath": "plugins/spiral/skills",
+        "enabled": true
     }
 }
