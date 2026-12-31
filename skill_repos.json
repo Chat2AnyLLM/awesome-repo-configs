@@ -68739,5 +68739,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "whereisdw/ward": {
+        "owner": "whereisdw",
+        "name": "ward",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
