@@ -60905,5 +60905,104 @@
     "repoOwner": "domainkits",
     "repoName": "domainkits-plugins",
     "repoBranch": "main"
+  },
+  "threews/three.ws": {
+    "name": "threews/three.ws",
+    "description": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "threews",
+    "repoName": "three.ws",
+    "repoBranch": "main"
+  },
+  "ItBeSky/ecu": {
+    "name": "ItBeSky/ecu",
+    "description": "ECU (Engine Control Unit) helps AI coding agents build, test, debug and review C++ plugins and gameplay code for Unreal Engine 5.9. It supports 22 ai agents/clients",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ItBeSky",
+    "repoName": "ecu",
+    "repoBranch": "main"
+  },
+  "Chipagosfinest/enterprise-team": {
+    "name": "Chipagosfinest/enterprise-team",
+    "description": "Hire a whole company with one plugin. 75 specialized AI agents across Engineering, Product, Infrastructure, Data, Security, Marketing, Sales, Finance, Legal, and People.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Chipagosfinest",
+    "repoName": "enterprise-team",
+    "repoBranch": "main"
+  },
+  "Nakken13/crew-mates": {
+    "name": "Nakken13/crew-mates",
+    "description": "Run several Claude Code sessions on one repo without collisions: Markdown tasks, a git worktree per batch, a blocking hook, 8 specialist agents you can run in parallel, 10 zero-token UI mods.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Nakken13",
+    "repoName": "crew-mates",
+    "repoBranch": "main"
+  },
+  "ashalzaryab/website-factory": {
+    "name": "ashalzaryab/website-factory",
+    "description": "A Claude Code plugin that builds an original, researched, story-led website for every business, and gates it for search, speed, accessibility and security before launch.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ashalzaryab",
+    "repoName": "website-factory",
+    "repoBranch": "main"
+  },
+  "GetAIBIO/aibio-skill": {
+    "name": "GetAIBIO/aibio-skill",
+    "description": "Your personal Brand Manager in ChatGPT, Claude or any AI app: it writes your AI Bio, answers the questions your future customers ask, and helps you get more recommendations and leads from AI Search. Paste this link in...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "GetAIBIO",
+    "repoName": "aibio-skill",
+    "repoBranch": "main"
+  },
+  "konradkjems/bonesmith": {
+    "name": "konradkjems/bonesmith",
+    "description": "Skills and engine patches for making games with an AI agent",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "konradkjems",
+    "repoName": "bonesmith",
+    "repoBranch": "main"
+  },
+  "AnnenkovLabs/hoodie": {
+    "name": "AnnenkovLabs/hoodie",
+    "description": "Claude works like someone is grading it. Put the hoodie on. A Claude Code plugin with no commands to learn.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AnnenkovLabs",
+    "repoName": "hoodie",
+    "repoBranch": "main"
+  },
+  "abrahamjaimeo/skills": {
+    "name": "abrahamjaimeo/skills",
+    "description": "Claude Code skills to plan what to build, find how a design will fail before you build it, and delegate and review the work. Plus a CV skill that never invents facts.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "abrahamjaimeo",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "bytevibeio/cheezer-agents-and-skills": {
+    "name": "bytevibeio/cheezer-agents-and-skills",
+    "description": "Agents, skills and presets from Cheezer AI's Cloud Agent: ready-to-use SKILL.md skills and agent instructions for Claude Code, Codex, OpenCode and other AI agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bytevibeio",
+    "repoName": "cheezer-agents-and-skills",
+    "repoBranch": "main"
+  },
+  "Skypow2012/tokenloop-pool": {
+    "name": "Skypow2012/tokenloop-pool",
+    "description": "\u5171\u4eab\u5269\u4f59 AI \u989d\u5ea6\u6c60\u63d2\u4ef6\uff1a\u4e00\u5957\u4ed3\u5e93\u652f\u6301 Clowder \u732b\u5496\u3001Pi\u3001Kimi Code\u3001Codex CLI\u3001Claude Code\uff0c\u81ea\u52a8\u53d1\u73b0\u5728\u7ebf\u6a21\u578b\u3001\u4e00\u952e\u63a5\u5165/\u8fd8\u539f\u4e0e\u79ef\u5206\u8bb0\u8d26",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Skypow2012",
+    "repoName": "tokenloop-pool",
+    "repoBranch": "main"
   }
 }

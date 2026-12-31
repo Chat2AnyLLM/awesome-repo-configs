@@ -8878,5 +8878,33 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "ItBeSky/ecu": {
+    "owner": "ItBeSky",
+    "name": "ecu",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Nakken13/crew-mates": {
+    "owner": "Nakken13",
+    "name": "crew-mates",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "AnnenkovLabs/hoodie": {
+    "owner": "AnnenkovLabs",
+    "name": "hoodie",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "bytevibeio/cheezer-agents-and-skills": {
+    "owner": "bytevibeio",
+    "name": "cheezer-agents-and-skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }
