@@ -50542,7 +50542,7 @@
         "name": "ai-code-review-triage",
         "branch": "main",
         "skillsPath": "skills",
-        "enabled": true
+        "enabled": false
     },
     "Meet-Miyani/compose-skill": {
         "owner": "Meet-Miyani",
