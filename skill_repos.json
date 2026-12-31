@@ -3311,6 +3311,13 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "qkneal/qym-studio-small-business-1099-basics": {
+        "owner": "qkneal",
+        "name": "qym-studio-small-business-1099-basics",
+        "branch": "main",
+        "skillsPath": "small-business-1099-basics",
+        "enabled": true
+    },
     "JuneYaooo/nihaisha-nishi-tcm": {
         "owner": "JuneYaooo",
         "name": "nihaisha-nishi-tcm",
