@@ -61130,5 +61130,113 @@
     "repoOwner": "kchojn",
     "repoName": "claude-code-plugin",
     "repoBranch": "main"
+  },
+  "EL4CTEO/fast-anything": {
+    "name": "EL4CTEO/fast-anything",
+    "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "EL4CTEO",
+    "repoName": "fast-anything",
+    "repoBranch": "main"
+  },
+  "mintdotgg/mint-threejs-skills": {
+    "name": "mintdotgg/mint-threejs-skills",
+    "description": "Three.js skills for Claude Code, Codex and Cursor. The README\u2019s GitHub catalog includes withdrawn models. Use https://mint.gg/free-3d-models/catalog.json or ask \u201cUse Mint MCP to find a free CC0 pine tree and add the G...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mintdotgg",
+    "repoName": "mint-threejs-skills",
+    "repoBranch": "main"
+  },
+  "awesome-video-skills/awesome-video-skills": {
+    "name": "awesome-video-skills/awesome-video-skills",
+    "description": "Video skills for Claude Code, Codex, Cursor and other AI agents. Make and edit videos by asking: launch videos, explainers, shorts, motion graphics, captions, voiceover and music. Free, open source, runs on your compu...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "awesome-video-skills",
+    "repoName": "awesome-video-skills",
+    "repoBranch": "main"
+  },
+  "izlabs/tvckit": {
+    "name": "izlabs/tvckit",
+    "description": "3D product commercials (TVC) and product videos in Blender, made from your photos. An open source agent skill for Claude Code and Codex. No AI video models.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "izlabs",
+    "repoName": "tvckit",
+    "repoBranch": "main"
+  },
+  "samirmaikap/dashmason": {
+    "name": "samirmaikap/dashmason",
+    "description": "Dashboard design skill for Claude Code, Codex and Cursor. Tired of boring AI dashboards? 244 free React designs your AI builds with: charts, tables, menus, forms.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "samirmaikap",
+    "repoName": "dashmason",
+    "repoBranch": "main"
+  },
+  "eduair94/CheckLeakedCC": {
+    "name": "eduair94/CheckLeakedCC",
+    "description": "Official Node.js/TypeScript SDK, CLI, MCP server and Agent Skill for CheckLeaked.cc: data-breach search, password exposure checks and OSINT lookups",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eduair94",
+    "repoName": "CheckLeakedCC",
+    "repoBranch": "main"
+  },
+  "wjj-cyber/prompt-architect": {
+    "name": "wjj-cyber/prompt-architect",
+    "description": "\u63d0\u793a\u8bcd\u67b6\u6784\u5e08\uff1a\u628a\u4e00\u53e5\u6a21\u7cca\u60f3\u6cd5\u5199\u6210\u5bfc\u6f14\u7ea7\u63d0\u793a\u8bcd\u7684\u5f00\u6e90 Agent Skill\u3002\u5341\u5c42\u67b6\u6784 + \u5ba1\u7f8e\u4e0e\u8bbe\u8ba1\u4f53\u7cfb + 144 \u6761\u6210\u54c1\u63d0\u793a\u8bcd + 30 \u5f20\u6a21\u5f0f\u5361 + \u8bcd\u5e93 + \u8d28\u91cf\u95e8\u7981\uff0c\u96f6\u4f9d\u8d56 Python \u5de5\u5177\u94fe\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wjj-cyber",
+    "repoName": "prompt-architect",
+    "repoBranch": "main"
+  },
+  "aahlijia/context-kit": {
+    "name": "aahlijia/context-kit",
+    "description": "Claude Code plugin that gives your repo a memory: a lean CLAUDE.md, notes across sessions, fixes from past mistakes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aahlijia",
+    "repoName": "context-kit",
+    "repoBranch": "main"
+  },
+  "MarcinSufa/exo-compact": {
+    "name": "MarcinSufa/exo-compact",
+    "description": "Deterministic compaction for Claude Code: 0.4 s instead of 62, no model call, your rules kept word for word and the whole session searchable. Keep one session working for days.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MarcinSufa",
+    "repoName": "exo-compact",
+    "repoBranch": "main"
+  },
+  "Leo1968/daVinci-ui": {
+    "name": "Leo1968/daVinci-ui",
+    "description": "Have AI build web pages to the public design guidelines of Apple, Google, Microsoft and IBM, then check and fix them until there are no errors. Or check any page with one command.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Leo1968",
+    "repoName": "daVinci-ui",
+    "repoBranch": "main"
+  },
+  "Didoo-AI/didoo-skill": {
+    "name": "Didoo-AI/didoo-skill",
+    "description": "Remake any viral video. Or create one from scratch. Keep the structure; swap in your product, brand, voice, and story. No shoot, no manual timeline. Paid video models via Didoo MCP, or fully local HTML rendering. Open...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Didoo-AI",
+    "repoName": "didoo-skill",
+    "repoBranch": "main"
+  },
+  "flint-research/skills": {
+    "name": "flint-research/skills",
+    "description": "Offline security review plugins for Codex and Claude Code covering smart contracts, APIs, cloud configuration, privacy, cryptography, architecture, and formal verification.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "flint-research",
+    "repoName": "skills",
+    "repoBranch": "main"
   }
 }
