@@ -1505,6 +1505,15 @@
     "repoName": "keelson",
     "repoBranch": "main"
   },
+  "innovestrum/keelboard": {
+    "name": "keelboard",
+    "description": "A small board on your own computer where your AI agents ask and you decide. The questions of all your Claude Code sessions wait on one local page. Mac and Linux.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "innovestrum",
+    "repoName": "keelboard",
+    "repoBranch": "main"
+  },
   "openapi-skills": {
     "name": "openapi-skills",
     "description": "Official Openapi marketplace plugin: 11 agent skills for the Openapi API platform - company data, official documents, KYC/risk, verification, geo data, messaging, e-signatures, e-invoicing, automotive and utilities.",
