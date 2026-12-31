@@ -61004,5 +61004,14 @@
     "repoOwner": "Skypow2012",
     "repoName": "tokenloop-pool",
     "repoBranch": "main"
+  },
+  "thejobsapi/skills": {
+    "name": "thejobsapi-skills",
+    "description": "Search job postings, compare advertised pay and track openings with 16 Claude skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "thejobsapi",
+    "repoName": "skills",
+    "repoBranch": "main"
   }
 }

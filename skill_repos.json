@@ -68739,5 +68739,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "thejobsapi/skills": {
+        "owner": "thejobsapi",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

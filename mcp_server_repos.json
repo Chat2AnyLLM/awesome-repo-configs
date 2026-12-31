@@ -742,5 +742,12 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "thejobsapi/mcp-server": {
+    "owner": "thejobsapi",
+    "name": "mcp-server",
+    "branch": "main",
+    "enabled": true,
+    "note": "Read-only stdio server for job search, posting details, city suggestions and country statistics. Includes a daily US sample without an API key."
   }
 }
