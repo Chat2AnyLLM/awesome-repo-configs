@@ -8906,5 +8906,40 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "Alameh777/backend-agent": {
+    "owner": "Alameh777",
+    "name": "backend-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Alameh777/qa-agent": {
+    "owner": "Alameh777",
+    "name": "qa-agent",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kchojn/claude-code-plugin": {
+    "owner": "kchojn",
+    "name": "claude-code-plugin",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "aahlijia/context-kit": {
+    "owner": "aahlijia",
+    "name": "context-kit",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Leo1968/daVinci-ui": {
+    "owner": "Leo1968",
+    "name": "daVinci-ui",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

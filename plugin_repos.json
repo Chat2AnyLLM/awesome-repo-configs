@@ -61005,6 +61005,240 @@
     "repoName": "tokenloop-pool",
     "repoBranch": "main"
   },
+  "Arch1eSUN/Arcgentic": {
+    "name": "Arch1eSUN/Arcgentic",
+    "description": "A bridge between Codex and Claude on macOS: one session leads, sends tickets to sessions you can watch in both apps, and merges only what passed your checks.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Arch1eSUN",
+    "repoName": "Arcgentic",
+    "repoBranch": "main"
+  },
+  "farilyaz/ahenobarbus": {
+    "name": "farilyaz/ahenobarbus",
+    "description": "Load balancer for AI agents on Mac and Windows. Heavy builds and tests of Claude Code, Codex and other coding agents take turns, so your computer does not freeze. On Mac it also slows or pauses jobs when it gets hot o...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "farilyaz",
+    "repoName": "ahenobarbus",
+    "repoBranch": "main"
+  },
+  "parkjui92/lecture-slides": {
+    "name": "parkjui92/lecture-slides",
+    "description": "\ube0c\ub77c\uc6b0\uc800\uc5d0 \ub744\uc6b4 \uac15\uc758\uc790\ub8cc\ub97c \ud654\uba74\uc5d0\uc11c \ubc14\ub85c \uace0\uce58\ub294 Claude Code \ud50c\ub7ec\uadf8\uc778 \u2014 \uace0\uce60 \ubb38\uc7a5\uc744 \ub4dc\ub798\uadf8 \uc120\ud0dd\ud574 \uc9c0\uc2dc\ud558\uba74 \uc989\uc2dc \ubc18\uc601\u00b7\uc790\ub3d9 \uac31\uc2e0, \uc0b0\ucd9c\ubb3c HTML\uc740 \ud56d\uc0c1 \ud074\ub9b0 | Live-edit HTML lecture slides in the browser: highlight a sentence, say how to fix it, watch it change",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "parkjui92",
+    "repoName": "lecture-slides",
+    "repoBranch": "main"
+  },
+  "mitchell-abbott/maldrek": {
+    "name": "mitchell-abbott/maldrek",
+    "description": "Engineering guardrails that keep AI coding agents disciplined: specialist skills, an intent-first quality bar, independent code, security & perf reviews, and test parity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mitchell-abbott",
+    "repoName": "maldrek",
+    "repoBranch": "main"
+  },
+  "obrenoalvim/findable": {
+    "name": "obrenoalvim/findable",
+    "description": "Claude Code skill that researches and applies SEO improvements automatically to help projects get found online",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "obrenoalvim",
+    "repoName": "findable",
+    "repoBranch": "master"
+  },
+  "magestican/claude-code-autosplit": {
+    "name": "magestican/claude-code-autosplit",
+    "description": "Claude Code hooks that end a session before its context gets expensive or compacts, and continue the work in a fresh session, one at a time and without sub-agents",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "magestican",
+    "repoName": "claude-code-autosplit",
+    "repoBranch": "main"
+  },
+  "akastsh/haishoku-sokan": {
+    "name": "akastsh/haishoku-sokan",
+    "description": "Sanz\u014d Wada's colour palettes for AI agents: a skill, plugins for each app, and the Haishoku S\u014dkan MCP server",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "akastsh",
+    "repoName": "haishoku-sokan",
+    "repoBranch": "main"
+  },
+  "seunggabi/pro-se": {
+    "name": "seunggabi/pro-se",
+    "description": "\ub098\ud640\ub85c \uace0\uc18c\u00b7\uc18c\uc1a1 \uc548\ub0b4: \uace0\uc18c\uc7a5, \uc18c\uc7a5, \uc9c0\uae09\uba85\ub839, \ub2f5\ubcc0\uc11c, \uba74\ud5c8 \ud589\uc815\uc2ec\ud310, \uac1c\uc778\ud68c\uc0dd\u00b7\ud30c\uc0b0\uae4c\uc9c0 \uc808\ucc28\uc640 \uae30\ud55c, \uc720\ud615\ubcc4 \ud310\ub840 \uc0ac\ub840, \uc11c\uc2dd \uc608\uc2dc, AI \ud504\ub86c\ud504\ud2b8",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "seunggabi",
+    "repoName": "pro-se",
+    "repoBranch": "main"
+  },
+  "Uniterra-Solutions/uniclaviger": {
+    "name": "Uniterra-Solutions/uniclaviger",
+    "description": "Uniclaviger is an agent crypto wallet and protocol interaction toolkit, currently focused on Kamino Lend on Solana: Agent Plugins 1.0.0 skills plus Rust CLI (uniclaviger / uniclaviger-signer) for read-only portfolio q...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Uniterra-Solutions",
+    "repoName": "uniclaviger",
+    "repoBranch": "main"
+  },
+  "omnisdr/creative-studio": {
+    "name": "omnisdr/creative-studio",
+    "description": "Photos, ads, videos and web pages for your business, made by talking to your AI assistant. Shows the price before it spends.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "omnisdr",
+    "repoName": "creative-studio",
+    "repoBranch": "main"
+  },
+  "rhawk117/rygentic": {
+    "name": "rhawk117/rygentic",
+    "description": "A claude code plugin marketplace with all of my daily drivers and plugins.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rhawk117",
+    "repoName": "rygentic",
+    "repoBranch": "main"
+  },
+  "Alameh777/backend-agent": {
+    "name": "Alameh777/backend-agent",
+    "description": "Back-end agent for Claude Code: reads your front end button by button, shows a plan with costs, then builds a scalable, security-focused back end, with optional Docker.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Alameh777",
+    "repoName": "backend-agent",
+    "repoBranch": "main"
+  },
+  "Alameh777/qa-agent": {
+    "name": "Alameh777/qa-agent",
+    "description": "QA agent for Claude Code: tests features, security, responsive design and heavy use, fixes each problem, retests it, and writes a report you can learn from.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Alameh777",
+    "repoName": "qa-agent",
+    "repoBranch": "main"
+  },
+  "kchojn/claude-code-plugin": {
+    "name": "kchojn/claude-code-plugin",
+    "description": "Claude Code plugin: a delegation-first lead, a two-stage PR review, a review watcher, and the sourced rules behind them.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kchojn",
+    "repoName": "claude-code-plugin",
+    "repoBranch": "main"
+  },
+  "EL4CTEO/fast-anything": {
+    "name": "EL4CTEO/fast-anything",
+    "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "EL4CTEO",
+    "repoName": "fast-anything",
+    "repoBranch": "main"
+  },
+  "mintdotgg/mint-threejs-skills": {
+    "name": "mintdotgg/mint-threejs-skills",
+    "description": "Three.js skills for Claude Code, Codex and Cursor. The README\u2019s GitHub catalog includes withdrawn models. Use https://mint.gg/free-3d-models/catalog.json or ask \u201cUse Mint MCP to find a free CC0 pine tree and add the G...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mintdotgg",
+    "repoName": "mint-threejs-skills",
+    "repoBranch": "main"
+  },
+  "awesome-video-skills/awesome-video-skills": {
+    "name": "awesome-video-skills/awesome-video-skills",
+    "description": "Video skills for Claude Code, Codex, Cursor and other AI agents. Make and edit videos by asking: launch videos, explainers, shorts, motion graphics, captions, voiceover and music. Free, open source, runs on your compu...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "awesome-video-skills",
+    "repoName": "awesome-video-skills",
+    "repoBranch": "main"
+  },
+  "izlabs/tvckit": {
+    "name": "izlabs/tvckit",
+    "description": "3D product commercials (TVC) and product videos in Blender, made from your photos. An open source agent skill for Claude Code and Codex. No AI video models.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "izlabs",
+    "repoName": "tvckit",
+    "repoBranch": "main"
+  },
+  "samirmaikap/dashmason": {
+    "name": "samirmaikap/dashmason",
+    "description": "Dashboard design skill for Claude Code, Codex and Cursor. Tired of boring AI dashboards? 244 free React designs your AI builds with: charts, tables, menus, forms.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "samirmaikap",
+    "repoName": "dashmason",
+    "repoBranch": "main"
+  },
+  "eduair94/CheckLeakedCC": {
+    "name": "eduair94/CheckLeakedCC",
+    "description": "Official Node.js/TypeScript SDK, CLI, MCP server and Agent Skill for CheckLeaked.cc: data-breach search, password exposure checks and OSINT lookups",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "eduair94",
+    "repoName": "CheckLeakedCC",
+    "repoBranch": "main"
+  },
+  "wjj-cyber/prompt-architect": {
+    "name": "wjj-cyber/prompt-architect",
+    "description": "\u63d0\u793a\u8bcd\u67b6\u6784\u5e08\uff1a\u628a\u4e00\u53e5\u6a21\u7cca\u60f3\u6cd5\u5199\u6210\u5bfc\u6f14\u7ea7\u63d0\u793a\u8bcd\u7684\u5f00\u6e90 Agent Skill\u3002\u5341\u5c42\u67b6\u6784 + \u5ba1\u7f8e\u4e0e\u8bbe\u8ba1\u4f53\u7cfb + 144 \u6761\u6210\u54c1\u63d0\u793a\u8bcd + 30 \u5f20\u6a21\u5f0f\u5361 + \u8bcd\u5e93 + \u8d28\u91cf\u95e8\u7981\uff0c\u96f6\u4f9d\u8d56 Python \u5de5\u5177\u94fe\u3002",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "wjj-cyber",
+    "repoName": "prompt-architect",
+    "repoBranch": "main"
+  },
+  "aahlijia/context-kit": {
+    "name": "aahlijia/context-kit",
+    "description": "Claude Code plugin that gives your repo a memory: a lean CLAUDE.md, notes across sessions, fixes from past mistakes.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "aahlijia",
+    "repoName": "context-kit",
+    "repoBranch": "main"
+  },
+  "MarcinSufa/exo-compact": {
+    "name": "MarcinSufa/exo-compact",
+    "description": "Deterministic compaction for Claude Code: 0.4 s instead of 62, no model call, your rules kept word for word and the whole session searchable. Keep one session working for days.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MarcinSufa",
+    "repoName": "exo-compact",
+    "repoBranch": "main"
+  },
+  "Leo1968/daVinci-ui": {
+    "name": "Leo1968/daVinci-ui",
+    "description": "Have AI build web pages to the public design guidelines of Apple, Google, Microsoft and IBM, then check and fix them until there are no errors. Or check any page with one command.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Leo1968",
+    "repoName": "daVinci-ui",
+    "repoBranch": "main"
+  },
+  "Didoo-AI/didoo-skill": {
+    "name": "Didoo-AI/didoo-skill",
+    "description": "Remake any viral video. Or create one from scratch. Keep the structure; swap in your product, brand, voice, and story. No shoot, no manual timeline. Paid video models via Didoo MCP, or fully local HTML rendering. Open...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Didoo-AI",
+    "repoName": "didoo-skill",
+    "repoBranch": "main"
+  },
+  "flint-research/skills": {
+    "name": "flint-research/skills",
+    "description": "Offline security review plugins for Codex and Claude Code covering smart contracts, APIs, cloud configuration, privacy, cryptography, architecture, and formal verification.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "flint-research",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
   "thejobsapi/skills": {
     "name": "thejobsapi-skills",
     "description": "Search job postings, compare advertised pay and track openings with 16 Claude skills.",

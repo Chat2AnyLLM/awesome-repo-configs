@@ -68740,6 +68740,209 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "Arch1eSUN/Arcgentic": {
+        "owner": "Arch1eSUN",
+        "name": "Arcgentic",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "farilyaz/ahenobarbus": {
+        "owner": "farilyaz",
+        "name": "ahenobarbus",
+        "branch": "main",
+        "enabled": true
+    },
+    "parkjui92/lecture-slides": {
+        "owner": "parkjui92",
+        "name": "lecture-slides",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mitchell-abbott/maldrek": {
+        "owner": "mitchell-abbott",
+        "name": "maldrek",
+        "branch": "main",
+        "enabled": true
+    },
+    "jawadamjadbajwa/content-creator-skills": {
+        "owner": "jawadamjadbajwa",
+        "name": "content-creator-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "obrenoalvim/findable": {
+        "owner": "obrenoalvim",
+        "name": "findable",
+        "branch": "master",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "jpablo-gz/builder-skills": {
+        "owner": "jpablo-gz",
+        "name": "builder-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "magestican/claude-code-autosplit": {
+        "owner": "magestican",
+        "name": "claude-code-autosplit",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "akastsh/haishoku-sokan": {
+        "owner": "akastsh",
+        "name": "haishoku-sokan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "seunggabi/pro-se": {
+        "owner": "seunggabi",
+        "name": "pro-se",
+        "branch": "main",
+        "enabled": true
+    },
+    "Uniterra-Solutions/uniclaviger": {
+        "owner": "Uniterra-Solutions",
+        "name": "uniclaviger",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "omnisdr/creative-studio": {
+        "owner": "omnisdr",
+        "name": "creative-studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rhawk117/rygentic": {
+        "owner": "rhawk117",
+        "name": "rygentic",
+        "branch": "main",
+        "enabled": true
+    },
+    "kchojn/claude-code-plugin": {
+        "owner": "kchojn",
+        "name": "claude-code-plugin",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "EL4CTEO/fast-anything": {
+        "owner": "EL4CTEO",
+        "name": "fast-anything",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Bhanunamikaze/Agentic-SEO-Skill": {
+        "owner": "Bhanunamikaze",
+        "name": "Agentic-SEO-Skill",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "mintdotgg/mint-threejs-skills": {
+        "owner": "mintdotgg",
+        "name": "mint-threejs-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "awesome-video-skills/awesome-video-skills": {
+        "owner": "awesome-video-skills",
+        "name": "awesome-video-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Sebastian-2137/moi-przodkowie": {
+        "owner": "Sebastian-2137",
+        "name": "moi-przodkowie",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
+    },
+    "izlabs/tvckit": {
+        "owner": "izlabs",
+        "name": "tvckit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "zz5475/aoying-capital-skill": {
+        "owner": "zz5475",
+        "name": "aoying-capital-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "samirmaikap/dashmason": {
+        "owner": "samirmaikap",
+        "name": "dashmason",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "eduair94/CheckLeakedCC": {
+        "owner": "eduair94",
+        "name": "CheckLeakedCC",
+        "branch": "main",
+        "enabled": true
+    },
+    "MaverickChou/academic-de-aigc": {
+        "owner": "MaverickChou",
+        "name": "academic-de-aigc",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "wjj-cyber/prompt-architect": {
+        "owner": "wjj-cyber",
+        "name": "prompt-architect",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "aahlijia/context-kit": {
+        "owner": "aahlijia",
+        "name": "context-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Leo1968/daVinci-ui": {
+        "owner": "Leo1968",
+        "name": "daVinci-ui",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "KazKozDev/prompta": {
+        "owner": "KazKozDev",
+        "name": "prompta",
+        "branch": "main",
+        "enabled": true
+    },
+    "Didoo-AI/didoo-skill": {
+        "owner": "Didoo-AI",
+        "name": "didoo-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "flint-research/skills": {
+        "owner": "flint-research",
+        "name": "skills",
+        "branch": "main",
+        "enabled": true
+    },
     "thejobsapi/skills": {
         "owner": "thejobsapi",
         "name": "skills",
