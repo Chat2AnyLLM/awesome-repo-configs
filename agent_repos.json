@@ -8969,5 +8969,19 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "krishgx/firstwright": {
+    "owner": "krishgx",
+    "name": "firstwright",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "Raele24/ai-engineering-framework": {
+    "owner": "Raele24",
+    "name": "ai-engineering-framework",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

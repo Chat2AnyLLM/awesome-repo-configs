@@ -61463,5 +61463,95 @@
     "repoOwner": "niiashikwei",
     "repoName": "wit",
     "repoBranch": "main"
+  },
+  "anhnx000/viet-nhu-nguoi-vietnamese-humanizer": {
+    "name": "anhnx000/viet-nhu-nguoi-vietnamese-humanizer",
+    "description": "Vietnamese humanizer skill for Claude Code, Codex and Cursor. Rewrites AI-sounding Vietnamese so it reads like a person wrote it, keeping names, numbers, dates and negations. Ships the Vietnamese Humanizer Benchmark (...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "anhnx000",
+    "repoName": "viet-nhu-nguoi-vietnamese-humanizer",
+    "repoBranch": "main"
+  },
+  "siva01c/claude-plugins": {
+    "name": "siva01c/claude-plugins",
+    "description": "Claude Code plugin marketplace: Drupal development, DDEV, Docker, CI/CD, git workflows, and OWASP ASVS security",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "siva01c",
+    "repoName": "claude-plugins",
+    "repoBranch": "main"
+  },
+  "qualixar/modstage": {
+    "name": "qualixar/modstage",
+    "description": "Multi-agent mission control for Google Antigravity, Claude Code & terminal: run 10 coding CLIs side by side with live zero-token telemetry, mid-turn steering, file leases & fail-closed approvals. MIT.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "qualixar",
+    "repoName": "modstage",
+    "repoBranch": "main"
+  },
+  "gcuder/poise": {
+    "name": "gcuder/poise",
+    "description": "Agent harness generator for Claude Code, Codex, OpenCode and Pi: AGENTS.md, architecture boundary checks, a plan gate and hooks that keep AI coding agents on your project's rules.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gcuder",
+    "repoName": "poise",
+    "repoBranch": "main"
+  },
+  "gehrm-ca/job-search-autopilot": {
+    "name": "gehrm-ca/job-search-autopilot",
+    "description": "Find a job through people you know. Maps who can refer you at each company, drafts networking and referral notes, tailors your resume and cover letter to each job posting, tracks applications, and helps with interview...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "gehrm-ca",
+    "repoName": "job-search-autopilot",
+    "repoBranch": "main"
+  },
+  "monkilabs/sosie": {
+    "name": "monkilabs/sosie",
+    "description": "Your AI agent sees a double of your data, never the real thing.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "monkilabs",
+    "repoName": "sosie",
+    "repoBranch": "main"
+  },
+  "samiarif02/framotion": {
+    "name": "samiarif02/framotion",
+    "description": "Your AI agent makes the video: it edits a talking head video into a finished reel, or makes a film with 3D and sound. Framotion renders it, checks it, and nothing goes out until you say yes. Free skill for Claude Code...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "samiarif02",
+    "repoName": "framotion",
+    "repoBranch": "main"
+  },
+  "krishgx/firstwright": {
+    "name": "krishgx/firstwright",
+    "description": "Turn your AI coding agent into a software team: an orchestrator, five guarded roles and a plan, build and review workflow for Claude Code, OpenAI Codex and Google Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "krishgx",
+    "repoName": "firstwright",
+    "repoBranch": "main"
+  },
+  "mohamedzhioua/delegate-and-verify": {
+    "name": "mohamedzhioua/delegate-and-verify",
+    "description": "Give one coding task to Codex, Claude Code or another coding agent. See what really changed, run your own checks, get one verdict. Agent skill and CLI.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mohamedzhioua",
+    "repoName": "delegate-and-verify",
+    "repoBranch": "main"
+  },
+  "RicardoeeE/voice-study-desk": {
+    "name": "RicardoeeE/voice-study-desk",
+    "description": "A whiteboard for Claude Code: it explains your doubt step by step next to your own notes, then asks you.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "RicardoeeE",
+    "repoName": "voice-study-desk",
+    "repoBranch": "main"
   }
 }

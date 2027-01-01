@@ -69161,5 +69161,124 @@
         "name": "wit",
         "branch": "main",
         "enabled": true
+    },
+    "anhnx000/viet-nhu-nguoi-vietnamese-humanizer": {
+        "owner": "anhnx000",
+        "name": "viet-nhu-nguoi-vietnamese-humanizer",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "19prince/claude-odoo-builder": {
+        "owner": "19prince",
+        "name": "claude-odoo-builder",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "siva01c/claude-plugins": {
+        "owner": "siva01c",
+        "name": "claude-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "qualixar/modstage": {
+        "owner": "qualixar",
+        "name": "modstage",
+        "branch": "main",
+        "enabled": true
+    },
+    "gcuder/poise": {
+        "owner": "gcuder",
+        "name": "poise",
+        "branch": "main",
+        "enabled": true
+    },
+    "1837620622/vensim-system-dynamics-skill": {
+        "owner": "1837620622",
+        "name": "vensim-system-dynamics-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "gehrm-ca/job-search-autopilot": {
+        "owner": "gehrm-ca",
+        "name": "job-search-autopilot",
+        "branch": "main",
+        "enabled": true
+    },
+    "monkilabs/sosie": {
+        "owner": "monkilabs",
+        "name": "sosie",
+        "branch": "main",
+        "enabled": true
+    },
+    "samiarif02/framotion": {
+        "owner": "samiarif02",
+        "name": "framotion",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "krishgx/firstwright": {
+        "owner": "krishgx",
+        "name": "firstwright",
+        "branch": "main",
+        "enabled": true
+    },
+    "magery-ai/agent-pocket-money": {
+        "owner": "magery-ai",
+        "name": "agent-pocket-money",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mohamedzhioua/delegate-and-verify": {
+        "owner": "mohamedzhioua",
+        "name": "delegate-and-verify",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "danimagan/bajar-subtitulos-esp": {
+        "owner": "danimagan",
+        "name": "bajar-subtitulos-esp",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "Raele24/ai-engineering-framework": {
+        "owner": "Raele24",
+        "name": "ai-engineering-framework",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "RicardoeeE/voice-study-desk": {
+        "owner": "RicardoeeE",
+        "name": "voice-study-desk",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "marcusD12/M-Game-Studio": {
+        "owner": "marcusD12",
+        "name": "M-Game-Studio",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "chetan-varma-1/antigravity-cli-skills": {
+        "owner": "chetan-varma-1",
+        "name": "antigravity-cli-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "jessetsai1024/contract-comments": {
+        "owner": "jessetsai1024",
+        "name": "contract-comments",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
     }
 }
