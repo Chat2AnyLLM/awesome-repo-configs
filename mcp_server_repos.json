@@ -366,6 +366,13 @@
     "serverName": "io.github.Noveum/api-market-gateway",
     "note": "Client configuration and documentation for the proprietary API.market hosted MCP gateway, not its server implementation. Streamable HTTP endpoint: https://api.market/api/mcp/gateway. Requires an account and OAuth (recommended) or an API key. API calls and subscription changes may incur charges; pricing and limits vary by API. Setup: https://api.market/mcp."
   },
+  "thejobsapi/mcp-server": {
+    "owner": "thejobsapi",
+    "name": "mcp-server",
+    "branch": "main",
+    "enabled": true,
+    "note": "Read-only stdio server for job search, posting details, city suggestions and country statistics. Includes a daily US sample without an API key."
+  },
   "tonydzi/sqlite-graph-memory": {
     "owner": "tonydzi",
     "name": "sqlite-graph-memory",

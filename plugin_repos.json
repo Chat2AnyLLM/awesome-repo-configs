@@ -30728,6 +30728,15 @@
     "repoName": "fabius",
     "repoBranch": "main"
   },
+  "thejobsapi/skills": {
+    "name": "thejobsapi-skills",
+    "description": "Search job postings, compare advertised pay and track openings with 16 Claude skills.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "thejobsapi",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
   "hokupod/utsuri": {
     "name": "hokupod/utsuri",
     "description": "Utsuri transforms code changes into evidence-based, human-readable visual reviews. It connects Git hunks, intent, real-browser rendering, structural evidence, coverage, and human review state in one local report.",

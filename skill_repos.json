@@ -34624,6 +34624,13 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "thejobsapi/skills": {
+        "owner": "thejobsapi",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "ViGi-P/skillshilp": {
         "owner": "ViGi-P",
         "name": "skillshilp",
