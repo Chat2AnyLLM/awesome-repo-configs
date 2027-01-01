@@ -1,4 +1,18 @@
 {
+    "mintdotgg/mint-threejs-skills": {
+        "owner": "mintdotgg",
+        "name": "mint-threejs-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mintdotgg/mint-agent-skills": {
+        "owner": "mintdotgg",
+        "name": "mint-agent-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
