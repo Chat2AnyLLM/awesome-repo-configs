@@ -69280,5 +69280,12 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "fieldgridapi/fieldgrid-mcp": {
+        "owner": "fieldgridapi",
+        "name": "fieldgrid-mcp",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

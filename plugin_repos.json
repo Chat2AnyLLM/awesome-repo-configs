@@ -61553,5 +61553,14 @@
     "repoOwner": "RicardoeeE",
     "repoName": "voice-study-desk",
     "repoBranch": "main"
+  },
+  "fieldgridapi/fieldgrid-mcp": {
+    "name": "fieldgridapi/fieldgrid-mcp",
+    "description": "Key-free 20-tool remote web data MCP server & 3 Agent Skills (Google Ads Transparency, App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky).",
+    "enabled": true,
+    "type": "plugin",
+    "repoOwner": "fieldgridapi",
+    "repoName": "fieldgrid-mcp",
+    "repoBranch": "main"
   }
 }
