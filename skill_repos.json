@@ -67804,6 +67804,13 @@
         "skillsPath": "./",
         "enabled": true
     },
+    "motsell/compose-check": {
+        "owner": "motsell",
+        "name": "compose-check",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "57blocks/ai-security-audit": {
         "owner": "57blocks",
         "name": "ai-security-audit",
