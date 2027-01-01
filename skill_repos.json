@@ -69161,5 +69161,12 @@
         "name": "wit",
         "branch": "main",
         "enabled": true
+    },
+    "PerrinYong/awesome-cli-for-agents": {
+        "owner": "PerrinYong",
+        "name": "awesome-cli-for-agents",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }

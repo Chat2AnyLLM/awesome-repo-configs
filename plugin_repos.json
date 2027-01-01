@@ -61463,5 +61463,14 @@
     "repoOwner": "niiashikwei",
     "repoName": "wit",
     "repoBranch": "main"
+  },
+  "PerrinYong/awesome-cli-for-agents": {
+    "name": "PerrinYong/awesome-cli-for-agents",
+    "description": "Offline CLI routing skill and catalog of 112 non-interactive CLI tools (--json, headless, --dry-run) and 4 workflow guides for coding agents, with 59 local hands-on trials.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "PerrinYong",
+    "repoName": "awesome-cli-for-agents",
+    "repoBranch": "main"
   }
 }
