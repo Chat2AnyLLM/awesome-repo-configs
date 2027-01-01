@@ -61346,5 +61346,122 @@
     "repoOwner": "mnueman",
     "repoName": "claude-creative-skills",
     "repoBranch": "main"
+  },
+  "workersio/skills": {
+    "name": "workersio/skills",
+    "description": "Agent skills to find and fix software bugs",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "workersio",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "flagos-ai/skills": {
+    "name": "flagos-ai/skills",
+    "description": "FlagOS skills for model deployment, HW adaptation, train&infer, eval, kernel dev and perf tuning",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "flagos-ai",
+    "repoName": "skills",
+    "repoBranch": "main"
+  },
+  "Mayanknishad9/agentleak": {
+    "name": "Mayanknishad9/agentleak",
+    "description": "Find the API keys your AI coding agent saved to disk, and wipe them. Scans Claude Code, Codex, Copilot CLI, Gemini CLI and more. Go CLI, dashboard and Claude Code plugin.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Mayanknishad9",
+    "repoName": "agentleak",
+    "repoBranch": "master"
+  },
+  "ParalonCloud/paralon-skills": {
+    "name": "ParalonCloud/paralon-skills",
+    "description": "Claude Code plugin with skills and MCP server for ParalonCloud: render Blender scenes, rent cloud GPUs, call open LLMs, manage GPU nodes",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "ParalonCloud",
+    "repoName": "paralon-skills",
+    "repoBranch": "main"
+  },
+  "Sagargupta16/tidemark": {
+    "name": "Sagargupta16/tidemark",
+    "description": "Claude Code plugin that shows how far each ask is: steps done of steps planned, time spent, and the time left as an honest range",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Sagargupta16",
+    "repoName": "tidemark",
+    "repoBranch": "main"
+  },
+  "bhargow-x9/production-audit": {
+    "name": "bhargow-x9/production-audit",
+    "description": "Claude Code skill: 103-check production readiness audit. Security, database, performance, payments, privacy, AI. A check passes only when tested.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bhargow-x9",
+    "repoName": "production-audit",
+    "repoBranch": "main"
+  },
+  "rnrepo/agent-orbs": {
+    "name": "rnrepo/agent-orbs",
+    "description": "A Claude Code mod that shows what every agent is doing, right above the message box: who is working, who needs you, and who is done.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rnrepo",
+    "repoName": "agent-orbs",
+    "repoBranch": "main"
+  },
+  "hyunjae-labs/oh-my-mem": {
+    "name": "hyunjae-labs/oh-my-mem",
+    "description": "Helps Claude Code stop repeating the same mistake: writes down what a session learned and brings it back when that work comes up again. Notes stay on your computer.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "hyunjae-labs",
+    "repoName": "oh-my-mem",
+    "repoBranch": "main"
+  },
+  "bhaweshtibrewal/ai-agents": {
+    "name": "bhaweshtibrewal/ai-agents",
+    "description": "START HERE: 116 free AI agents, one for each job in a small company. Open one in Claude or ChatGPT with a click, nothing to install. Open-source skills, also for Gemini, Codex, Cursor and GitHub Copilot.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "bhaweshtibrewal",
+    "repoName": "ai-agents",
+    "repoBranch": "main"
+  },
+  "UtkukaanSCK/ropeteam": {
+    "name": "UtkukaanSCK/ropeteam",
+    "description": "Claude Code plugins: 14 subagents and 8 skills for planning, code review, debugging and releases, plus hooks that block lost git work, leaked secrets and dangerous commands.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "UtkukaanSCK",
+    "repoName": "ropeteam",
+    "repoBranch": "main"
+  },
+  "Rasmus257/control-tower": {
+    "name": "Rasmus257/control-tower",
+    "description": "Run all your Claude Code and Codex sessions from one chat. A Claude Code plugin that hands jobs to parallel Claude and GPT agents in git worktrees, picks the right model for each, and shows in VS Code what needs you.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Rasmus257",
+    "repoName": "control-tower",
+    "repoBranch": "main"
+  },
+  "qiqll/claude-task": {
+    "name": "qiqll/claude-task",
+    "description": "Turn Claude Code into a delivery team: backlog in, reviewed & test-verified commits out.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "qiqll",
+    "repoName": "claude-task",
+    "repoBranch": "main"
+  },
+  "niiashikwei/wit": {
+    "name": "niiashikwei/wit",
+    "description": "Self-tuning token optimization plugin for Claude Code: private local metrics, adaptive guards, cheap subagents, and reports of tokens saved.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "niiashikwei",
+    "repoName": "wit",
+    "repoBranch": "main"
   }
 }

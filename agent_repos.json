@@ -8955,5 +8955,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "flagos-ai/skills": {
+    "owner": "flagos-ai",
+    "name": "skills",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "niiashikwei/wit": {
+    "owner": "niiashikwei",
+    "name": "wit",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }
