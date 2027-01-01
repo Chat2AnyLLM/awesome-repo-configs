@@ -69056,5 +69056,12 @@
         "branch": "main",
         "skillsPath": "skills",
         "enabled": true
+    },
+    "flagos-ai/skills": {
+        "owner": "flagos-ai",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
