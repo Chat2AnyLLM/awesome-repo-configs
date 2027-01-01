@@ -68943,6 +68943,120 @@
         "branch": "main",
         "enabled": true
     },
+    "cuellarfr/design-skills": {
+        "owner": "cuellarfr",
+        "name": "design-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "rattlery/rtly": {
+        "owner": "rattlery",
+        "name": "rtly",
+        "branch": "main",
+        "enabled": true
+    },
+    "zircote/human-voice": {
+        "owner": "zircote",
+        "name": "human-voice",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "kscarfi/ux-grandmaster": {
+        "owner": "kscarfi",
+        "name": "ux-grandmaster",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "lumpen-mya/claude-handoff": {
+        "owner": "lumpen-mya",
+        "name": "claude-handoff",
+        "branch": "main",
+        "enabled": true
+    },
+    "Hijazi313/hijazi-engineering": {
+        "owner": "Hijazi313",
+        "name": "hijazi-engineering",
+        "branch": "main",
+        "enabled": true
+    },
+    "lemmi-ukraine/lemmi-ai-kit": {
+        "owner": "lemmi-ukraine",
+        "name": "lemmi-ai-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "lanz/exploit-dispatch": {
+        "owner": "lanz",
+        "name": "exploit-dispatch",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "LXTimer/adaptive-tutor": {
+        "owner": "LXTimer",
+        "name": "adaptive-tutor",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "spider-rs/spider-reach": {
+        "owner": "spider-rs",
+        "name": "spider-reach",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "revenantworks/agent-skills": {
+        "owner": "revenantworks",
+        "name": "agent-skills",
+        "branch": "main",
+        "enabled": true
+    },
+    "educacional-lendario/plugin-lendario-os": {
+        "owner": "educacional-lendario",
+        "name": "plugin-lendario-os",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "tonyprots/cinematic-deck-skill": {
+        "owner": "tonyprots",
+        "name": "cinematic-deck-skill",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "DeadInternetStudios/unfuck": {
+        "owner": "DeadInternetStudios",
+        "name": "unfuck",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "igorbeethetech/skills": {
+        "owner": "igorbeethetech",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "GoCaego/learn3d": {
+        "owner": "GoCaego",
+        "name": "learn3d",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mnueman/claude-creative-skills": {
+        "owner": "mnueman",
+        "name": "claude-creative-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "thejobsapi/skills": {
         "owner": "thejobsapi",
         "name": "skills",

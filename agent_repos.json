@@ -8941,5 +8941,19 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "zircote/human-voice": {
+    "owner": "zircote",
+    "name": "human-voice",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "kscarfi/ux-grandmaster": {
+    "owner": "kscarfi",
+    "name": "ux-grandmaster",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

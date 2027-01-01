@@ -61239,6 +61239,114 @@
     "repoName": "skills",
     "repoBranch": "main"
   },
+  "cuellarfr/design-skills": {
+    "name": "cuellarfr/design-skills",
+    "description": "Seven design skills for AI agents: decide what to build, understand people, and check if it works",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "cuellarfr",
+    "repoName": "design-skills",
+    "repoBranch": "main"
+  },
+  "rattlery/rtly": {
+    "name": "rattlery/rtly",
+    "description": "Package manager and package registry for Rattle, Anthropic's programming language. Find, add, update and publish Rattle packages, like pip, uv or cargo, with a lockfile, offline cache and Bazel support. Every download...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "rattlery",
+    "repoName": "rtly",
+    "repoBranch": "main"
+  },
+  "kscarfi/ux-grandmaster": {
+    "name": "kscarfi/ux-grandmaster",
+    "description": "A design methodology plugin for AI agents: frame, research, design, critique, verify.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "kscarfi",
+    "repoName": "ux-grandmaster",
+    "repoBranch": "main"
+  },
+  "lumpen-mya/claude-handoff": {
+    "name": "lumpen-mya/claude-handoff",
+    "description": "Up to 51% fewer tokens for your coding agent (measured in Claude Code), with about as many tasks solved. Free plugin for Claude Code, Codex, Cursor, Grok Build and Antigravity: unused tools left out, long output folde...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lumpen-mya",
+    "repoName": "claude-handoff",
+    "repoBranch": "main"
+  },
+  "Hijazi313/hijazi-engineering": {
+    "name": "Hijazi313/hijazi-engineering",
+    "description": "A marketplace of reusable engineering skills for AI coding agents. Plan features, refine requirements, and turn product decisions into actionable engineering tasks. Supports Codex, Claude Code, and Cursor.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Hijazi313",
+    "repoName": "hijazi-engineering",
+    "repoBranch": "main"
+  },
+  "lemmi-ukraine/lemmi-ai-kit": {
+    "name": "lemmi-ukraine/lemmi-ai-kit",
+    "description": "Agent skills for Claude Code and Codex: spec-driven development, AI code review, QA review of requirements, test cases and releases, multi-agent orchestration, deep research, local usage and token analytics, and a lea...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "lemmi-ukraine",
+    "repoName": "lemmi-ai-kit",
+    "repoBranch": "main"
+  },
+  "spider-rs/spider-reach": {
+    "name": "spider-rs/spider-reach",
+    "description": "Give your coding agent the web: search, YouTube, Reddit, X, GitHub, LinkedIn, Hacker News and any page you can link to.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "spider-rs",
+    "repoName": "spider-reach",
+    "repoBranch": "main"
+  },
+  "revenantworks/agent-skills": {
+    "name": "revenantworks/agent-skills",
+    "description": "21 Agent Skills in five packs: working with AI tools, writing, game development, local programs and security. Each does one job, shows its evidence and works alone. For Claude Code, Codex, Antigravity, Grok Build and...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "revenantworks",
+    "repoName": "agent-skills",
+    "repoBranch": "main"
+  },
+  "educacional-lendario/plugin-lendario-os": {
+    "name": "educacional-lendario/plugin-lendario-os",
+    "description": "Lend\u00e1rioOS (MHTE) plugin distribution for Claude Code, Codex, and Antigravity.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "educacional-lendario",
+    "repoName": "plugin-lendario-os",
+    "repoBranch": "main"
+  },
+  "tonyprots/cinematic-deck-skill": {
+    "name": "tonyprots/cinematic-deck-skill",
+    "description": "Agent skill for Claude Code and Codex: cinematic three.js presentations with procedural 3D worlds, long camera moves and staged reveals in one offline HTML file.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "tonyprots",
+    "repoName": "cinematic-deck-skill",
+    "repoBranch": "main"
+  },
+  "DeadInternetStudios/unfuck": {
+    "name": "DeadInternetStudios/unfuck",
+    "description": "How fucked am I? Get a tech debt score and a roast, then unfuck it. A vibe code cleanup specialist: the AI slop cleaner skill for Claude Code, Codex and Cursor. Clean up vibe coding, remove dead code, refactor my code...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "DeadInternetStudios",
+    "repoName": "unfuck",
+    "repoBranch": "main"
+  },
+  "mnueman/claude-creative-skills": {
+    "name": "mnueman/claude-creative-skills",
+    "description": "Claude skills for creative work: motion graphics and video, poster and flyer design, Google Fonts pairings, accessible color palettes, 3D websites and Bambu Lab 3D print files. Works in Claude Code, claude.ai, Codex a...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mnueman",
+    "repoName": "claude-creative-skills",
+    "repoBranch": "main"
+  },
   "thejobsapi/skills": {
     "name": "thejobsapi-skills",
     "description": "Search job postings, compare advertised pay and track openings with 16 Claude skills.",
