@@ -1,4 +1,13 @@
 {
+  "phnx-labs/browser-cli": {
+    "name": "browser-cli",
+    "description": "Lets Claude Code drive the browsers you are already signed into (Chrome, Arc, Brave, Edge or Firefox): open sites, click, type, read pages and take screenshots, each agent in its own tabs. Apache-2.0.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "phnx-labs",
+    "repoName": "browser-cli",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
