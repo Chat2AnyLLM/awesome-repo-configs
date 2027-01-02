@@ -1,4 +1,12 @@
 {
+  "scrapingrabbit/scrapingrabbit-mcp": {
+    "owner": "scrapingrabbit",
+    "name": "scrapingrabbit-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.scrapingrabbit/scrapingrabbit-mcp",
+    "note": "Local stdio MCP server (npm scrapingrabbit-mcp, 153 read-only tools) for public web data as JSON: YouTube transcripts and comments, Google search, Maps, News, Trends and Scholar, TikTok, Instagram and X profiles, Amazon and Walmart products, and domain and SEO checks. Needs a ScrapingRabbit API key. MIT."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",
