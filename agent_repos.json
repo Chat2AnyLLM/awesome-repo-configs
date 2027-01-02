@@ -8983,5 +8983,12 @@
     "branch": "main",
     "agentsPath": "agents",
     "enabled": true
+  },
+  "DocGerd/mailferret": {
+    "owner": "DocGerd",
+    "name": "mailferret",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
   }
 }

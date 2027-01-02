@@ -69280,5 +69280,121 @@
         "branch": "main",
         "skillsPath": "./",
         "enabled": true
+    },
+    "apenugon/maraca": {
+        "owner": "apenugon",
+        "name": "maraca",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Zephyrex21/claude-skills-vetted": {
+        "owner": "Zephyrex21",
+        "name": "claude-skills-vetted",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Akshay-N-Shaju/claude-ebpf-expert": {
+        "owner": "Akshay-N-Shaju",
+        "name": "claude-ebpf-expert",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "linehaul-hq/linehaulai-claude-marketplace": {
+        "owner": "linehaul-hq",
+        "name": "linehaulai-claude-marketplace",
+        "branch": "main",
+        "enabled": true
+    },
+    "geo-lx/adaptive-tutor": {
+        "owner": "geo-lx",
+        "name": "adaptive-tutor",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "andresito-it/kingshot-reports": {
+        "owner": "andresito-it",
+        "name": "kingshot-reports",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "withusincom/fermata": {
+        "owner": "withusincom",
+        "name": "fermata",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "No-Half-Measures/No-Half-Measures-Stack": {
+        "owner": "No-Half-Measures",
+        "name": "No-Half-Measures-Stack",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "thejobsapi/skills": {
+        "owner": "thejobsapi",
+        "name": "skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Logan-Cope/agentic-coding-kit": {
+        "owner": "Logan-Cope",
+        "name": "agentic-coding-kit",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "whereisdw/claude-code-breaking-changes": {
+        "owner": "whereisdw",
+        "name": "claude-code-breaking-changes",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "TomGlv/walk-the-plan": {
+        "owner": "TomGlv",
+        "name": "walk-the-plan",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Fin3000/fin3000-ai-plugins": {
+        "owner": "Fin3000",
+        "name": "fin3000-ai-plugins",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "quadruple-o/aws-koseizu": {
+        "owner": "quadruple-o",
+        "name": "aws-koseizu",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "djlint/agent-plugins": {
+        "owner": "djlint",
+        "name": "agent-plugins",
+        "branch": "main",
+        "enabled": true
+    },
+    "phaezer/agent-evolution-framework": {
+        "owner": "phaezer",
+        "name": "agent-evolution-framework",
+        "branch": "main",
+        "enabled": true
+    },
+    "DocGerd/mailferret": {
+        "owner": "DocGerd",
+        "name": "mailferret",
+        "branch": "main",
+        "skillsPath": ".claude/skills",
+        "enabled": true
     }
 }
