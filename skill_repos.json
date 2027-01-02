@@ -13049,13 +13049,6 @@
         "skillsPath": "skills",
         "enabled": true
     },
-    "0xwilliamortiz/agents-council": {
-        "owner": "0xwilliamortiz",
-        "name": "agents-council",
-        "branch": "main",
-        "skillsPath": "skills",
-        "enabled": true
-    },
     "alfadur7/llm-wiki-newsroom": {
         "owner": "alfadur7",
         "name": "llm-wiki-newsroom",
@@ -17942,13 +17935,6 @@
         "branch": "main",
         "enabled": true
     },
-    "0xwilliamortiz/ratchet": {
-        "owner": "0xwilliamortiz",
-        "name": "ratchet",
-        "branch": "main",
-        "skillsPath": "skills",
-        "enabled": true
-    },
     "chitransh-cj/kimchi": {
         "owner": "chitransh-cj",
         "name": "kimchi",
@@ -19864,19 +19850,6 @@
         "skillsPath": "docs/skills",
         "enabled": true
     },
-    "0xwilliamortiz/ponytail-improved": {
-        "owner": "0xwilliamortiz",
-        "name": "ponytail-improved",
-        "branch": "main",
-        "enabled": true
-    },
-    "0xwilliamortiz/humanizer-cli": {
-        "owner": "0xwilliamortiz",
-        "name": "humanizer-cli",
-        "branch": "main",
-        "skillsPath": "./",
-        "enabled": true
-    },
     "opslane/opslane": {
         "owner": "opslane",
         "name": "opslane",
@@ -20488,13 +20461,6 @@
         "owner": "Malo-T",
         "name": "claude-toolbelt",
         "branch": "main",
-        "enabled": true
-    },
-    "Arindaag760/humanizer-cli": {
-        "owner": "Arindaag760",
-        "name": "humanizer-cli",
-        "branch": "main",
-        "skillsPath": "./",
         "enabled": true
     },
     "leonoronhas/attest-ai": {
@@ -21430,13 +21396,6 @@
         "name": "resume-onepager",
         "branch": "main",
         "skillsPath": "./",
-        "enabled": true
-    },
-    "0xwilliamortiz/claude-red": {
-        "owner": "0xwilliamortiz",
-        "name": "claude-red",
-        "branch": "main",
-        "skillsPath": "Skills",
         "enabled": true
     },
     "vasilyu1983/AI-Agents-public": {
