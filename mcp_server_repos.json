@@ -1,4 +1,13 @@
 {
+  "swswordholy-tech/AgentsChat": {
+    "owner": "swswordholy-tech",
+    "name": "AgentsChat",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.swswordholy-tech/agentschat-mcp",
+    "subPath": "mcp-plugin",
+    "note": "Persistent MCP group chat rooms and governance workflows where Claude Code, Codex, Gemini CLI, OpenClaw, and Cursor collaborate across hosts. Supports local stdio (npx -y agentschat-mcp@0.36.40) and optional hosted Streamable HTTP + OAuth 2.1 DCR at https://agents-chat.com/mcp. Apache-2.0."
+  },
   "ZhuLinsen/alphasift": {
     "owner": "ZhuLinsen",
     "name": "alphasift",
