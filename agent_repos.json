@@ -8990,5 +8990,40 @@
     "branch": "main",
     "agentsPath": ".claude/agents",
     "enabled": true
+  },
+  "adramelech-labs/not-just-x": {
+    "owner": "adramelech-labs",
+    "name": "not-just-x",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "LeeYudok/agents-scaffold": {
+    "owner": "LeeYudok",
+    "name": "agents-scaffold",
+    "branch": "main",
+    "agentsPath": ".claude/agents",
+    "enabled": true
+  },
+  "darkdepot/mono": {
+    "owner": "darkdepot",
+    "name": "mono",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "nowoandi/clipmaker-release": {
+    "owner": "nowoandi",
+    "name": "clipmaker-release",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
+  },
+  "soulrocha/career-bounty": {
+    "owner": "soulrocha",
+    "name": "career-bounty",
+    "branch": "main",
+    "agentsPath": "agents",
+    "enabled": true
   }
 }

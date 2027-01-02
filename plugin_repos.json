@@ -61661,5 +61661,113 @@
     "repoOwner": "DocGerd",
     "repoName": "mailferret",
     "repoBranch": "main"
+  },
+  "adramelech-labs/not-just-x": {
+    "name": "adramelech-labs/not-just-x",
+    "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "adramelech-labs",
+    "repoName": "not-just-x",
+    "repoBranch": "main"
+  },
+  "mikrotik-mcp/mikrotik-mcp": {
+    "name": "mikrotik-mcp/mikrotik-mcp",
+    "description": "MikroTik MCP connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network, investigate a connection, preview changes and verify the result. The server runs on Bun and uses SSH by d...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "mikrotik-mcp",
+    "repoName": "mikrotik-mcp",
+    "repoBranch": "master"
+  },
+  "LeeYudok/agents-scaffold": {
+    "name": "LeeYudok/agents-scaffold",
+    "description": "Guardrails for AI coding agents \u2014 Claude Code, Codex and Antigravity \u2014 enforced by a real git pre-commit gate. One command installs AGENTS.md, path-scoped rules, skills, subagents, hooks and 13 stack presets. Plain fi...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "LeeYudok",
+    "repoName": "agents-scaffold",
+    "repoBranch": "main"
+  },
+  "darkdepot/mono": {
+    "name": "darkdepot/mono",
+    "description": "\u041f\u043b\u0430\u0433\u0438\u043d \u0434\u043b\u044f Claude Code \u0438 Codex: \u0432\u0435\u0434\u0451\u0442 \u043f\u0440\u043e\u0435\u043a\u0442 \u043e\u0442 \u0438\u0434\u0435\u0438 \u0434\u043e \u0432\u043b\u0438\u0442\u043e\u0433\u043e PR \u0447\u0435\u0440\u0435\u0437 Linear \u0438 GitHub",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "darkdepot",
+    "repoName": "mono",
+    "repoBranch": "main"
+  },
+  "AudiChang-hub/claude-project-pm": {
+    "name": "AudiChang-hub/claude-project-pm",
+    "description": "Project management plugin for Claude Code and Antigravity: a live dashboard of your tasks and sessions, and a separate AI checks the work before it counts as done. Free, for solo vibe coders.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "AudiChang-hub",
+    "repoName": "claude-project-pm",
+    "repoBranch": "main"
+  },
+  "MomSesImSpcl/Unity-Handbook": {
+    "name": "MomSesImSpcl/Unity-Handbook",
+    "description": "Claude Code and Codex plugin for Unity / C#: performance and zero-GC rules, code standards and review, content and editor how-to, a Unity package catalog, and a find_helper search that finds existing helpers before ne...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "MomSesImSpcl",
+    "repoName": "Unity-Handbook",
+    "repoBranch": "main"
+  },
+  "its-magdy/claude-code-mods": {
+    "name": "its-magdy/claude-code-mods",
+    "description": "Small Claude Code mods, each installable and toggled on its own. First up: image-peek \u2014 see the images you paste.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "its-magdy",
+    "repoName": "claude-code-mods",
+    "repoBranch": "main"
+  },
+  "nowoandi/clipmaker-release": {
+    "name": "nowoandi/clipmaker-release",
+    "description": "ClipMaker \u2014 \u0441\u0442\u0443\u0434\u0438\u044f \u043c\u0443\u0437\u044b\u043a\u0430\u043b\u044c\u043d\u044b\u0445 AI-\u043a\u043b\u0438\u043f\u043e\u0432, \u043f\u043b\u0430\u0433\u0438\u043d \u0434\u043b\u044f Claude Code \u00b7 AI music-video studio, a Claude Code plugin. Rules enforced in code: gates and a hook.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "nowoandi",
+    "repoName": "clipmaker-release",
+    "repoBranch": "main"
+  },
+  "itgenius-com/skills-library": {
+    "name": "itgenius-com/skills-library",
+    "description": "Public Claude Code skills from itGenius: the full dev process from idea to deploy, multi-model review, session and repo hygiene, executive summaries, checked PDFs, copy humanizing, a daily morning brief, and a guide t...",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "itgenius-com",
+    "repoName": "skills-library",
+    "repoBranch": "main"
+  },
+  "Theatharv31/quant-research-skills": {
+    "name": "Theatharv31/quant-research-skills",
+    "description": "Agent Skills for quant research: turn raw market data into bars, label events (triple barrier, meta-labeling), and check backtests for bias. Tested Python helpers with no dependencies.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "Theatharv31",
+    "repoName": "quant-research-skills",
+    "repoBranch": "main"
+  },
+  "KROU4/claude-code-mod-showroom": {
+    "name": "KROU4/claude-code-mod-showroom",
+    "description": "See Claude Code mods inside the client before you install them. Community catalog + marketplace: one-line install for terminal, desktop and VS Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "KROU4",
+    "repoName": "claude-code-mod-showroom",
+    "repoBranch": "main"
+  },
+  "soulrocha/career-bounty": {
+    "name": "soulrocha/career-bounty",
+    "description": "CareerBounty: agente de busca de vagas para o Claude Code \u2014 radar di\u00e1rio, curr\u00edculo baseado em evid\u00eancias e candidatura assistida (pt-BR). Job-search agent for Claude Code.",
+    "enabled": true,
+    "type": "marketplace",
+    "repoOwner": "soulrocha",
+    "repoName": "career-bounty",
+    "repoBranch": "main"
   }
 }

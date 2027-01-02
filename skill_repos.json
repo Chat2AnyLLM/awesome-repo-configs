@@ -69396,5 +69396,105 @@
         "branch": "main",
         "skillsPath": ".claude/skills",
         "enabled": true
+    },
+    "adramelech-labs/not-just-x": {
+        "owner": "adramelech-labs",
+        "name": "not-just-x",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "mikrotik-mcp/mikrotik-mcp": {
+        "owner": "mikrotik-mcp",
+        "name": "mikrotik-mcp",
+        "branch": "master",
+        "enabled": true
+    },
+    "LeeYudok/agents-scaffold": {
+        "owner": "LeeYudok",
+        "name": "agents-scaffold",
+        "branch": "main",
+        "enabled": true
+    },
+    "darkdepot/mono": {
+        "owner": "darkdepot",
+        "name": "mono",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "dinglebear-ai/swag-mcp": {
+        "owner": "dinglebear-ai",
+        "name": "swag-mcp",
+        "branch": "main",
+        "enabled": true
+    },
+    "AudiChang-hub/claude-project-pm": {
+        "owner": "AudiChang-hub",
+        "name": "claude-project-pm",
+        "branch": "main",
+        "enabled": true
+    },
+    "omar-haris/google-seo": {
+        "owner": "omar-haris",
+        "name": "google-seo",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "MomSesImSpcl/Unity-Handbook": {
+        "owner": "MomSesImSpcl",
+        "name": "Unity-Handbook",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Shilo/no-frills-skills": {
+        "owner": "Shilo",
+        "name": "no-frills-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "nowoandi/clipmaker-release": {
+        "owner": "nowoandi",
+        "name": "clipmaker-release",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "alvaarocl/clapcl": {
+        "owner": "alvaarocl",
+        "name": "clapcl",
+        "branch": "main",
+        "skillsPath": "./",
+        "enabled": true
+    },
+    "itgenius-com/skills-library": {
+        "owner": "itgenius-com",
+        "name": "skills-library",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "Theatharv31/quant-research-skills": {
+        "owner": "Theatharv31",
+        "name": "quant-research-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "brahm/project-kit": {
+        "owner": "brahm",
+        "name": "project-kit",
+        "branch": "main",
+        "enabled": true
+    },
+    "soulrocha/career-bounty": {
+        "owner": "soulrocha",
+        "name": "career-bounty",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
     }
 }
