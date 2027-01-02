@@ -1,4 +1,18 @@
 {
+    "danhper/company-hiring-signals": {
+        "owner": "danhper",
+        "name": "company-hiring-signals",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
+    "danhper/shopify-price-stock-monitor": {
+        "owner": "danhper",
+        "name": "shopify-price-stock-monitor",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
