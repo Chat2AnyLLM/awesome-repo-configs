@@ -1,4 +1,11 @@
 {
+    "A7s-AI/a7s": {
+        "owner": "A7s-AI",
+        "name": "a7s",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
