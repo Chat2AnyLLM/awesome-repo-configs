@@ -1,4 +1,11 @@
 {
+    "AIKitLLC/game-product-design-skills": {
+        "owner": "AIKitLLC",
+        "name": "game-product-design-skills",
+        "branch": "main",
+        "skillsPath": "skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
