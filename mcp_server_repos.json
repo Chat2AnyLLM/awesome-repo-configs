@@ -14,6 +14,14 @@
     "serverName": "com.tokportal/mcp",
     "note": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers."
   },
+  "joinwell52-AI/weixin-bridge": {
+    "owner": "joinwell52-AI",
+    "name": "weixin-bridge",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.joinwell52-AI/weixin-bridge",
+    "note": "Local stdio MCP server for continuing desktop AI conversations and exchanging files through personal WeChat. MIT."
+  },
   "joinwell52-AI/instant-page-mcp": {
     "owner": "joinwell52-AI",
     "name": "instant-page-mcp",
