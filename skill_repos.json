@@ -111,6 +111,13 @@
         "skillsPath": "skills",
         "enabled": true
     },
+    "arpitpatel25/openingsfirst-mcp": {
+        "owner": "arpitpatel25",
+        "name": "openingsfirst-mcp",
+        "branch": "main",
+        "skillsPath": "openingsfirst/skills",
+        "enabled": true
+    },
     "kitedotnew/kite-agent-plugins": {
         "owner": "kitedotnew",
         "name": "kite-agent-plugins",
