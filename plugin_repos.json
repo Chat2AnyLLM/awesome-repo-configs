@@ -1,4 +1,14 @@
 {
+  "swswordholy-tech/AgentsChat": {
+    "name": "agentschat",
+    "description": "Shared MCP rooms, multi-model peer code review, proposals, and OKR handoffs connecting Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, and OpenClaw",
+    "enabled": true,
+    "type": "plugin",
+    "pluginPath": "plugins/agentschat-claude",
+    "repoOwner": "swswordholy-tech",
+    "repoName": "AgentsChat",
+    "repoBranch": "main"
+  },
   "Pipeyield/pipeyield-review": {
     "name": "pipeyield",
     "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.",
