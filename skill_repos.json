@@ -1,4 +1,11 @@
 {
+    "LambdaTest/embody": {
+        "owner": "LambdaTest",
+        "name": "embody",
+        "branch": "main",
+        "skillsPath": ".agents/skills",
+        "enabled": true
+    },
     "GeminiGeorge22/publicrecords-skills": {
         "owner": "GeminiGeorge22",
         "name": "publicrecords-skills",
