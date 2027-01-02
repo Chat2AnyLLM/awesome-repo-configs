@@ -61554,112 +61554,13 @@
     "repoName": "voice-study-desk",
     "repoBranch": "main"
   },
-  "apenugon/maraca": {
-    "name": "apenugon/maraca",
-    "description": "Zero-Bazel package manager, formal proof verifier & 16-tool MCP server for Rattle + AnTT \u2014 backed by 3,600+ verified packages on maraca.dev",
+  "fieldgridapi/fieldgrid-mcp": {
+    "name": "fieldgridapi/fieldgrid-mcp",
+    "description": "Key-free 20-tool remote web data MCP server & 3 Agent Skills (Google Ads Transparency, App Store, Google Play, Shopify, Chrome Web Store, ATS jobs, YC, HN, Bluesky).",
     "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "apenugon",
-    "repoName": "maraca",
-    "repoBranch": "main"
-  },
-  "linehaul-hq/linehaulai-claude-marketplace": {
-    "name": "linehaul-hq/linehaulai-claude-marketplace",
-    "description": "Claude Marketplace of some of the tools we use with Claude Code",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "linehaul-hq",
-    "repoName": "linehaulai-claude-marketplace",
-    "repoBranch": "main"
-  },
-  "withusincom/fermata": {
-    "name": "withusincom/fermata",
-    "description": "Agent Skill: click through every screen before your coding agent writes the code. A clickable screen spec (\ud654\uba74\uc124\uacc4\uc11c) with every case, drafted first.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "withusincom",
-    "repoName": "fermata",
-    "repoBranch": "main"
-  },
-  "thejobsapi/skills": {
-    "name": "thejobsapi/skills",
-    "description": "16 skills for job search, salary research and hiring trends. Search millions of employer postings with your account, compare pay across cities and find remote jobs that fit your location.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "thejobsapi",
-    "repoName": "skills",
-    "repoBranch": "main"
-  },
-  "Logan-Cope/agentic-coding-kit": {
-    "name": "Logan-Cope/agentic-coding-kit",
-    "description": "Make Claude Code plan before it codes and prove its work before it says done: 6 skills, a CLAUDE.md, a ship checklist and a repo map.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "Logan-Cope",
-    "repoName": "agentic-coding-kit",
-    "repoBranch": "main"
-  },
-  "whereisdw/claude-code-breaking-changes": {
-    "name": "whereisdw/claude-code-breaking-changes",
-    "description": "Breaking changes, changed defaults and removals in Claude Code, by version. Quoted from the official release notes, checked every 6 hours.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "whereisdw",
-    "repoName": "claude-code-breaking-changes",
-    "repoBranch": "main"
-  },
-  "TomGlv/walk-the-plan": {
-    "name": "TomGlv/walk-the-plan",
-    "description": "Give Claude a floor plan, walk through the home. A Claude Code skill that turns a photo, scan or PDF into a furnished 3D house, measured against the drawing.",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "TomGlv",
-    "repoName": "walk-the-plan",
-    "repoBranch": "main"
-  },
-  "Fin3000/fin3000-ai-plugins": {
-    "name": "Fin3000/fin3000-ai-plugins",
-    "description": "Fin3000.com \u2013 die AI-First-Buchhaltungsl\u00f6sung aus Deutschland. Buchhaltung selber machen lassen. Verbinde Claude Code per MCP mit Fin3000.com. Dein KI-Agent schreibt Rechnungen, ordnet Belege zu und bucht nach DATEV....",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "Fin3000",
-    "repoName": "fin3000-ai-plugins",
-    "repoBranch": "main"
-  },
-  "quadruple-o/aws-koseizu": {
-    "name": "quadruple-o/aws-koseizu",
-    "description": "\u983c\u3080\u3060\u3051\u3067 AWS \u69cb\u6210\u56f3\u304c\u5c4a\u304f Claude Code \u30d7\u30e9\u30b0\u30a4\u30f3\u3002\u8981\u4ef6\u30fbTerraform \u306e state\u30fbTerraform \u306e\u30b3\u30fc\u30c9\u304b\u3089\u3001draw.io \u3067\u7de8\u96c6\u3067\u304d\u308b\u56f3\u3092\u63cf\u304d\u307e\u3059\u3002",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "quadruple-o",
-    "repoName": "aws-koseizu",
-    "repoBranch": "main"
-  },
-  "djlint/agent-plugins": {
-    "name": "djlint/agent-plugins",
-    "description": "djLint plugins for AI coding agents: Claude Code, Codex, GitHub Copilot CLI, Gemini CLI and OpenCode get lint findings on the HTML templates they edit, and an Agent Skill covers the rest. Django, Jinja, Twig, Nunjucks...",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "djlint",
-    "repoName": "agent-plugins",
-    "repoBranch": "main"
-  },
-  "Agus3000/terminal-lightbox": {
-    "name": "Agus3000/terminal-lightbox",
-    "description": "See pictures inside your terminal while you work with Claude Code, Codex, Antigravity, OpenCode, and other AI command-line tools",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "Agus3000",
-    "repoName": "terminal-lightbox",
-    "repoBranch": "main"
-  },
-  "DocGerd/mailferret": {
-    "name": "DocGerd/mailferret",
-    "description": "Local, read-only-by-default IMAP server for MCP clients",
-    "enabled": true,
-    "type": "marketplace",
-    "repoOwner": "DocGerd",
-    "repoName": "mailferret",
+    "type": "plugin",
+    "repoOwner": "fieldgridapi",
+    "repoName": "fieldgrid-mcp",
     "repoBranch": "main"
   }
 }

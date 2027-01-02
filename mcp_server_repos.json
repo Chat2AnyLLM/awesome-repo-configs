@@ -742,5 +742,13 @@
     "branch": "main",
     "enabled": true,
     "note": "FirstSales CLI repository with client configuration for the separate hosted Product MCP at https://api.app.firstsales.io/mcp. Requires an eligible FirstSales account and workspace-scoped OAuth. Works with CRM contacts, companies, deals, lists and workflows."
+  },
+  "fieldgridapi/fieldgrid-mcp": {
+    "owner": "fieldgridapi",
+    "name": "fieldgrid-mcp",
+    "branch": "main",
+    "enabled": true,
+    "serverName": "io.github.fieldgridapi/fieldgrid-mcp",
+    "note": "Key-free remote Streamable HTTP MCP server at https://fg-api.viewcourier.com/mcp (20 read-only public web data tools, 15 free calls/day per IP; optional paid Bearer API keys for higher volume) plus local Apify-backed stdio MCP."
   }
 }
